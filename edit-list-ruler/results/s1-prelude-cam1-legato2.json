@@ -1,0 +1,895 @@
+{
+ "piece": "s1-prelude",
+ "condition": "cam1",
+ "reader": "legato2",
+ "read": "4b3f2c45140fafd6-audiveris",
+ "proven": true,
+ "n_edits": 38,
+ "by_kind": {
+  "insert_note": 14,
+  "rest": 12,
+  "pitch": 10,
+  "accidental": 2
+ },
+ "residual_diff": [],
+ "bar_tests_raw": {
+  "bar_count": {
+   "pass": true,
+   "failing": [],
+   "detail": {
+    "read": 42,
+    "truth": 42
+   }
+  },
+  "bar_lengths": {
+   "pass": false,
+   "failing": [
+    34,
+    35,
+    36
+   ],
+   "detail": {
+    "34": {
+     "read": "17/16",
+     "truth": "1"
+    },
+    "35": {
+     "read": "15/16",
+     "truth": "1"
+    },
+    "36": {
+     "read": "17/16",
+     "truth": "1"
+    }
+   }
+  },
+  "note_band": {
+   "pass": true,
+   "failing": [],
+   "detail": {}
+  },
+  "meter_fill": {
+   "pass": false,
+   "failing": [
+    34,
+    35,
+    36
+   ],
+   "detail": {
+    "34": {
+     "length": "17/16",
+     "meter": "1"
+    },
+    "35": {
+     "length": "15/16",
+     "meter": "1"
+    },
+    "36": {
+     "length": "17/16",
+     "meter": "1"
+    }
+   }
+  }
+ },
+ "bar_tests_applied": {
+  "bar_count": {
+   "pass": true,
+   "failing": [],
+   "detail": {
+    "read": 42,
+    "truth": 42
+   }
+  },
+  "bar_lengths": {
+   "pass": true,
+   "failing": [],
+   "detail": {}
+  },
+  "note_band": {
+   "pass": true,
+   "failing": [],
+   "detail": {}
+  },
+  "meter_fill": {
+   "pass": true,
+   "failing": [],
+   "detail": {}
+  }
+ },
+ "edits": [
+  {
+   "bar": 7,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 3
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 26,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 3
+   },
+   "to": {
+    "step": "B",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 3
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "13/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "rest",
+   "staff": 1,
+   "pos": "1",
+   "shift": true,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": true,
+    "grace": false,
+    "step": null,
+    "alter": null,
+    "octave": null,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "4"
+   },
+   "to": null
+  },
+  {
+   "bar": 34,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "rest",
+   "staff": 1,
+   "pos": "1/4",
+   "shift": true,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": true,
+    "grace": false,
+    "step": null,
+    "alter": null,
+    "octave": null,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "4"
+   },
+   "to": null
+  },
+  {
+   "bar": 34,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "D",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "rest",
+   "staff": 1,
+   "pos": "1/2",
+   "shift": true,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": true,
+    "grace": false,
+    "step": null,
+    "alter": null,
+    "octave": null,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "4"
+   },
+   "to": null
+  },
+  {
+   "bar": 34,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "9/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "rest",
+   "staff": 1,
+   "pos": "3/4",
+   "shift": true,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": true,
+    "grace": false,
+    "step": null,
+    "alter": null,
+    "octave": null,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 34,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 4
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "rest",
+   "staff": 1,
+   "pos": "7/8",
+   "shift": true,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": true,
+    "grace": false,
+    "step": null,
+    "alter": null,
+    "octave": null,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 34,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 4
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 4
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "rest",
+   "staff": 1,
+   "pos": "1",
+   "shift": true,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": true,
+    "grace": false,
+    "step": null,
+    "alter": null,
+    "octave": null,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 35,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "rest",
+   "staff": 1,
+   "pos": "1/4",
+   "shift": true,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": true,
+    "grace": false,
+    "step": null,
+    "alter": null,
+    "octave": null,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 35,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 4
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "rest",
+   "staff": 1,
+   "pos": "5/8",
+   "shift": true,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": true,
+    "grace": false,
+    "step": null,
+    "alter": null,
+    "octave": null,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 35,
+   "kind": "rest",
+   "staff": 1,
+   "pos": "3/4",
+   "shift": true,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": true,
+    "grace": false,
+    "step": null,
+    "alter": null,
+    "octave": null,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 35,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "rest",
+   "staff": 1,
+   "pos": "3/16",
+   "shift": true,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": true,
+    "grace": false,
+    "step": null,
+    "alter": null,
+    "octave": null,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 36,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/4",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "rest",
+   "staff": 1,
+   "pos": "5/16",
+   "shift": true,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": true,
+    "grace": false,
+    "step": null,
+    "alter": null,
+    "octave": null,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 36,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 3
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 36,
+   "kind": "rest",
+   "staff": 1,
+   "pos": "1/2",
+   "shift": true,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": true,
+    "grace": false,
+    "step": null,
+    "alter": null,
+    "octave": null,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 36,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 3
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 37,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 3
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  }
+ ]
+}

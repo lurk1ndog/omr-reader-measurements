@@ -1,0 +1,31 @@
+X:1
+%%score [ { 1 | 2 | 3 } 4 5 ]
+L:1/8
+M:none
+I:linebreak $
+K:E
+V:1 treble nm="String Synthesizer" snm="Synth."
+V:2 treble 
+V:3 treble 
+V:4 alto nm="Alto" snm="Alt."
+V:5 bass nm="Baocal" snm="Bsn."
+V:1
+ g/B/b/B/ g/B/b/B/ g/B/b/B/ g/B/b/B/ | ^a/d/c'/d/ a/d/c'/d/ a/d/c'/d/ a/d/c'/d/ |$
+ b/d/d'/d/ b/d/d'/d/ b/d/d'/d/ b/d/d'/d/ | (e/f/g/)c'/ (c'/b/e'/)^a/ (a/g/)a/^^f/ (f/g/f/)e/ |$
+ (e/d/e/)c/ (c/^B/c/)^^F/ [^A,Fc]2 z (c/d/4e/4) | Td(c/B/) (d/c/B/^A/) G4- |$
+V:2
+ d8- | d8- |$
+ d8 | e8- |$
+ e4- e2 z!f! e | Td(c/B/) (d/c/B/^A/) G!p!d/d/ e/e/c/c/ |$
+V:3
+ B8 | ^^F8 |$
+ G8 | ^A8- |$
+ ^A4- A2 z!f! ^A | B(^A/G/) (B/A/G/^^F/) G!p!B/B/ c/c/A/A/ |$
+V:4
+ DDDD DDDD | DDDD DDDD |$
+ DDDD DDDD | C8- |$
+ C4 C2 z!f! C | B, E2 D B, z z2 |$
+V:5
+ D,2 .G,2 .B,2 z2 | D,2 ^^F,^A, C2 z2 |$
+ D,2 G,B, D2 z2 | ^^F,,8- |$
+ ^^F,,4- F,,2 z ^^F, | G,E,C,D, G,, z z2 |$

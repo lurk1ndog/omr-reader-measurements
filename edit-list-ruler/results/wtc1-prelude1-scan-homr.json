@@ -1,0 +1,2158 @@
+{
+ "piece": "wtc1-prelude1",
+ "condition": "scan",
+ "reader": "homr",
+ "read": "78b47d544130f130-audiveris",
+ "proven": true,
+ "n_edits": 146,
+ "by_kind": {
+  "insert_note": 1,
+  "delete_note": 2,
+  "rest": 1,
+  "duration": 1,
+  "tie": 133,
+  "chord": 1,
+  "clef": 3,
+  "move": 4
+ },
+ "residual_diff": [],
+ "bar_tests_raw": {
+  "bar_count": {
+   "pass": true,
+   "failing": [],
+   "detail": {
+    "read": 35,
+    "truth": 35
+   }
+  },
+  "bar_lengths": {
+   "pass": true,
+   "failing": [],
+   "detail": {}
+  },
+  "note_band": {
+   "pass": true,
+   "failing": [],
+   "detail": {}
+  },
+  "meter_fill": {
+   "pass": true,
+   "failing": [],
+   "detail": {}
+  }
+ },
+ "bar_tests_applied": {
+  "bar_count": {
+   "pass": true,
+   "failing": [],
+   "detail": {
+    "read": 35,
+    "truth": 35
+   }
+  },
+  "bar_lengths": {
+   "pass": true,
+   "failing": [],
+   "detail": {}
+  },
+  "note_band": {
+   "pass": true,
+   "failing": [],
+   "detail": {}
+  },
+  "meter_fill": {
+   "pass": true,
+   "failing": [],
+   "detail": {}
+  }
+ },
+ "edits": [
+  {
+   "bar": 1,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 1,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 1,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 1,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 2,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 2,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 2,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 2,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 3,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 3,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 3,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 3,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 4,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 4,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 4,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 4,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 5,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 5,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 5,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 5,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 6,
+   "kind": "delete_note",
+   "staff": 1,
+   "pos": "0",
+   "shift": true,
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": false,
+    "grace": false,
+    "step": "F",
+    "alter": 1,
+    "octave": 4,
+    "chord": false,
+    "tie": null,
+    "clef": "treble",
+    "units": "6"
+   },
+   "to": null
+  },
+  {
+   "bar": 6,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 6,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 6,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 6,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 7,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 7,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 7,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 7,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 8,
+   "kind": "move",
+   "staff": 2,
+   "pos": "0",
+   "shift": true,
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": "0",
+   "to": "1/16"
+  },
+  {
+   "bar": 8,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 8,
+   "kind": "move",
+   "staff": 2,
+   "pos": "1/8",
+   "shift": true,
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": "1/8",
+   "to": "1/4"
+  },
+  {
+   "bar": 8,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 8,
+   "kind": "move",
+   "staff": 2,
+   "pos": "1/16",
+   "shift": false,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": "1/16",
+   "to": "1/2"
+  },
+  {
+   "bar": 8,
+   "kind": "rest",
+   "staff": 2,
+   "pos": "1/2",
+   "shift": true,
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 1,
+   "from": {
+    "rest": true,
+    "grace": false,
+    "step": null,
+    "alter": null,
+    "octave": null,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 8,
+   "kind": "delete_note",
+   "staff": 2,
+   "pos": "1/2",
+   "shift": true,
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": false,
+    "grace": false,
+    "step": "C",
+    "alter": 0,
+    "octave": 4,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "6"
+   },
+   "to": null
+  },
+  {
+   "bar": 8,
+   "kind": "move",
+   "staff": 2,
+   "pos": "1/2",
+   "shift": true,
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": "1/2",
+   "to": "9/16"
+  },
+  {
+   "bar": 8,
+   "kind": "duration",
+   "staff": 2,
+   "pos": "9/16",
+   "shift": true,
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": "8",
+   "to": "6"
+  },
+  {
+   "bar": 8,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 8,
+   "kind": "insert_note",
+   "staff": 2,
+   "pos": "3/4",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "C",
+    "alter": 0,
+    "octave": 4,
+    "chord": false,
+    "tie": "stop",
+    "clef": "bass",
+    "units": "8"
+   }
+  },
+  {
+   "bar": 9,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 9,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 9,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 9,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 10,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 10,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 10,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 10,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 11,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 11,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 11,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 11,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 12,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 12,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 12,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 12,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 13,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 13,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 13,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 13,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 14,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 14,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 14,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 14,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 15,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 15,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 15,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 15,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 16,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 16,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 16,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 16,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 17,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 17,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 17,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 17,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 18,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 18,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 18,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 18,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 19,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 19,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 19,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 19,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 20,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 20,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 20,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 20,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 21,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 21,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 21,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 21,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 22,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 22,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 22,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 22,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 23,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 23,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 23,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 23,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 24,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 24,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 24,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 24,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 25,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 25,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 25,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 25,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 26,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 26,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 26,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 26,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 27,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 27,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 27,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 27,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 28,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 28,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 28,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 28,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 29,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 29,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 29,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 29,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 30,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 30,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 30,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 30,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 31,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 31,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 31,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 31,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 32,
+   "kind": "clef",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": "bass",
+   "to": "treble"
+  },
+  {
+   "bar": 32,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 32,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 32,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 32,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 33,
+   "kind": "clef",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": "treble",
+   "to": "bass"
+  },
+  {
+   "bar": 33,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 33,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 33,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 34,
+   "kind": "clef",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": true,
+    "step": null,
+    "octave": null
+   },
+   "ordinal": 0,
+   "from": "bass",
+   "to": "treble"
+  },
+  {
+   "bar": 34,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 34,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "start"
+  },
+  {
+   "bar": 34,
+   "kind": "tie",
+   "staff": 2,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": null,
+   "to": "stop"
+  },
+  {
+   "bar": 35,
+   "kind": "chord",
+   "staff": 2,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": true,
+   "to": false
+  }
+ ]
+}

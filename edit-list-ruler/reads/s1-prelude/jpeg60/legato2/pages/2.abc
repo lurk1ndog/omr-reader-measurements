@@ -1,0 +1,15 @@
+X:1
+L:1/8
+Q:1/4=210
+M:none
+I:linebreak $
+K:G
+V:1 bass nm="27" snm="Tbn."
+V:1
+ (A,/=G,/F,/)G,/ G,/E,/^C,/B,,/ (A,,/C,/E,/G,/) A,/^C/D/C/ | D/A,/(F,/E,/ F,/)A,/D,/F,/ A,,/D,/^C,/B,,/ A,,/G,,/F,,/E,,/ |$
+ D,, (=C/B,/ A,/G,/F,/E,/ D,/)(C/B,/A,/ G,/F,/E,/D,/ | C,/)(B,/A,/G,/ F,/E,/D,/C,/ B,,/)(A,/G,/F,/ E,/D,/C,/B,,/ | A,,/)(G,/F,/E,/) F,/A,/D,/A,/ E,/A,/F,/A,/ G,/A,/E,/A,/ |$
+ F,/A,/D,/A,/ G,/A,/E,/A,/ F,/A,/D,/A,/ G,/A,/E,/A,/ | F,/A,/D,/A,/ E,/A,/F,/A,/ G,/A,/[I:staff -1]A,/B,/[I:staff +1] A,/[I:staff -1]F,/[I:staff +1]A,/ |$
+ A,/A,/B,/A,/ C/A,/D,/A,/ B,/C/A, D/C/B,/ | C/A,/B,/C/ C/A,/ A,/B,/A,/ A,/B,/A,/ B,/A,/G,/ |$
+ A,/G,/A, A,/A,/ G,/A,/F,/A,/ G,/A,/E,/A,/ | F,/A,/D,/E,/ =A,/F,/^F,/D,/ G,/D,/^G,/D,/ A,/D,/_B,/D,/ |$
+ =B,/D,/C/D,/ ^C/D,/D/D,/ _E/D,/=E/D,/ =F/D,/^F/D,/ | (G/B,/D,/)B,/ G/B,/G/B,/ (G/B,/D,/)B,/ G/B,/G/B,/ |$
+ (G/A,/D,/)A,/ B/A,/G/A,/ (G/A,/D,/)A,/ G/A,/G/A,/ | (A/C/D,/)C/ F/C/F/C/ (F/C/D,/)C/ F/C/F/C/ | !fermata![G,,B,G]8 |]

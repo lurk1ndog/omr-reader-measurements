@@ -1,0 +1,32 @@
+X:1
+T:Solo Inters
+%%score [ 1 2 3 4 5 ]
+L:1/8
+M:none
+I:linebreak $
+K:E
+V:1 treble nm="Violin"
+V:2 treble nm="Violin"
+V:3 treble nm="Violin"
+V:4 alto nm="Viola"
+V:5 bass nm="Violoncello"
+V:1
+ BG/A/ Be BB/A/ GF/E/ | (A/B/c/A/) (G/A/B/G/) (F/A/B/)d/ f/d/c/B/ | (A/B/d/)f/ a/g/f/e/ (d/e/f/d/) (B/d/c/B/) |$
+!p! a/g/f/e/ (d/e/f/d/) (B/d/c/)B/!pp! a/g/f/e/ | (d/e/f/d/) B!f!"^Tutti" d/e/ fd/e/ fb | ff/e/ dd/c/ f/b/f/e/ (d/f/)d/c/ |$
+ B/a/f/e/ (d/f/)d/c/ B/g/e/d/ (c/e/c/)B/ | (^A/c/e/)g/ f>e (d/f/^a/b/) (c/e/a/b/) |$
+V:2
+ BG/A/ Be BB/A/ GF/E/ | (A/B/c/A/) (G/A/B/G/) F z z2 |!p! .D2 .F2 .B2 z2 |$
+!pp! .F2 .B2 .d2 z2 | z2 z!f! d/e/ fd/e/ fb | ff/e/ dd/c/!p! F4- |$
+ F4 z4 | z4 z!p! F z F |$
+V:3
+ GE/F/ GB GEEG- | G F2 E D z z2 |!p! .B,2 .D2 .F2 z2 |$
+!pp! .D2 .F2 .B2 z2 | z2 z!f! B/c/ dB/c/ df | dBdF!p! D4- |$
+ D4 z4 | z4 z!p! D z D |$
+V:4
+ EB,EB, EB,B,B, | EDB,B,!p! .B,2 .D2 | .F2 z2!pp! .B,2 .D2 |$
+ .F2 z2!pp! .B,2 .D2 | .F2 z!f! F BFBF | BFFD!p! B,4- |$
+ B,4 z4 | z4 z!p! B, z ^A, |$
+V:5
+ E,G,/F,/ E,G,/F,/ E,G,/F,/ E,D, | C,D,E,E,,!p! .B,,2 z B, | B,B,, z B, B,B,, z B, |$
+ B,B,, z B, B,B,, z2 | z2 z!f! B,, B,D/C/ B,D/C/ | B,D/C/ B,B,,!p! B,D/C/ B,F, |$
+ B,D/C/ B,F, G,C/B,/ ^A,G, | F,G,^A,F, B, z A, z |$

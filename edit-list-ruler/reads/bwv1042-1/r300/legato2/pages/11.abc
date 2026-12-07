@@ -1,0 +1,31 @@
+X:1
+%%score [ 1 2 3 4 5 ]
+L:1/8
+M:none
+I:linebreak $
+K:E
+V:1 treble nm="Midi_74"
+V:2 treble nm="Midi_74"
+V:3 treble nm="Midi_74"
+V:4 alto nm="Midi_74"
+V:5 bass nm="Midi_74"
+V:1
+ F/^B/F/B/ F/B/F/B/ E/c/E/c/ E/c/E/c/ | ^^F/c/F/c/ F/c/F/c/ G/^ BGB G/B/G/B/ |$
+ .c2 .e2 .g2 z e/f/ | ge/f/ gc' gg/f/ ed/c/ |!p!"^Solo" ^a/(e/d/c/) (A/d/d/e/) a/(e/d/c/) A/(c/d/e/) |$
+ b/f/d/b/ f/d/B/f/ d/B/F/D/ B, d/e/ | fd/e/ fb ff/e/ dc/B/ | g/(=d/c/B/) E/(B/c/d/) g/(d/c/B/) E/(B/c/d/) |$
+V:2
+ D4 E4- | E4 D4 |$
+!f!"^Tutti" .c2 .e2 .g2 z e/f/ | ge/f/ gc' gg/f/ ed/c/ |!p! .E2 .^A2 .c2 z2 |$
+!f! .B2 .d2 .f2 z d/e/ | fd/e/ fb ff/e/ dc/B/ |!p! .=D2 .G2 .B2 z2 |$
+V:3
+ G8 | ^A4 G4 |$
+!f! .G2 .c2 .e2 z c/d/ | ec/d/ eg eccB |!p! .E2 .^A2 .c2 z2 |$
+!f! .F2 .B2 .d2 z B/c/ | dB/c/ df dBBF |!p! .=D2 .G2 .B2 z2 |$
+V:4
+ FG,^B,D G,CEG | EC^A,C DE F2 |$
+!f! .E2 .G2 .c2 z G | cGcG cGGE |!p! .E2 .^A2 .c2 z2 |$
+!f! .D2 .F2 .B2 z F | BFBF BFFD |!p! .=D2 .G2 .B2 z2 |$
+V:5
+ G,G,G,G, G,G,G,G, | G,G,G,G, G,,G,,G,,G,, |$
+!f! .C,2 .C,,2 .C,2 z C, | CE/D/ CE/D/ CE/D/ CC, |!p! F,F,, z F, F,F,, z F, |$
+!f! .B,2 .B,,2 .B,2 z B,, | B,D/C/ B,D/C/ B,D/C/ B,B,, |!p! E,E,, z E, E,E,, z E, |$

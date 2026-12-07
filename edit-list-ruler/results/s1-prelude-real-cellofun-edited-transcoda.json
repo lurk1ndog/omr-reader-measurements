@@ -1,0 +1,9299 @@
+{
+ "piece": "s1-prelude",
+ "condition": "real-cellofun-edited",
+ "reader": "transcoda",
+ "read": "44632a952e9b451d-audiveris",
+ "proven": true,
+ "n_edits": 482,
+ "by_kind": {
+  "merge_bar": 1,
+  "split_bar": 5,
+  "insert_note": 97,
+  "delete_note": 5,
+  "pitch": 297,
+  "accidental": 66,
+  "duration": 3,
+  "tie": 3,
+  "chord": 2,
+  "move": 3
+ },
+ "residual_diff": [],
+ "bar_tests_raw": {
+  "bar_count": {
+   "pass": false,
+   "failing": [
+    38
+   ],
+   "detail": {
+    "read": 38,
+    "truth": 42
+   }
+  },
+  "bar_lengths": {
+   "pass": false,
+   "failing": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    "count"
+   ],
+   "detail": {
+    "3": {
+     "read": "17/16",
+     "truth": "1"
+    },
+    "4": {
+     "read": "9/8",
+     "truth": "1"
+    },
+    "5": {
+     "read": "17/16",
+     "truth": "1"
+    },
+    "6": {
+     "read": "15/16",
+     "truth": "1"
+    },
+    "8": {
+     "read": "15/16",
+     "truth": "1"
+    },
+    "10": {
+     "read": "15/16",
+     "truth": "1"
+    },
+    "28": {
+     "read": "15/16",
+     "truth": "1"
+    },
+    "29": {
+     "read": "3/4",
+     "truth": "1"
+    },
+    "30": {
+     "read": "7/8",
+     "truth": "1"
+    },
+    "31": {
+     "read": "7/8",
+     "truth": "1"
+    },
+    "32": {
+     "read": "7/8",
+     "truth": "1"
+    },
+    "33": {
+     "read": "3/4",
+     "truth": "1"
+    },
+    "34": {
+     "read": "3/4",
+     "truth": "1"
+    },
+    "35": {
+     "read": "3/4",
+     "truth": "1"
+    },
+    "36": {
+     "read": "3/4",
+     "truth": "1"
+    },
+    "37": {
+     "read": "3/4",
+     "truth": "1"
+    },
+    "38": {
+     "read": "7/8",
+     "truth": "1"
+    }
+   }
+  },
+  "note_band": {
+   "pass": false,
+   "failing": [
+    38,
+    "count"
+   ],
+   "detail": {
+    "38": {
+     "read": 5,
+     "truth": 16
+    }
+   }
+  },
+  "meter_fill": {
+   "pass": false,
+   "failing": [
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37
+   ],
+   "detail": {
+    "3": {
+     "length": "17/16",
+     "meter": "1"
+    },
+    "4": {
+     "length": "9/8",
+     "meter": "1"
+    },
+    "5": {
+     "length": "17/16",
+     "meter": "1"
+    },
+    "6": {
+     "length": "15/16",
+     "meter": "1"
+    },
+    "8": {
+     "length": "15/16",
+     "meter": "1"
+    },
+    "10": {
+     "length": "15/16",
+     "meter": "1"
+    },
+    "28": {
+     "length": "15/16",
+     "meter": "1"
+    },
+    "29": {
+     "length": "3/4",
+     "meter": "1"
+    },
+    "30": {
+     "length": "7/8",
+     "meter": "1"
+    },
+    "31": {
+     "length": "7/8",
+     "meter": "1"
+    },
+    "32": {
+     "length": "7/8",
+     "meter": "1"
+    },
+    "33": {
+     "length": "3/4",
+     "meter": "1"
+    },
+    "34": {
+     "length": "3/4",
+     "meter": "1"
+    },
+    "35": {
+     "length": "3/4",
+     "meter": "1"
+    },
+    "36": {
+     "length": "3/4",
+     "meter": "1"
+    },
+    "37": {
+     "length": "3/4",
+     "meter": "1"
+    }
+   }
+  }
+ },
+ "bar_tests_applied": {
+  "bar_count": {
+   "pass": true,
+   "failing": [],
+   "detail": {
+    "read": 42,
+    "truth": 42
+   }
+  },
+  "bar_lengths": {
+   "pass": true,
+   "failing": [],
+   "detail": {}
+  },
+  "note_band": {
+   "pass": true,
+   "failing": [],
+   "detail": {}
+  },
+  "meter_fill": {
+   "pass": true,
+   "failing": [],
+   "detail": {}
+  }
+ },
+ "edits": [
+  {
+   "bar": 4,
+   "kind": "split_bar",
+   "at": "7/16",
+   "staff": null,
+   "pos": null,
+   "from": null,
+   "to": null
+  },
+  {
+   "bar": 6,
+   "kind": "split_bar",
+   "at": "1/2",
+   "staff": null,
+   "pos": null,
+   "from": null,
+   "to": null
+  },
+  {
+   "bar": 32,
+   "kind": "split_bar",
+   "at": "3/8",
+   "staff": null,
+   "pos": null,
+   "from": null,
+   "to": null
+  },
+  {
+   "bar": 35,
+   "kind": "split_bar",
+   "at": "7/16",
+   "staff": null,
+   "pos": null,
+   "from": null,
+   "to": null
+  },
+  {
+   "bar": 41,
+   "kind": "merge_bar",
+   "offset": "1",
+   "staff": null,
+   "pos": null,
+   "from": null,
+   "to": null
+  },
+  {
+   "bar": 41,
+   "kind": "split_bar",
+   "at": "17/16",
+   "staff": null,
+   "pos": null,
+   "from": null,
+   "to": null
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 1
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 1
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 1,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "delete_note",
+   "staff": 1,
+   "pos": "7/16",
+   "shift": true,
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": 0,
+    "octave": 2,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 2,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "delete_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": false,
+    "grace": false,
+    "step": "F",
+    "alter": 1,
+    "octave": 2,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 3,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "G",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/2",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "G",
+    "alter": 0,
+    "octave": 2,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "9/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "G",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "5/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/4",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "13/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "G",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 4,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "F",
+    "alter": 1,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "E",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 5,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "5/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "F",
+    "alter": 1,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "G",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "C",
+    "alter": 1,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 5,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": 0,
+    "octave": 2,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "0",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "C",
+    "alter": 1,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 3
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/2",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "C",
+    "alter": 1,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "5/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "G",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/4",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "13/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "G",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 6,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "G",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "0",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "F",
+    "alter": 1,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 7,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/2",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "F",
+    "alter": 1,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "9/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/4",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "D",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "13/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "F",
+    "alter": 1,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "E",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 7,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "D",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 8,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "0",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "E",
+    "alter": 0,
+    "octave": 2,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 8,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 8,
+   "kind": "delete_note",
+   "staff": 1,
+   "pos": "3/16",
+   "shift": true,
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 2,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 8,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 8,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 8,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 8,
+   "kind": "delete_note",
+   "staff": 1,
+   "pos": "5/16",
+   "shift": true,
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 2,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 8,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 8,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": 0,
+    "octave": 2,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 8,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 8,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 8,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 8,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 8,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/4",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "G",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 8,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 8,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 9,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 9,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 9,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 9,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 9,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 3
+   },
+   "to": {
+    "step": "D",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 9,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 3
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 9,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 9,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 9,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 9,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 9,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "D",
+    "alter": 0,
+    "octave": 4,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 10,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 11,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 11,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 12,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 12,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "E",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 13,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 14,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 1
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 1
+   },
+   "to": {
+    "step": "F",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 15,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 1
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 1
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 16,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 1
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 1
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 17,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 1
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 1
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 18,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 1
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 1
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "B",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 19,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 19,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 1
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 1
+   },
+   "to": {
+    "step": "C",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "C",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "A",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "13/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "F",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 20,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 20,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 2
+   },
+   "to": {
+    "step": "G",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 21,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 1
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 1
+   },
+   "to": {
+    "step": "C",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 21,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 1
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 1
+   },
+   "to": {
+    "step": "C",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 22,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 30,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "9/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 31,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 3
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 31,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 3
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 31,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "7/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 31,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 3
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 31,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "9/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 31,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 31,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "13/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 31,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 32,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 32,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/4",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "G",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 32,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "5/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 32,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "E",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 32,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 32,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/2",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "F",
+    "alter": 1,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 32,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "9/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 32,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 32,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "13/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 32,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "E",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 3
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 33,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 3
+   },
+   "to": {
+    "step": "E",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 3
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 3
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "5/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/4",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "13/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "D",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 33,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 3
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 34,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 3
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "A",
+    "octave": 3
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "D",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 3
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 3
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 3
+   },
+   "to": {
+    "step": "D",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "7/8",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 3
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 34,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "0",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "C",
+    "alter": 0,
+    "octave": 4,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/4",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "C",
+    "alter": 0,
+    "octave": 4,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 3
+   },
+   "to": {
+    "step": "B",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 35,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "9/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "5/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/4",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "13/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 35,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 3
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 36,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "1/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 3
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "A",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 36,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 3
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "5/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "9/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/4",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "G",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "13/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "E",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 36,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 37,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "3/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "E",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 37,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 37,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "5/16",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 3
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 37,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "D",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 37,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 3
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 37,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "9/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 37,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "5/8",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 0,
+   "to": 1
+  },
+  {
+   "bar": 37,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "F",
+    "octave": 3
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 37,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "11/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 37,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": -1,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 37,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "D",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 38,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "5/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "E",
+    "alter": 0,
+    "octave": 4,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 38,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "D",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 38,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "F",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 38,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "F",
+    "alter": 1,
+    "octave": 4,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 38,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "D",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 39,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "5/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "D",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 39,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 39,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "G",
+    "alter": 0,
+    "octave": 4,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 39,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 40,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "B",
+    "octave": 3
+   },
+   "to": {
+    "step": "G",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 40,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 3
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 40,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "1/8",
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "C",
+    "octave": 4
+   },
+   "to": {
+    "step": "D",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 40,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "3/16",
+   "match": {
+    "rest": false,
+    "step": "D",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "D",
+    "octave": 3
+   },
+   "to": {
+    "step": "A",
+    "octave": 3
+   }
+  },
+  {
+   "bar": 40,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "1/4",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 40,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/8",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 40,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "1/2",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 40,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "5/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "D",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 40,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 40,
+   "kind": "accidental",
+   "staff": 1,
+   "pos": "3/4",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": 1,
+   "to": 0
+  },
+  {
+   "bar": 40,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "G",
+    "alter": 0,
+    "octave": 4,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 40,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "A",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 41,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "5/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "D",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 41,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "11/16",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "C",
+    "alter": 0,
+    "octave": 4,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 41,
+   "kind": "insert_note",
+   "staff": 1,
+   "pos": "7/8",
+   "shift": true,
+   "from": null,
+   "to": {
+    "rest": false,
+    "grace": false,
+    "step": "F",
+    "alter": 1,
+    "octave": 4,
+    "chord": false,
+    "tie": null,
+    "clef": "bass",
+    "units": "2"
+   }
+  },
+  {
+   "bar": 41,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "19/16",
+   "match": {
+    "rest": false,
+    "step": "E",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "E",
+    "octave": 4
+   },
+   "to": {
+    "step": "C",
+    "octave": 4
+   }
+  },
+  {
+   "bar": 41,
+   "kind": "move",
+   "staff": 1,
+   "pos": "19/16",
+   "shift": true,
+   "match": {
+    "rest": false,
+    "step": "C",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": "19/16",
+   "to": "15/16"
+  },
+  {
+   "bar": 42,
+   "kind": "pitch",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": {
+    "step": "G",
+    "octave": 4
+   },
+   "to": {
+    "step": "G",
+    "octave": 2
+   }
+  },
+  {
+   "bar": 42,
+   "kind": "chord",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": true,
+   "to": false
+  },
+  {
+   "bar": 42,
+   "kind": "duration",
+   "staff": 1,
+   "pos": "0",
+   "shift": true,
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": "2",
+   "to": "32"
+  },
+  {
+   "bar": 42,
+   "kind": "tie",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 2
+   },
+   "ordinal": 0,
+   "from": "start",
+   "to": null
+  },
+  {
+   "bar": 42,
+   "kind": "delete_note",
+   "staff": 1,
+   "pos": "0",
+   "shift": true,
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": {
+    "rest": false,
+    "grace": false,
+    "step": "B",
+    "alter": 0,
+    "octave": 3,
+    "chord": false,
+    "tie": "start",
+    "clef": "bass",
+    "units": "2"
+   },
+   "to": null
+  },
+  {
+   "bar": 42,
+   "kind": "chord",
+   "staff": 1,
+   "pos": "15/16",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": false,
+   "to": true
+  },
+  {
+   "bar": 42,
+   "kind": "move",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": false,
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": "15/16",
+   "to": "0"
+  },
+  {
+   "bar": 42,
+   "kind": "duration",
+   "staff": 1,
+   "pos": "0",
+   "shift": false,
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": "24",
+   "to": "32"
+  },
+  {
+   "bar": 42,
+   "kind": "tie",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "B",
+    "octave": 3
+   },
+   "ordinal": 0,
+   "from": "stop",
+   "to": null
+  },
+  {
+   "bar": 42,
+   "kind": "move",
+   "staff": 1,
+   "pos": "15/16",
+   "shift": false,
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": "15/16",
+   "to": "0"
+  },
+  {
+   "bar": 42,
+   "kind": "duration",
+   "staff": 1,
+   "pos": "0",
+   "shift": false,
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": "24",
+   "to": "32"
+  },
+  {
+   "bar": 42,
+   "kind": "tie",
+   "staff": 1,
+   "pos": "0",
+   "match": {
+    "rest": false,
+    "step": "G",
+    "octave": 4
+   },
+   "ordinal": 0,
+   "from": "stop",
+   "to": null
+  }
+ ]
+}

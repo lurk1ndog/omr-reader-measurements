@@ -1,0 +1,18 @@
+X:1
+L:1/8
+M:none
+I:linebreak $
+K:G
+V:1 bass nm="Violonchelo" snm="Vc."
+V:1
+ (!1!^C,,/A,,/E,/F,/ !4!G,/E,/F,/G,/) (C,,/A,,/E,/F,/ G,/E,/F,/G,/) | (=C,,/A,,/D,/E,/ F,/D,/E,/F,/) (C,,/A,,/D,/E,/ F,/D,/E,/F,/) |$
+!f! (C,,/A,,/D,/)"_pesante""^1"F,/ A,/^C/!fermata!D- D/"^a tempo"!p!(C,/D,/=C,/ D,/E,/!1!F,/G,/) | (A,/F,/D,/E,/!<(! F,/G,/!1!A,/B,/) (C/A,/F,/G,/ A,/B,/!1!C/D/)!<)! |$
+!mf! (!4!_E/D/!>(!^C/D/ !4!D/=C/B,/C/) (C/A,/F,/=E,/ D,/A,,/B,,/C,/)!>)! | (D,,/A,,/D,/F,/ !1!A,/B,/C/A,/) (B,/G,/D,/C,/ B,,/G,,/A,,/B,,/) |$
+ (!tenuto!D,,/G,,/B,,/D,/ !1!G,/A,/B,/G,/)!f! (!//-!^C/!4!_B,/A,/B,/ !3!B,/A,/^G,/A,/) |!>(! (!//-!A,/=G,/F,/G,/ !4!G,/E,/^C,/B,,/) (A,,/C,/E,/G,/ !0!A,/^C/D/C/)!>)! |$
+ (D/A,/F,/E,/ !1!F,/A,/D,/F,/) (A,,/D,/^C,/B,,/ !1!A,,/G,,/F,,/E,,/ | D,,)!f!(!4!=C/B,/A,/G,/ F,/E,/F,/!4!C/)B,/A,/ G,/F,/E,/D,/ |$
+ !1!C,/)(B,/A,/G,/ !3!F,/E,/D,/C,/ B,,/)(A,/!4!G,/F,/ !1!E,/D,/C,/B,,/ | A,,/)(G,/F,/E,/ !1!F,/!4!A,/)!p!!0!D,/!0!A,/ E,/!0!A,/F,/A,/ G,/A,/E,/A,/ |$
+ F,/A,/D,/A,/ G,/A,/E,/A,/ F,/A,/D,/A,/ G,/A,/E,/A,/ | F,/A,/D,/A,/ E,/A,/F,/A,/ !1!G,/A,/!0!A,/B,/ !0!A,/D,/!0!A,/ |$
+ !1!A,/!tenuto!A,/B,/A,/ C/A,/F,/ !1!B,/C/C/ D/A,/B,/A,/ |!mf! C/B,/C/ C/A,/=A,/ B,/A,/A,/ B,/A,/G,/ |$
+"_dim." A,/G,/A,/ A,/A,/A,/ G,/A,/ A,/A,/ G,/!1!E,/A,/ |!p! F,/A,/(D,/E,/) v=F,/D,/^F,/"_cre"D,/ G,/D,/^G,/D,/ !open!A,/D,/_B,/D,/ |$
+"_scen  -" =B,/D,/C/D,/ !4!^C/D,/D/D,/ _E/D,/!1!=E/D,/ =F/D,/^F/D,/ |!f! (3(G/!3!B,/!1!D,/B,/) (3(G/B,/G/B,/) (G/B,/D,/B,/) (G/B,/G/B,/) |$
+"_a) Bachausgage': Bachausgage': Bachausgage': Bassr Davers. Edition Peters." (!1!G/!1!A,/!1!D,/A,/) (G/E/G/A,/) (G/A,/D,/A,/) (G/E/G/A,/) | (F/!4!C/!1!D,/C/) (F/C/F/C/)"_pesante" (F/C/D,/C/) (F/C/F/C/) |!ff! !fermata![G,,B,G]8 |]

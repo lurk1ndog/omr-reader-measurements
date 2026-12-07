@@ -1,0 +1,33 @@
+X:1
+T:The Low
+C:Composer
+%%score [ { 1 | 2 | 3 | 4 } 5 ]
+L:1/8
+M:none
+I:linebreak $
+K:E
+V:1 treble nm="Piano" snm="Pno."
+V:2 treble 
+V:3 treble 
+V:4 alto 
+V:5 bass 
+V:1
+ a/a/a/a/ a/a/a/a/ a/f/d/B/ (A/B/d/)f/ | g/g/g/g/ g/g/g/g/ (a/b/c'/a/) (g/a/b/g/) |$
+ (f/g/a/f/) (e/f/g/e/) (d/e/f/d/) (A/B/c/A/) | (F/G/A/F/) (D/E/F/D/) B,/D/F/A/ B/d/(f/4g/4a/4) |$
+ gf/e/ fe/d/ (e/g/4a/4b/)e/ c'/e/d'/e/ | (e'/d'/4c'/4b/)a/ (g/4a/4b/)(f/4g/4a/) (g/4f/4g/)b/g/ e'/b/g/e/ |$
+V:2
+ a/a/a/a/ a/a/a/a/ a2 z2 | g/g/g/g/ g/g/g/g/ (a/b/c'/a/) (g/a/b/g/) |$
+ (f/g/a/f/) (e/f/g/e/) (d/e/f/d/) (A/B/c/A/) | (F/G/A/F/) (D/E/F/D/) B,2 z (f/g/4a/4) |$
+ gf/e/ fe/d/ e2 z2 | z!p! B/B/ c/c/d/d/ e2 z2 |$
+V:3
+ c/c/c/c/ c/c/c/c/ d2 z2 | e/e/e/e/ e/e/e/e/ e z d z |$
+ c z B z A z FG | AF/G/ AF/G/ A2 z f |$
+ eBcB B2 z2 | z!p! B/B/ c/c/d/d/ e2 z2 |$
+V:4
+ F/F/F/F/ F/F/F/F/ F2 z2 | B/B/B/B/ B/B/B/B/ c z G z |$
+ A z E z F z DE | FD/E/ FD/E/ F2 z B |$
+ BA/G/ FA G2 z2 | z!p! E/E/ E/B/B/B/ B2 z2 |$
+V:5
+ F,,/G,,/A,,/B,,/ C,/D,/E,/F,/ B,,2 z2 | E,,/F,,/G,,/A,,/ B,,/C,/D,/E,/ C, C2 B, |$
+ A, A,,2 G,, F,, F,2 E, | D,4- D,C,D,B,, |$
+ E,G,,/G,,/ A,,/A,,/B,,/B,,/ E,,!p! G,A,B,C | C G,,/G,,/ A,,/A,,/B,,/B,,/ E,,2 z2 |$

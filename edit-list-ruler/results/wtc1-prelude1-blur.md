@@ -1,0 +1,1558 @@
+# Edit list: wtc1-prelude1 / blur (audiveris)
+
+**PROVEN** · 1478 edits · merge_bar 24, split_bar 26, insert_note 552, delete_note 456, rest 234, pitch 32, accidental 4, duration 74, tie 39, chord 2, clef 3, move 32
+
+| bar unit test | raw read | applied read |
+|---|---|---|
+| bar_count | FAIL [33] | pass |
+| bar_lengths | FAIL [1, 2, 4, 5, 6, 14, 17, 23, 26, 27, 'count'] | pass |
+| note_band | FAIL [1, 2, 4, 5, 6, 16, 33, 'count'] | pass |
+| meter_fill | FAIL [1, 2, 4, 5, 6, 14, 17, 23, 26, 27] | pass |
+
+## bar 1
+- merge_bar: bar 1 + bar 2
+- merge_bar: bar 1 + bar 2
+- merge_bar: bar 1 + bar 2
+- merge_bar: bar 1 + bar 2
+- merge_bar: bar 1 + bar 2
+- merge_bar: bar 1 + bar 2
+- merge_bar: bar 1 + bar 2
+- merge_bar: bar 1 + bar 2
+- duration s1@0: 46 -> 4
+- rest s1@-5/16: - rest/32
+- rest s1@-5/16: - rest/46
+- rest s1@-5/16: - rest/46
+- rest s1@-5/16: - rest/46
+- rest s1@-5/16: - rest/32
+- rest s1@-5/16: - rest/32
+- rest s1@-5/16: - rest/32
+- insert_note s1@1/8: + G4/2
+- insert_note s1@3/16: + C5/2
+- insert_note s1@1/4: + E5/2
+- insert_note s1@5/16: + G4/2
+- insert_note s1@3/8: + C5/2
+- insert_note s1@7/16: + E5/2
+- move s1@-5/16: -5/16 -> 1/2
+- duration s1@1/2: 46 -> 4
+- insert_note s1@5/8: + G4/2
+- insert_note s1@11/16: + C5/2
+- insert_note s1@3/4: + E5/2
+- insert_note s1@13/16: + G4/2
+- insert_note s1@7/8: + C5/2
+- insert_note s1@15/16: + E5/2
+- clef s2@0: treble -> bass
+- delete_note s2@11/16: - E5/2
+- delete_note s2@11/16: - G4/2
+- delete_note s2@11/16: - C5/2
+- delete_note s2@11/16: - E5/2
+- rest s2@11/16: - rest/2
+- rest s2@1: - rest/4
+- rest s2@1: - rest/2
+- rest s2@1: - rest/4
+- delete_note s2@15/16: - G4/2
+- rest s2@15/16: - rest/4
+- delete_note s2@7/8: - E4/2
+- rest s2@7/8: - rest/4
+- delete_note s2@13/16: - C5/2
+- rest s2@13/16: - rest/4
+- rest s2@13/16: - rest/4
+- delete_note s2@3/4: - G4/2
+- rest s2@3/4: - rest/4
+- delete_note s2@11/16: - G4/2
+- rest s2@11/16: - rest/4
+- delete_note s2@5/8: - C5/2
+- rest s2@5/8: - rest/4
+- rest s2@5/8: - rest/4
+- rest s2@5/8: - rest/4
+- rest s2@5/8: - rest/4
+- delete_note s2@5/8: - E4/2
+- delete_note s2@5/8: - E4/2
+- delete_note s2@5/8: - E4/2
+- delete_note s2@5/8: - G4/2
+- delete_note s2@5/8: - G4/2
+- delete_note s2@5/8: - G4/2
+- delete_note s2@5/8: - G4/2
+- delete_note s2@5/8: - G4/2
+- delete_note s2@5/8: - G4/2
+- delete_note s2@5/8: - G4/2
+- delete_note s2@5/8: - G4/2
+- delete_note s2@5/8: - G4/2
+- delete_note s2@5/8: - G4/2
+- delete_note s2@5/8: - G4/2
+- delete_note s2@5/8: - G4/2
+- delete_note s2@5/8: - G4/2
+- delete_note s2@5/8: - C5/2
+- delete_note s2@5/8: - C5/2
+- delete_note s2@5/8: - C5/2
+- delete_note s2@5/8: - C5/2
+- delete_note s2@5/8: - D5/2
+- delete_note s2@5/8: - D5/2
+- delete_note s2@5/8: - D5/2
+- delete_note s2@5/8: - D5/2
+- delete_note s2@5/8: - D5/2
+- delete_note s2@5/8: - D5/2
+- delete_note s2@5/8: - D5/2
+- delete_note s2@5/8: - D5/2
+- delete_note s2@5/8: - F5/2
+- delete_note s2@5/8: - F5/2
+- delete_note s2@5/8: - F5/2
+- delete_note s2@5/8: - F5/2
+- delete_note s2@5/8: - G5/2
+- delete_note s2@5/8: - G5/2
+- delete_note s2@5/8: - G5/2
+- delete_note s2@5/8: - G5/2
+- rest s2@1: - rest/2
+- rest s2@1: - rest/2
+- rest s2@1: - rest/2
+- delete_note s2@11/8: - E5/2
+- delete_note s2@11/8: - G4/2
+- delete_note s2@11/8: - C5/2
+- delete_note s2@11/8: - E5/2
+- rest s2@11/8: - rest/2
+- pitch s2@5/8: C5 -> C4
+- move s2@5/8: 5/8 -> 0
+- duration s2@0: 2 -> 16
+- move s2@17/16: 17/16 -> 1/16
+- duration s2@1/16: 2 -> 6
+- tie s2@1/16: None -> start
+- move s2@19/16: 19/16 -> 1/4
+- duration s2@1/4: 2 -> 8
+- tie s2@1/4: None -> stop
+- move s2@0: 0 -> 1/2
+- duration s2@1/2: 4 -> 2
+- pitch s2@21/16: C5 -> C4
+- move s2@21/16: 21/16 -> 1/2
+- duration s2@1/2: 2 -> 16
+- delete_note s2@27/16: - D5/2
+- delete_note s2@27/16: - F#4/2
+- delete_note s2@27/16: - A4/2
+- delete_note s2@27/16: - A4/2
+- rest s2@27/16: - rest/2
+- rest s2@27/16: - rest/2
+- rest s2@27/16: - rest/4
+- delete_note s2@27/16: - A4/2
+- delete_note s2@27/16: - D5/2
+- delete_note s2@27/16: - D5/2
+- delete_note s2@27/16: - E5/2
+- delete_note s2@27/16: - F5/2
+- delete_note s2@27/16: - F5/2
+- delete_note s2@27/16: - A5/2
+- delete_note s2@27/16: - A5/2
+- move s2@7/4: 7/4 -> 9/16
+- duration s2@9/16: 2 -> 6
+- tie s2@9/16: None -> start
+- move s2@15/8: 15/8 -> 3/4
+- duration s2@3/4: 2 -> 8
+- tie s2@3/4: None -> stop
+- delete_note s3@0: - C4/16
+- delete_note s3@0: - E4/6 tie=start
+- delete_note s3@0: - E4/8 tie=stop
+- delete_note s3@0: - C4/16
+- rest s3@-7/16: - rest/2
+- rest s3@-7/16: - rest/2
+- rest s3@-7/16: - rest/2
+- rest s3@-7/16: - rest/2
+- delete_note s3@-7/16: - C4/16
+- rest s3@-11/16: - rest/2
+- rest s3@-11/16: - rest/2
+- rest s3@-11/16: - rest/2
+- rest s3@-11/16: - rest/2
+- delete_note s3@-11/16: - C4/16
+- delete_note s3@-1: - C4/16
+- delete_note s3@-19/16: - C4/16
+- delete_note s3@-3/2: - C4/16
+- delete_note s3@-27/16: - C4/16
+- delete_note s3@-2: - C4/16
+- delete_note s3@-35/16: - C4/6 tie=start
+- delete_note s3@-35/16: - C4/6 tie=start
+- delete_note s3@-35/16: - C4/8 tie=stop
+- delete_note s3@-35/16: - C4/8 tie=stop
+- delete_note s3@-35/16: - C4/6 tie=start
+- delete_note s3@-35/16: - C4/6 tie=start
+- delete_note s3@-35/16: - C4/8 tie=stop
+- delete_note s3@-35/16: - C4/8 tie=stop
+- delete_note s3@-35/16: - C4/16
+- delete_note s3@-35/16: - D4/6 tie=start
+- delete_note s3@-35/16: - D4/6 tie=start
+- delete_note s3@-35/16: - D4/8 tie=stop
+- delete_note s3@-35/16: - D4/8 tie=stop
+- delete_note s3@-35/16: - D4/6 tie=start
+- delete_note s3@-35/16: - D4/6 tie=start
+- delete_note s3@-35/16: - D4/6 tie=start
+- delete_note s3@-35/16: - D4/6 tie=start
+- delete_note s3@-35/16: - D4/8 tie=stop
+- delete_note s3@-35/16: - D4/8 tie=stop
+- delete_note s3@-35/16: - D4/8 tie=stop
+- delete_note s3@-35/16: - D4/8 tie=stop
+- delete_note s3@-35/16: - E4/6 tie=start
+- delete_note s3@-35/16: - E4/6 tie=start
+- delete_note s3@-35/16: - E4/8 tie=stop
+- delete_note s3@-35/16: - E4/8 tie=stop
+- delete_note s3@1: - A3/16
+- delete_note s3@1: - A3/16
+- delete_note s3@1: - B3/16
+- delete_note s3@1: - B3/16
+- delete_note s3@1: - B3/16
+- delete_note s3@1: - B3/16
+- delete_note s3@1: - B3/16
+- delete_note s3@1: - B3/16
+
+## bar 2
+- duration s1@0: 32 -> 4
+- insert_note s1@1/8: + A4/2
+- insert_note s1@3/16: + D5/2
+- insert_note s1@1/4: + F5/2
+- insert_note s1@5/16: + A4/2
+- insert_note s1@3/8: + D5/2
+- insert_note s1@7/16: + F5/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + A4/2
+- insert_note s1@11/16: + D5/2
+- insert_note s1@3/4: + F5/2
+- insert_note s1@13/16: + A4/2
+- insert_note s1@7/8: + D5/2
+- insert_note s1@15/16: + F5/2
+- duration s2@0: 4 -> 2
+- insert_note s2@0: + C4/16
+- duration s2@1/16: 2 -> 6
+- tie s2@1/16: None -> start
+- delete_note s2@1/4: - F#4/2
+- delete_note s2@1/4: - C5/2
+- delete_note s2@5/16: - F#4/2
+- duration s2@1/4: 2 -> 8
+- tie s2@1/4: None -> stop
+- move s2@9/16: 9/16 -> 1/2
+- duration s2@1/2: 4 -> 2
+- pitch s2@1/2: C5 -> C4
+- duration s2@1/2: 2 -> 16
+- move s2@1: 1 -> 9/16
+- duration s2@9/16: 2 -> 6
+- tie s2@9/16: None -> start
+- delete_note s2@3/4: - F#4/2
+- delete_note s2@3/4: - C5/2
+- delete_note s2@13/16: - F#4/2
+- delete_note s2@13/16: - C5/2
+- duration s2@3/4: 2 -> 8
+- tie s2@3/4: None -> stop
+- rest s3@0: - rest/2
+- delete_note s3@0: - D3/16
+- delete_note s3@0: - D3/16
+- delete_note s3@0: - A3/6 tie=start
+- delete_note s3@0: - A3/8 tie=stop
+- rest s3@0: - rest/2
+- delete_note s3@0: - A3/6 tie=start
+- delete_note s3@0: - A3/8 tie=stop
+
+## bar 3
+- duration s1@0: 32 -> 4
+- insert_note s1@1/8: + G4/2
+- insert_note s1@3/16: + D5/2
+- insert_note s1@1/4: + F5/2
+- insert_note s1@5/16: + G4/2
+- insert_note s1@3/8: + D5/2
+- insert_note s1@7/16: + F5/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + G4/2
+- insert_note s1@11/16: + D5/2
+- insert_note s1@3/4: + F5/2
+- insert_note s1@13/16: + G4/2
+- insert_note s1@7/8: + D5/2
+- insert_note s1@15/16: + F5/2
+- duration s2@0: 4 -> 2
+- insert_note s2@0: + B3/16
+- duration s2@1/16: 2 -> 6
+- tie s2@1/16: None -> start
+- delete_note s2@1/4: - G4/2
+- delete_note s2@1/4: - B4/2
+- delete_note s2@5/16: - G4/2
+- duration s2@1/4: 2 -> 8
+- tie s2@1/4: None -> stop
+- move s2@9/16: 9/16 -> 1/2
+- duration s2@1/2: 4 -> 2
+- pitch s2@1/2: B4 -> B3
+- duration s2@1/2: 2 -> 16
+- move s2@1: 1 -> 9/16
+- duration s2@9/16: 2 -> 6
+- tie s2@9/16: None -> start
+- delete_note s2@3/4: - G4/2
+- delete_note s2@3/4: - B4/2
+- delete_note s2@13/16: - G4/2
+- delete_note s2@13/16: - B4/2
+- duration s2@3/4: 2 -> 8
+- tie s2@3/4: None -> stop
+- rest s3@0: - rest/2
+- delete_note s3@0: - G3/16
+- delete_note s3@0: - G3/16
+- delete_note s3@0: - B3/6 tie=start
+- delete_note s3@0: - B3/8 tie=stop
+- rest s3@0: - rest/2
+- delete_note s3@0: - B3/6 tie=start
+- delete_note s3@0: - B3/8 tie=stop
+
+## bar 4
+- split_bar: bar 4 at 7/16
+- duration s1@0: 32 -> 4
+- insert_note s1@1/8: + G4/2
+- insert_note s1@3/16: + C5/2
+- insert_note s1@1/4: + E5/2
+- insert_note s1@5/16: + G4/2
+- insert_note s1@3/8: + C5/2
+- insert_note s1@7/16: + E5/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + G4/2
+- insert_note s1@11/16: + C5/2
+- insert_note s1@3/4: + E5/2
+- insert_note s1@13/16: + G4/2
+- insert_note s1@7/8: + C5/2
+- insert_note s1@15/16: + E5/2
+- duration s2@0: 4 -> 2
+- insert_note s2@0: + C4/16
+- duration s2@1/16: 2 -> 6
+- tie s2@1/16: None -> start
+- pitch s2@1/4: G4 -> E4
+- duration s2@1/4: 2 -> 8
+- tie s2@1/4: None -> stop
+- rest s2@1/2: + rest/2
+- pitch s2@9/16: C5 -> C4
+- accidental s2@9/16: 1 -> 0
+- move s2@9/16: 9/16 -> 1/2
+- duration s2@1/2: 2 -> 16
+- move s2@1: 1 -> 9/16
+- duration s2@9/16: 2 -> 6
+- tie s2@9/16: None -> start
+- pitch s2@3/4: G4 -> E4
+- duration s2@3/4: 2 -> 8
+- tie s2@3/4: None -> stop
+- rest s3@0: - rest/2
+- delete_note s3@0: - G3/16
+- delete_note s3@0: - Bb3/6 tie=start
+- delete_note s3@0: - Bb3/8 tie=stop
+
+## bar 5
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + A4/2
+- insert_note s1@3/16: + E5/2
+- insert_note s1@1/4: + A5/2
+- insert_note s1@5/16: + A4/2
+- insert_note s1@3/8: + E5/2
+- insert_note s1@7/16: + A5/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + A4/2
+- insert_note s1@11/16: + E5/2
+- insert_note s1@3/4: + A5/2
+- insert_note s1@13/16: + A4/2
+- insert_note s1@7/8: + E5/2
+- insert_note s1@15/16: + A5/2
+- move s2@1/16: 1/16 -> 0
+- duration s2@0: 4 -> 2
+- pitch s2@0: C5 -> C4
+- accidental s2@0: 1 -> 0
+- duration s2@0: 2 -> 16
+- move s2@1/2: 1/2 -> 1/16
+- duration s2@1/16: 2 -> 6
+- tie s2@1/16: None -> start
+- pitch s2@1/4: G4 -> E4
+- duration s2@1/4: 2 -> 8
+- tie s2@1/4: None -> stop
+- rest s2@1/2: + rest/2
+- pitch s2@9/16: C5 -> C4
+- accidental s2@9/16: 1 -> 0
+- move s2@9/16: 9/16 -> 1/2
+- duration s2@1/2: 2 -> 16
+- move s2@1: 1 -> 9/16
+- duration s2@9/16: 2 -> 6
+- tie s2@9/16: None -> start
+- delete_note s2@3/4: - G4/2
+- pitch s2@3/4: C5 -> E4
+- accidental s2@3/4: 1 -> 0
+- duration s2@3/4: 2 -> 8
+- tie s2@3/4: None -> stop
+- rest s3@1/16: - rest/2
+- delete_note s3@1/16: - G3/16
+- delete_note s3@1/16: - Bb3/6 tie=start
+- delete_note s3@1/16: - Bb3/8 tie=stop
+
+## bar 6
+- duration s1@0: 32 -> 4
+- insert_note s1@1/8: + F#4/2
+- insert_note s1@3/16: + A4/2
+- insert_note s1@1/4: + D5/2
+- insert_note s1@5/16: + F#4/2
+- insert_note s1@3/8: + A4/2
+- insert_note s1@7/16: + D5/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + F#4/2
+- insert_note s1@11/16: + A4/2
+- insert_note s1@3/4: + D5/2
+- insert_note s1@13/16: + F#4/2
+- insert_note s1@7/8: + A4/2
+- insert_note s1@15/16: + D5/2
+- duration s2@0: 4 -> 2
+- pitch s2@1/16: D4 -> C4
+- move s2@1/16: 1/16 -> 0
+- duration s2@0: 2 -> 16
+- delete_note s2@1/2: - A4/2
+- pitch s2@1/2: D5 -> D4
+- move s2@1/2: 1/2 -> 1/16
+- duration s2@1/16: 2 -> 6
+- tie s2@1/16: None -> start
+- duration s2@1/4: 2 -> 8
+- tie s2@1/4: None -> stop
+- delete_note s2@1/2: - A4/2
+- move s2@9/16: 9/16 -> 1/2
+- duration s2@1/2: 4 -> 2
+- pitch s2@1/2: D5 -> C4
+- duration s2@1/2: 2 -> 16
+- move s2@1: 1 -> 9/16
+- duration s2@9/16: 2 -> 6
+- tie s2@9/16: None -> start
+- delete_note s2@3/4: - A4/2
+- delete_note s2@3/4: - D5/2
+- delete_note s2@13/16: - A4/2
+- delete_note s2@13/16: - D5/2
+- duration s2@3/4: 2 -> 8
+- tie s2@3/4: None -> stop
+- rest s3@0: - rest/2
+- delete_note s3@0: - F3/16
+- delete_note s3@0: - F3/16
+- delete_note s3@0: - A3/6 tie=start
+- delete_note s3@0: - A3/8 tie=stop
+- rest s3@0: - rest/2
+- delete_note s3@0: - A3/6 tie=start
+- delete_note s3@0: - A3/8 tie=stop
+
+## bar 7
+- duration s1@0: 36 -> 4
+- insert_note s1@1/8: + G4/2
+- insert_note s1@3/16: + D5/2
+- insert_note s1@1/4: + G5/2
+- insert_note s1@5/16: + G4/2
+- insert_note s1@3/8: + D5/2
+- insert_note s1@7/16: + G5/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + G4/2
+- insert_note s1@11/16: + D5/2
+- insert_note s1@3/4: + G5/2
+- insert_note s1@13/16: + G4/2
+- insert_note s1@7/8: + D5/2
+- insert_note s1@15/16: + G5/2
+- duration s2@0: 4 -> 2
+- insert_note s2@0: + B3/16
+- duration s2@1/16: 2 -> 6
+- tie s2@1/16: None -> start
+- delete_note s2@1/4: - F4/2
+- delete_note s2@1/4: - B4/2
+- delete_note s2@5/16: - F4/2
+- duration s2@1/4: 2 -> 8
+- tie s2@1/4: None -> stop
+- move s2@9/16: 9/16 -> 1/2
+- duration s2@1/2: 4 -> 2
+- pitch s2@1/2: B4 -> B3
+- duration s2@1/2: 2 -> 16
+- delete_note s2@3/4: - B4/2
+- delete_note s2@13/16: - F4/2
+- delete_note s2@13/16: - B4/2
+- move s2@1: 1 -> 9/16
+- duration s2@9/16: 8 -> 6
+- tie s2@9/16: None -> start
+- duration s2@3/4: 2 -> 8
+- tie s2@3/4: None -> stop
+- delete_note s2@3/4: - F4/8
+- rest s3@0: - rest/2
+- delete_note s3@0: - F3/16
+- delete_note s3@0: - F3/16
+- delete_note s3@0: - Ab3/6 tie=start
+- delete_note s3@0: - Ab3/8 tie=stop
+- rest s3@0: - rest/2
+- delete_note s3@0: - Ab3/6 tie=start
+- delete_note s3@0: - Ab3/8 tie=stop
+
+## bar 8
+- split_bar: bar 8 at 3/8
+- duration s1@0: 32 -> 4
+- insert_note s1@1/8: + E4/2
+- insert_note s1@3/16: + G4/2
+- insert_note s1@1/4: + C5/2
+- insert_note s1@5/16: + E4/2
+- insert_note s1@3/8: + G4/2
+- insert_note s1@7/16: + C5/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + E4/2
+- insert_note s1@11/16: + G4/2
+- insert_note s1@3/4: + C5/2
+- insert_note s1@13/16: + E4/2
+- insert_note s1@7/8: + G4/2
+- insert_note s1@15/16: + C5/2
+- duration s2@0: 4 -> 2
+- insert_note s2@0: + B3/16
+- duration s2@1/16: 2 -> 6
+- tie s2@1/16: None -> start
+- pitch s2@1/4: G4 -> C4
+- duration s2@1/4: 2 -> 8
+- tie s2@1/4: None -> stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + B3/16
+- pitch s2@9/16: C5 -> C4
+- duration s2@9/16: 2 -> 6
+- tie s2@9/16: None -> start
+- duration s2@3/4: 2 -> 8
+- tie s2@3/4: None -> stop
+- rest s3@0: - rest/2
+- delete_note s3@0: - E3/16
+- delete_note s3@0: - G3/6 tie=start
+- delete_note s3@0: - G3/8 tie=stop
+
+## bar 9
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + E4/2
+- insert_note s1@3/16: + G4/2
+- insert_note s1@1/4: + C5/2
+- insert_note s1@5/16: + E4/2
+- insert_note s1@3/8: + G4/2
+- insert_note s1@7/16: + C5/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + E4/2
+- insert_note s1@11/16: + G4/2
+- insert_note s1@3/4: + C5/2
+- insert_note s1@13/16: + E4/2
+- insert_note s1@7/8: + G4/2
+- insert_note s1@15/16: + C5/2
+- move s2@1/8: 1/8 -> 0
+- duration s2@0: 4 -> 2
+- pitch s2@0: G4 -> A3
+- duration s2@0: 2 -> 16
+- pitch s2@0: C5 -> C4
+- move s2@0: 0 -> 1/16
+- duration s2@1/16: 2 -> 6
+- tie s2@1/16: None -> start
+- move s2@11/16: 11/16 -> 1/4
+- duration s2@1/4: 2 -> 8
+- tie s2@1/4: None -> stop
+- rest s2@1/2: + rest/2
+- delete_note s2@9/16: - G4/2
+- pitch s2@9/16: C5 -> A3
+- move s2@9/16: 9/16 -> 1/2
+- duration s2@1/2: 2 -> 16
+- move s2@1: 1 -> 9/16
+- duration s2@9/16: 2 -> 6
+- tie s2@9/16: None -> start
+- delete_note s2@3/4: - G4/2
+- pitch s2@3/4: C5 -> C4
+- duration s2@3/4: 2 -> 8
+- tie s2@3/4: None -> stop
+- rest s3@1/8: - rest/2
+- delete_note s3@1/8: - E3/16
+- delete_note s3@1/8: - G3/6 tie=start
+- delete_note s3@1/8: - G3/8 tie=stop
+
+## bar 10
+- split_bar: bar 10 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + D4/2
+- insert_note s1@3/16: + F#4/2
+- insert_note s1@1/4: + C5/2
+- insert_note s1@5/16: + D4/2
+- insert_note s1@3/8: + F#4/2
+- insert_note s1@7/16: + C5/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + D4/2
+- insert_note s1@11/16: + F#4/2
+- insert_note s1@3/4: + C5/2
+- insert_note s1@13/16: + D4/2
+- insert_note s1@7/8: + F#4/2
+- insert_note s1@15/16: + C5/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + D3/16
+- insert_note s2@1/16: + A3/6 tie=start
+- insert_note s2@1/4: + A3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + D3/16
+- insert_note s2@9/16: + A3/6 tie=start
+- insert_note s2@3/4: + A3/8 tie=stop
+
+## bar 11
+- split_bar: bar 11 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + D4/2
+- insert_note s1@3/16: + G4/2
+- insert_note s1@1/4: + B4/2
+- insert_note s1@5/16: + D4/2
+- insert_note s1@3/8: + G4/2
+- insert_note s1@7/16: + B4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + D4/2
+- insert_note s1@11/16: + G4/2
+- insert_note s1@3/4: + B4/2
+- insert_note s1@13/16: + D4/2
+- insert_note s1@7/8: + G4/2
+- insert_note s1@15/16: + B4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + G3/16
+- insert_note s2@1/16: + B3/6 tie=start
+- insert_note s2@1/4: + B3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + G3/16
+- insert_note s2@9/16: + B3/6 tie=start
+- insert_note s2@3/4: + B3/8 tie=stop
+
+## bar 12
+- split_bar: bar 12 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + E4/2
+- insert_note s1@3/16: + G4/2
+- insert_note s1@1/4: + C#5/2
+- insert_note s1@5/16: + E4/2
+- insert_note s1@3/8: + G4/2
+- insert_note s1@7/16: + C#5/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + E4/2
+- insert_note s1@11/16: + G4/2
+- insert_note s1@3/4: + C#5/2
+- insert_note s1@13/16: + E4/2
+- insert_note s1@7/8: + G4/2
+- insert_note s1@15/16: + C#5/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + G3/16
+- insert_note s2@1/16: + Bb3/6 tie=start
+- insert_note s2@1/4: + Bb3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + G3/16
+- insert_note s2@9/16: + Bb3/6 tie=start
+- insert_note s2@3/4: + Bb3/8 tie=stop
+
+## bar 13
+- split_bar: bar 13 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + D4/2
+- insert_note s1@3/16: + A4/2
+- insert_note s1@1/4: + D5/2
+- insert_note s1@5/16: + D4/2
+- insert_note s1@3/8: + A4/2
+- insert_note s1@7/16: + D5/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + D4/2
+- insert_note s1@11/16: + A4/2
+- insert_note s1@3/4: + D5/2
+- insert_note s1@13/16: + D4/2
+- insert_note s1@7/8: + A4/2
+- insert_note s1@15/16: + D5/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + F3/16
+- insert_note s2@1/16: + A3/6 tie=start
+- insert_note s2@1/4: + A3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + F3/16
+- insert_note s2@9/16: + A3/6 tie=start
+- insert_note s2@3/4: + A3/8 tie=stop
+
+## bar 14
+- split_bar: bar 14 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + D4/2
+- insert_note s1@3/16: + F4/2
+- insert_note s1@1/4: + B4/2
+- insert_note s1@5/16: + D4/2
+- insert_note s1@3/8: + F4/2
+- insert_note s1@7/16: + B4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + D4/2
+- insert_note s1@11/16: + F4/2
+- insert_note s1@3/4: + B4/2
+- insert_note s1@13/16: + D4/2
+- insert_note s1@7/8: + F4/2
+- insert_note s1@15/16: + B4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + F3/16
+- insert_note s2@1/16: + Ab3/6 tie=start
+- insert_note s2@1/4: + Ab3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + F3/16
+- insert_note s2@9/16: + Ab3/6 tie=start
+- insert_note s2@3/4: + Ab3/8 tie=stop
+
+## bar 15
+- split_bar: bar 15 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + C4/2
+- insert_note s1@3/16: + G4/2
+- insert_note s1@1/4: + C5/2
+- insert_note s1@5/16: + C4/2
+- insert_note s1@3/8: + G4/2
+- insert_note s1@7/16: + C5/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + C4/2
+- insert_note s1@11/16: + G4/2
+- insert_note s1@3/4: + C5/2
+- insert_note s1@13/16: + C4/2
+- insert_note s1@7/8: + G4/2
+- insert_note s1@15/16: + C5/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + E3/16
+- insert_note s2@1/16: + G3/6 tie=start
+- insert_note s2@1/4: + G3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + E3/16
+- insert_note s2@9/16: + G3/6 tie=start
+- insert_note s2@3/4: + G3/8 tie=stop
+
+## bar 16
+- split_bar: bar 16 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + A3/2
+- insert_note s1@3/16: + C4/2
+- insert_note s1@1/4: + F4/2
+- insert_note s1@5/16: + A3/2
+- insert_note s1@3/8: + C4/2
+- insert_note s1@7/16: + F4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + A3/2
+- insert_note s1@11/16: + C4/2
+- insert_note s1@3/4: + F4/2
+- insert_note s1@13/16: + A3/2
+- insert_note s1@7/8: + C4/2
+- insert_note s1@15/16: + F4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + E3/16
+- insert_note s2@1/16: + F3/6 tie=start
+- insert_note s2@1/4: + F3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + E3/16
+- insert_note s2@9/16: + F3/6 tie=start
+- insert_note s2@3/4: + F3/8 tie=stop
+
+## bar 17
+- split_bar: bar 17 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + A3/2
+- insert_note s1@3/16: + C4/2
+- insert_note s1@1/4: + F4/2
+- insert_note s1@5/16: + A3/2
+- insert_note s1@3/8: + C4/2
+- insert_note s1@7/16: + F4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + A3/2
+- insert_note s1@11/16: + C4/2
+- insert_note s1@3/4: + F4/2
+- insert_note s1@13/16: + A3/2
+- insert_note s1@7/8: + C4/2
+- insert_note s1@15/16: + F4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + D3/16
+- insert_note s2@1/16: + F3/6 tie=start
+- insert_note s2@1/4: + F3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + D3/16
+- insert_note s2@9/16: + F3/6 tie=start
+- insert_note s2@3/4: + F3/8 tie=stop
+
+## bar 18
+- split_bar: bar 18 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + G3/2
+- insert_note s1@3/16: + B3/2
+- insert_note s1@1/4: + F4/2
+- insert_note s1@5/16: + G3/2
+- insert_note s1@3/8: + B3/2
+- insert_note s1@7/16: + F4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + G3/2
+- insert_note s1@11/16: + B3/2
+- insert_note s1@3/4: + F4/2
+- insert_note s1@13/16: + G3/2
+- insert_note s1@7/8: + B3/2
+- insert_note s1@15/16: + F4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + G2/16
+- insert_note s2@1/16: + D3/6 tie=start
+- insert_note s2@1/4: + D3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + G2/16
+- insert_note s2@9/16: + D3/6 tie=start
+- insert_note s2@3/4: + D3/8 tie=stop
+
+## bar 19
+- split_bar: bar 19 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + G3/2
+- insert_note s1@3/16: + C4/2
+- insert_note s1@1/4: + E4/2
+- insert_note s1@5/16: + G3/2
+- insert_note s1@3/8: + C4/2
+- insert_note s1@7/16: + E4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + G3/2
+- insert_note s1@11/16: + C4/2
+- insert_note s1@3/4: + E4/2
+- insert_note s1@13/16: + G3/2
+- insert_note s1@7/8: + C4/2
+- insert_note s1@15/16: + E4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + C3/16
+- insert_note s2@1/16: + E3/6 tie=start
+- insert_note s2@1/4: + E3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + C3/16
+- insert_note s2@9/16: + E3/6 tie=start
+- insert_note s2@3/4: + E3/8 tie=stop
+
+## bar 20
+- split_bar: bar 20 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + Bb3/2
+- insert_note s1@3/16: + C4/2
+- insert_note s1@1/4: + E4/2
+- insert_note s1@5/16: + Bb3/2
+- insert_note s1@3/8: + C4/2
+- insert_note s1@7/16: + E4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + Bb3/2
+- insert_note s1@11/16: + C4/2
+- insert_note s1@3/4: + E4/2
+- insert_note s1@13/16: + Bb3/2
+- insert_note s1@7/8: + C4/2
+- insert_note s1@15/16: + E4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + C3/16
+- insert_note s2@1/16: + G3/6 tie=start
+- insert_note s2@1/4: + G3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + C3/16
+- insert_note s2@9/16: + G3/6 tie=start
+- insert_note s2@3/4: + G3/8 tie=stop
+
+## bar 21
+- split_bar: bar 21 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + A3/2
+- insert_note s1@3/16: + C4/2
+- insert_note s1@1/4: + E4/2
+- insert_note s1@5/16: + A3/2
+- insert_note s1@3/8: + C4/2
+- insert_note s1@7/16: + E4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + A3/2
+- insert_note s1@11/16: + C4/2
+- insert_note s1@3/4: + E4/2
+- insert_note s1@13/16: + A3/2
+- insert_note s1@7/8: + C4/2
+- insert_note s1@15/16: + E4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + F2/16
+- insert_note s2@1/16: + F3/6 tie=start
+- insert_note s2@1/4: + F3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + F2/16
+- insert_note s2@9/16: + F3/6 tie=start
+- insert_note s2@3/4: + F3/8 tie=stop
+
+## bar 22
+- split_bar: bar 22 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + A3/2
+- insert_note s1@3/16: + C4/2
+- insert_note s1@1/4: + Eb4/2
+- insert_note s1@5/16: + A3/2
+- insert_note s1@3/8: + C4/2
+- insert_note s1@7/16: + Eb4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + A3/2
+- insert_note s1@11/16: + C4/2
+- insert_note s1@3/4: + Eb4/2
+- insert_note s1@13/16: + A3/2
+- insert_note s1@7/8: + C4/2
+- insert_note s1@15/16: + Eb4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + F#2/16
+- insert_note s2@1/16: + C3/6 tie=start
+- insert_note s2@1/4: + C3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + F#2/16
+- insert_note s2@9/16: + C3/6 tie=start
+- insert_note s2@3/4: + C3/8 tie=stop
+
+## bar 23
+- split_bar: bar 23 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + B3/2
+- insert_note s1@3/16: + C4/2
+- insert_note s1@1/4: + D4/2
+- insert_note s1@5/16: + B3/2
+- insert_note s1@3/8: + C4/2
+- insert_note s1@7/16: + D4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + B3/2
+- insert_note s1@11/16: + C4/2
+- insert_note s1@3/4: + D4/2
+- insert_note s1@13/16: + B3/2
+- insert_note s1@7/8: + C4/2
+- insert_note s1@15/16: + D4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + Ab2/16
+- insert_note s2@1/16: + F3/6 tie=start
+- insert_note s2@1/4: + F3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + Ab2/16
+- insert_note s2@9/16: + F3/6 tie=start
+- insert_note s2@3/4: + F3/8 tie=stop
+
+## bar 24
+- split_bar: bar 24 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + G3/2
+- insert_note s1@3/16: + B3/2
+- insert_note s1@1/4: + D4/2
+- insert_note s1@5/16: + G3/2
+- insert_note s1@3/8: + B3/2
+- insert_note s1@7/16: + D4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + G3/2
+- insert_note s1@11/16: + B3/2
+- insert_note s1@3/4: + D4/2
+- insert_note s1@13/16: + G3/2
+- insert_note s1@7/8: + B3/2
+- insert_note s1@15/16: + D4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + G2/16
+- insert_note s2@1/16: + F3/6 tie=start
+- insert_note s2@1/4: + F3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + G2/16
+- insert_note s2@9/16: + F3/6 tie=start
+- insert_note s2@3/4: + F3/8 tie=stop
+
+## bar 25
+- split_bar: bar 25 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + G3/2
+- insert_note s1@3/16: + C4/2
+- insert_note s1@1/4: + E4/2
+- insert_note s1@5/16: + G3/2
+- insert_note s1@3/8: + C4/2
+- insert_note s1@7/16: + E4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + G3/2
+- insert_note s1@11/16: + C4/2
+- insert_note s1@3/4: + E4/2
+- insert_note s1@13/16: + G3/2
+- insert_note s1@7/8: + C4/2
+- insert_note s1@15/16: + E4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + G2/16
+- insert_note s2@1/16: + E3/6 tie=start
+- insert_note s2@1/4: + E3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + G2/16
+- insert_note s2@9/16: + E3/6 tie=start
+- insert_note s2@3/4: + E3/8 tie=stop
+
+## bar 26
+- split_bar: bar 26 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + G3/2
+- insert_note s1@3/16: + C4/2
+- insert_note s1@1/4: + F4/2
+- insert_note s1@5/16: + G3/2
+- insert_note s1@3/8: + C4/2
+- insert_note s1@7/16: + F4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + G3/2
+- insert_note s1@11/16: + C4/2
+- insert_note s1@3/4: + F4/2
+- insert_note s1@13/16: + G3/2
+- insert_note s1@7/8: + C4/2
+- insert_note s1@15/16: + F4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + G2/16
+- insert_note s2@1/16: + D3/6 tie=start
+- insert_note s2@1/4: + D3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + G2/16
+- insert_note s2@9/16: + D3/6 tie=start
+- insert_note s2@3/4: + D3/8 tie=stop
+
+## bar 27
+- split_bar: bar 27 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + G3/2
+- insert_note s1@3/16: + B3/2
+- insert_note s1@1/4: + F4/2
+- insert_note s1@5/16: + G3/2
+- insert_note s1@3/8: + B3/2
+- insert_note s1@7/16: + F4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + G3/2
+- insert_note s1@11/16: + B3/2
+- insert_note s1@3/4: + F4/2
+- insert_note s1@13/16: + G3/2
+- insert_note s1@7/8: + B3/2
+- insert_note s1@15/16: + F4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + G2/16
+- insert_note s2@1/16: + D3/6 tie=start
+- insert_note s2@1/4: + D3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + G2/16
+- insert_note s2@9/16: + D3/6 tie=start
+- insert_note s2@3/4: + D3/8 tie=stop
+
+## bar 28
+- split_bar: bar 28 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + A3/2
+- insert_note s1@3/16: + C4/2
+- insert_note s1@1/4: + F#4/2
+- insert_note s1@5/16: + A3/2
+- insert_note s1@3/8: + C4/2
+- insert_note s1@7/16: + F#4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + A3/2
+- insert_note s1@11/16: + C4/2
+- insert_note s1@3/4: + F#4/2
+- insert_note s1@13/16: + A3/2
+- insert_note s1@7/8: + C4/2
+- insert_note s1@15/16: + F#4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + G2/16
+- insert_note s2@1/16: + Eb3/6 tie=start
+- insert_note s2@1/4: + Eb3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + G2/16
+- insert_note s2@9/16: + Eb3/6 tie=start
+- insert_note s2@3/4: + Eb3/8 tie=stop
+
+## bar 29
+- split_bar: bar 29 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + G3/2
+- insert_note s1@3/16: + C4/2
+- insert_note s1@1/4: + G4/2
+- insert_note s1@5/16: + G3/2
+- insert_note s1@3/8: + C4/2
+- insert_note s1@7/16: + G4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + G3/2
+- insert_note s1@11/16: + C4/2
+- insert_note s1@3/4: + G4/2
+- insert_note s1@13/16: + G3/2
+- insert_note s1@7/8: + C4/2
+- insert_note s1@15/16: + G4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + G2/16
+- insert_note s2@1/16: + E3/6 tie=start
+- insert_note s2@1/4: + E3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + G2/16
+- insert_note s2@9/16: + E3/6 tie=start
+- insert_note s2@3/4: + E3/8 tie=stop
+
+## bar 30
+- split_bar: bar 30 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + G3/2
+- insert_note s1@3/16: + C4/2
+- insert_note s1@1/4: + F4/2
+- insert_note s1@5/16: + G3/2
+- insert_note s1@3/8: + C4/2
+- insert_note s1@7/16: + F4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + G3/2
+- insert_note s1@11/16: + C4/2
+- insert_note s1@3/4: + F4/2
+- insert_note s1@13/16: + G3/2
+- insert_note s1@7/8: + C4/2
+- insert_note s1@15/16: + F4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + G2/16
+- insert_note s2@1/16: + D3/6 tie=start
+- insert_note s2@1/4: + D3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + G2/16
+- insert_note s2@9/16: + D3/6 tie=start
+- insert_note s2@3/4: + D3/8 tie=stop
+
+## bar 31
+- split_bar: bar 31 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + G3/2
+- insert_note s1@3/16: + B3/2
+- insert_note s1@1/4: + F4/2
+- insert_note s1@5/16: + G3/2
+- insert_note s1@3/8: + B3/2
+- insert_note s1@7/16: + F4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + G3/2
+- insert_note s1@11/16: + B3/2
+- insert_note s1@3/4: + F4/2
+- insert_note s1@13/16: + G3/2
+- insert_note s1@7/8: + B3/2
+- insert_note s1@15/16: + F4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + G2/16
+- insert_note s2@1/16: + D3/6 tie=start
+- insert_note s2@1/4: + D3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + G2/16
+- insert_note s2@9/16: + D3/6 tie=start
+- insert_note s2@3/4: + D3/8 tie=stop
+
+## bar 32
+- split_bar: bar 32 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + G3/2
+- insert_note s1@3/16: + Bb3/2
+- insert_note s1@1/4: + E4/2
+- insert_note s1@5/16: + G3/2
+- insert_note s1@3/8: + Bb3/2
+- insert_note s1@7/16: + E4/2
+- rest s1@1/2: + rest/4
+- insert_note s1@5/8: + G3/2
+- insert_note s1@11/16: + Bb3/2
+- insert_note s1@3/4: + E4/2
+- insert_note s1@13/16: + G3/2
+- insert_note s1@7/8: + Bb3/2
+- insert_note s1@15/16: + E4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + C2/16
+- insert_note s2@1/16: + C3/6 tie=start
+- insert_note s2@1/4: + C3/8 tie=stop
+- rest s2@1/2: + rest/2
+- insert_note s2@1/2: + C2/16
+- insert_note s2@9/16: + C3/6 tie=start
+- insert_note s2@3/4: + C3/8 tie=stop
+
+## bar 33
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- merge_bar: bar 33 + bar 34
+- clef s1@0: treble -> bass
+- insert_note s1@1/8: + F3/2
+- insert_note s1@3/8: + C4/2
+- insert_note s1@9/16: + A3/2
+- pitch s1@5/8: F4 -> F3
+- rest s1@11/16: - rest/4
+- delete_note s1@3/4: - C4/2
+- pitch s1@3/4: F4 -> F3
+- pitch s1@13/16: A3 -> D3
+- pitch s1@7/8: C4 -> F3
+- pitch s1@15/16: F4 -> D3
+- rest s1@1: - rest/42
+- rest s1@1: - rest/32
+- rest s1@1: - rest/32
+- rest s1@1: - rest/32
+- rest s1@1: - rest/32
+- rest s1@1: - rest/32
+- rest s1@1: - rest/30
+- rest s1@1: - rest/32
+- rest s1@1: - rest/32
+- rest s1@1: - rest/30
+- rest s1@1: - rest/30
+- rest s1@1: - rest/32
+- rest s1@1: - rest/32
+- rest s1@1: - rest/32
+- rest s1@1: - rest/32
+- rest s1@1: - rest/32
+- duration s2@0: 32 -> 2
+- rest s2@1/16: - rest/4
+- rest s2@1/16: - rest/4
+- delete_note s2@0: - D3/2
+- rest s2@0: - rest/4
+- delete_note s2@-1/16: - G3/2
+- delete_note s2@-1/16: - G3/2
+- delete_note s2@-1/16: - G3/2
+- delete_note s2@-1/16: - G3/2
+- delete_note s2@-1/16: - G3/2
+- delete_note s2@-1/16: - G3/2
+- delete_note s2@-1/16: - A3/2
+- delete_note s2@-1/16: - A3/2
+- delete_note s2@-1/16: - A3/2
+- delete_note s2@-1/16: - Bb3/2
+- delete_note s2@-1/16: - B3/2
+- delete_note s2@-1/16: - F4/2
+- rest s2@0: - rest/4
+- delete_note s2@-1/16: - D3/2
+- delete_note s2@-1/16: - A3/2
+- delete_note s2@-1/16: - D4/2
+- delete_note s2@-1/16: - D4/2
+- delete_note s2@-1/16: - Eb4/2
+- delete_note s2@-1/16: - E4/2
+- delete_note s2@-1/16: - E4/2
+- delete_note s2@-1/16: - E4/2
+- delete_note s2@-1/16: - F4/2
+- delete_note s2@-1/16: - F4/2
+- delete_note s2@-1/16: - F4/2
+- delete_note s2@-1/16: - F4/2
+- rest s2@0: - rest/4
+- delete_note s2@-1/16: - D3/2
+- delete_note s2@-1/16: - A3/2
+- rest s2@0: - rest/4
+- delete_note s2@-1/16: - D3/2
+- delete_note s2@-1/16: - A3/2
+- delete_note s2@-1/16: - Bb3/2
+- delete_note s2@-1/16: - B3/2
+- delete_note s2@-1/16: - B3/2
+- delete_note s2@-1/16: - B3/2
+- delete_note s2@-1/16: - C4/2
+- delete_note s2@-1/16: - C4/2
+- delete_note s2@-1/16: - C4/2
+- delete_note s2@-1/16: - C4/2
+- delete_note s2@-1/16: - C4/2
+- delete_note s2@-1/16: - C4/2
+- rest s2@0: - rest/4
+- delete_note s2@-1/16: - A2/2
+- delete_note s2@-1/16: - D3/2
+- delete_note s2@-1/16: - G3/2
+- delete_note s2@-1/16: - G3/2
+- delete_note s2@-1/16: - G3/2
+- delete_note s2@-1/16: - G3/2
+- delete_note s2@-1/16: - G3/2
+- delete_note s2@-1/16: - G3/2
+- delete_note s2@-1/16: - A3/2
+- delete_note s2@-1/16: - A3/2
+- delete_note s2@-1/16: - Bb3/2
+- delete_note s2@-1/16: - B3/2
+- rest s2@0: - rest/4
+- delete_note s2@-1/16: - F2/2
+- delete_note s2@-1/16: - D3/2
+- delete_note s2@-1/16: - D4/2
+- delete_note s2@-1/16: - D4/2
+- delete_note s2@-1/16: - Eb4/2
+- delete_note s2@-1/16: - E4/2
+- delete_note s2@-1/16: - E4/2
+- delete_note s2@-1/16: - E4/2
+- delete_note s2@-1/16: - F4/2
+- delete_note s2@-1/16: - F4/2
+- delete_note s2@-1/16: - F4/2
+- delete_note s2@-1/16: - F4/2
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- rest s2@0: - rest/4
+- delete_note s2@0: - F2/2
+- delete_note s2@0: - G2/2
+- delete_note s2@0: - B2/2
+- delete_note s2@0: - B2/2
+- delete_note s2@0: - F3/2
+- delete_note s2@0: - F3/2
+- delete_note s2@0: - F3/2
+- delete_note s2@0: - F3/2
+- delete_note s2@0: - F3/2
+- delete_note s2@0: - F3/2
+- delete_note s2@0: - F3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - G3/2
+- delete_note s2@0: - A3/2
+- delete_note s2@0: - A3/2
+- delete_note s2@0: - A3/2
+- delete_note s2@0: - A3/2
+- delete_note s2@0: - A3/2
+- delete_note s2@0: - A3/2
+- delete_note s2@0: - Bb3/2
+- delete_note s2@0: - Bb3/2
+- delete_note s2@0: - Bb3/2
+- delete_note s2@0: - Bb3/2
+- delete_note s2@0: - Bb3/2
+- delete_note s2@0: - B3/2
+- delete_note s2@0: - B3/2
+- delete_note s2@0: - B3/2
+- delete_note s2@0: - B3/2
+- delete_note s2@0: - B3/2
+- delete_note s2@0: - B3/2
+- delete_note s2@0: - B3/2
+- delete_note s2@0: - B3/2
+- delete_note s2@0: - B3/2
+- delete_note s2@0: - B3/2
+- delete_note s2@0: - B3/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - C4/2
+- delete_note s2@0: - D4/2
+- delete_note s2@0: - D4/2
+- delete_note s2@0: - D4/2
+- delete_note s2@0: - D4/2
+- delete_note s2@0: - Eb4/2
+- delete_note s2@0: - Eb4/2
+- delete_note s2@0: - E4/2
+- delete_note s2@0: - E4/2
+- delete_note s2@0: - E4/2
+- delete_note s2@0: - E4/2
+- delete_note s2@0: - E4/2
+- delete_note s2@0: - E4/2
+- delete_note s2@0: - F4/2
+- delete_note s2@0: - F4/2
+- delete_note s2@0: - F4/2
+- delete_note s2@0: - F4/2
+- delete_note s2@0: - F4/2
+- delete_note s2@0: - F4/2
+- delete_note s2@0: - F4/2
+- delete_note s2@0: - F4/2
+- pitch s2@0: C4 -> C2
+- duration s2@0: 2 -> 32
+- clef s2@0: treble -> bass
+- pitch s2@0: C4 -> C3
+- move s2@0: 0 -> 1/16
+- duration s2@1/16: 2 -> 6
+- tie s2@1/16: None -> start
+- pitch s2@0: C4 -> C3
+- move s2@0: 0 -> 1/4
+- duration s2@1/4: 2 -> 8
+- tie s2@1/4: None -> start
+- delete_note s2@19/16: - E4/2
+- delete_note s2@19/16: - G3/2
+- delete_note s2@19/16: - G3/2
+- delete_note s2@19/16: - A3/2
+- rest s2@19/16: - rest/4
+- rest s2@19/16: - rest/4
+- delete_note s2@9/8: - C4/2
+- rest s2@9/8: - rest/4
+- delete_note s2@17/16: - C4/2
+- delete_note s2@17/16: - G3/2
+- rest s2@17/16: - rest/4
+- delete_note s2@17/16: - G3/2
+- delete_note s2@17/16: - G3/2
+- delete_note s2@17/16: - A3/2
+- delete_note s2@17/16: - C4/2
+- delete_note s2@17/16: - C4/2
+- delete_note s2@17/16: - C4/2
+- delete_note s2@17/16: - C4/2
+- delete_note s2@17/16: - C4/2
+- delete_note s2@17/16: - E4/2
+- delete_note s2@17/16: - E4/2
+- delete_note s2@17/16: - E4/2
+- delete_note s2@17/16: - F#4/2
+- delete_note s2@17/16: - F#4/2
+- delete_note s2@17/16: - G4/2
+- delete_note s2@17/16: - G4/2
+- delete_note s2@13/8: - E4/2
+- delete_note s2@13/8: - G3/2
+- delete_note s2@13/8: - G3/2
+- delete_note s2@13/8: - A3/2
+- delete_note s2@13/8: - C4/2
+- delete_note s2@13/8: - C4/2
+- delete_note s2@13/8: - C4/2
+- delete_note s2@13/8: - E4/2
+- delete_note s2@13/8: - F#4/2
+- delete_note s2@13/8: - F#4/2
+- delete_note s2@13/8: - G4/2
+- delete_note s2@13/8: - G4/2
+- delete_note s2@33/16: - E4/2
+- delete_note s2@33/16: - G3/2
+- delete_note s2@17/8: - E4/2
+- pitch s2@33/16: C4 -> C3
+- move s2@33/16: 33/16 -> 1/2
+- duration s2@1/2: 2 -> 16
+- tie s2@1/2: None -> stop
+- rest s3@0: - rest/32
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- rest s3@0: - rest/2
+- delete_note s3@0: - B2/6 tie=start
+- delete_note s3@0: - B2/8 tie=both
+- delete_note s3@0: - B2/16 tie=stop
+- delete_note s3@0: - C3/16
+- delete_note s3@0: - C3/6 tie=start
+- delete_note s3@0: - C3/6 tie=start
+- delete_note s3@0: - C3/6 tie=start
+- delete_note s3@0: - C3/8 tie=stop
+- delete_note s3@0: - C3/8 tie=stop
+- delete_note s3@0: - C3/8 tie=both
+- delete_note s3@0: - C3/16 tie=stop
+- delete_note s3@0: - C3/6 tie=start
+- delete_note s3@0: - C3/6 tie=start
+- delete_note s3@0: - C3/8 tie=stop
+- delete_note s3@0: - C3/8 tie=stop
+- delete_note s3@0: - D3/6 tie=start
+- delete_note s3@0: - D3/6 tie=start
+- delete_note s3@0: - D3/6 tie=start
+- delete_note s3@0: - D3/6 tie=start
+- delete_note s3@0: - D3/8 tie=stop
+- delete_note s3@0: - D3/8 tie=stop
+- delete_note s3@0: - D3/8 tie=stop
+- delete_note s3@0: - D3/8 tie=stop
+- delete_note s3@0: - D3/6 tie=start
+- delete_note s3@0: - D3/6 tie=start
+- delete_note s3@0: - D3/6 tie=start
+- delete_note s3@0: - D3/6 tie=start
+- delete_note s3@0: - D3/8 tie=stop
+- delete_note s3@0: - D3/8 tie=stop
+- delete_note s3@0: - D3/8 tie=stop
+- delete_note s3@0: - D3/8 tie=stop
+- delete_note s3@0: - Eb3/4 tie=start
+- delete_note s3@0: - Eb3/8 tie=stop
+- delete_note s3@0: - Eb3/4 tie=start
+- delete_note s3@0: - Eb3/8 tie=stop
+- delete_note s3@0: - E3/4 tie=start
+- delete_note s3@0: - E3/4 tie=start
+- delete_note s3@0: - E3/8 tie=stop
+- delete_note s3@0: - E3/8 tie=stop
+- delete_note s3@0: - E3/4 tie=start
+- delete_note s3@0: - E3/4 tie=start
+- delete_note s3@0: - E3/4 tie=start
+- delete_note s3@0: - E3/8 tie=stop
+- delete_note s3@0: - E3/8 tie=stop
+- delete_note s3@0: - E3/8 tie=stop
+- delete_note s3@0: - E3/4 tie=start
+- delete_note s3@0: - E3/8 tie=stop
+- delete_note s3@0: - F3/6 tie=start
+- delete_note s3@0: - F3/6 tie=start
+- delete_note s3@0: - F3/6 tie=start
+- delete_note s3@0: - F3/8 tie=stop
+- delete_note s3@0: - F3/8 tie=stop
+- delete_note s3@0: - F3/8 tie=stop
+- delete_note s3@0: - F3/6 tie=start
+- delete_note s3@0: - F3/6 tie=start
+- delete_note s3@0: - F3/6 tie=start
+- delete_note s3@0: - F3/8 tie=stop
+- delete_note s3@0: - F3/8 tie=stop
+- delete_note s3@0: - F3/8 tie=stop
+- delete_note s3@0: - G3/6 tie=start
+- delete_note s3@0: - G3/8 tie=stop
+- delete_note s3@0: - G3/6 tie=start
+- delete_note s3@0: - G3/8 tie=stop
+- delete_note s3@1: - C2/16
+- delete_note s3@1: - C2/32
+- delete_note s3@1: - C2/32
+- delete_note s3@1: - C2/16
+- delete_note s3@1: - F2/16
+- delete_note s3@1: - F2/16
+- delete_note s3@1: - F#2/16
+- delete_note s3@1: - F#2/16
+- delete_note s3@1: - G2/16
+- delete_note s3@1: - G2/16
+- delete_note s3@1: - G2/16
+- delete_note s3@1: - G2/16
+- delete_note s3@1: - G2/16
+- delete_note s3@1: - G2/16
+- delete_note s3@1: - G2/16
+- delete_note s3@1: - G2/16
+- delete_note s3@1: - G2/16
+- delete_note s3@1: - G2/16
+- delete_note s3@1: - G2/16
+- delete_note s3@1: - G2/16
+- delete_note s3@1: - G2/16
+- delete_note s3@1: - Ab2/16
+- delete_note s3@1: - Ab2/16
+- delete_note s3@1: - C3/16
+- delete_note s3@1: - C3/16
+- delete_note s3@23/16: - G2/16
+- delete_note s3@23/16: - G2/16
+- delete_note s3@23/16: - G2/16
+
+## bar 34
+- split_bar: bar 34 at 0
+- rest s1@0: + rest/4
+- insert_note s1@1/8: + G4/2
+- insert_note s1@3/16: + B4/2
+- insert_note s1@1/4: + D5/2
+- insert_note s1@5/16: + F5/2
+- insert_note s1@3/8: + D5/2
+- insert_note s1@7/16: + B4/2
+- insert_note s1@1/2: + D5/2
+- insert_note s1@9/16: + B4/2
+- insert_note s1@5/8: + G4/2
+- insert_note s1@11/16: + B4/2
+- insert_note s1@3/4: + D4/2
+- insert_note s1@13/16: + F4/2
+- insert_note s1@7/8: + E4/2
+- insert_note s1@15/16: + D4/2
+- rest s2@0: + rest/2
+- insert_note s2@0: + C2/32
+- insert_note s2@1/16: + B2/6 tie=start
+- insert_note s2@1/4: + B2/8 tie=start
+- insert_note s2@1/2: + B2/16 tie=stop
+
+## bar 35
+- insert_note s1@0: + E4/32
+- insert_note s1@0: + G4/32 chord
+- insert_note s1@0: + C5/32 chord
+- rest s1@1: - rest/32
+- pitch s2@0: B2 -> C2
+- chord s2@0: True -> False
+- pitch s2@0: E3 -> C3
+- chord s2@0: True -> False
+- delete_note s2@0: - G2/32
+- delete_note s2@0: - A2/32 chord
+- delete_note s3@0: - C2/32
+- delete_note s3@0: - C3/32 chord

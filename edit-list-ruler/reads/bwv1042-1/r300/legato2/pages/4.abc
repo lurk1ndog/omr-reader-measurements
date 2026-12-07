@@ -1,0 +1,31 @@
+X:1
+%%score [ 1 2 3 4 5 ]
+L:1/8
+M:none
+I:linebreak $
+K:E
+V:1 treble nm="24" snm="24"
+V:2 treble nm="Alto" snm="A."
+V:3 treble nm="Piano" snm="Pno."
+V:4 alto nm="Tenor" snm="T."
+V:5 bass nm="Bass" snm="B."
+V:1
+ (B/d/^a/b/) (^E/c/g/b/) a/f/c/^A/ F/c/d/=e/ |!f! f/f/f/f/ f/f/f/f/ f/d/^B/G/ (F/G/B/)d/ |$
+ e/e/e/e/ e/e/e/e/ e/c/^A/F/ (E/F/A/)c/ | d/d/d/d/ d/d/d/d/ (e/f/g/e/) (d/e/f/d/) |$
+ (c/d/e/c/) (B/c/d/B/) (^A/B/c/A/) (E/F/G/E/) | (C/D/E/)C/ ^A,/B,/C/D/ E/F/G/^A/ B/c/d/(e/4f/4) |$
+V:2
+ z F z ^E F z z2 |!f! f/f/f/f/ f/f/f/f/ f2 z2 |$
+ e/e/e/e/ e/e/e/e/ e2 z2 | d/d/d/d/ d/d/d/d/ (e/f/g/e/) (d/e/f/d/) |$
+ (c/d/e/c/) (B/c/d/B/) (^A/B/c/A/) (E/F/G/E/) | (C/D/E/)C/ ^A,/B,/C/D/ E/F/G/^A/ B/c/d/(e/4f/4) |$
+V:3
+ z D z C C z z2 |!f! ^A/A/A/A/ A/A/A/A/ ^B2 z2 |$
+ c/c/c/c/ =B/B/B/B/ ^A2 z2 | B/B/B/B/ B/B/B/B/ B z ^A z |$
+ G z F z E z CD- | EC/D/ EC/B,/ ^A,2 z c |$
+V:4
+ z G, z C F, z z2 |!f! D/D/D/D/ D/D/D/D/ D2 z2 |$
+ G/G/G/G/ G/G/G/G/ F2 z2 | F/F/F/F/ F/F/F/F/ G z D z |$
+ E z B, z C z ^A,B,- | C^A,/B,/ CA,/B,/ C2 z F |$
+V:5
+ G, z C, z F,2 z2 |!f! D,/E,/F,/G,/ ^A,/B,/C/D/ G,2 z2 |$
+ C,/D,/E,/F,/ G,/^A,/B,/C/ F,2 z2 | B,,/C,/D,/E,/ F,/G,/^A,/B,/ G, G,,2 F,, |$
+ E,, E,2 D, C, C2 B, | ^A,4- A,F,G,A, |$

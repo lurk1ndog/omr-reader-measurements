@@ -1,0 +1,33 @@
+X:1
+T:Concerto in E maor
+C:ohann Sebastian Bach (1685-1750)
+%%score [ { 1 | 2 } 3 ] { 4 | 5 }
+L:1/8
+M:2/2
+I:linebreak $
+K:E
+V:1 treble nm="Allegro" snm="A."
+V:2 treble 
+V:3 treble 
+V:4 alto nm="Tenor" snm="T."
+V:5 bass 
+V:1
+ .E2 .G2 .B2 z G/A/ | BG/A/ Be BB/A/ GF/E/ | (A/B/c/A/) (G/A/B/G/) F/ B/c/d/ e/f/g/a/ |$
+ b/b/b/b/ b/b/b/b/ b/g/^e/c/ (B/c/e/)g/ | a/a/a/a/ a/a/a/a/ a/f/d/B/ (A/B/d/)f/ |$
+ g/g/g/g/ g/g/g/g/ (a/b/c'/a/) (g/a/b/g/) | (f/g/a/f/) (e/f/g/e/) (d/e/f/d/) (A/B/c/A/) |$
+V:2
+ .E2 .G2 .B2 z G/A/ | BG/A/ Be BB/A/ GF/E/ | (A/B/c/A/) (G/A/B/G/) F/ B/c/d/ e/f/g/a/ |$
+ b/b/b/b/ b/b/b/b/ b2 z2 | a/a/a/a/ a/a/a/a/ a2 z2 |$
+ g/g/g/g/ g/g/g/g/ (a/b/c'/a/) (g/a/b/g/) | (f/g/a/f/) (e/f/g/e/) (d/e/f/d/) (A/B/c/A/) |$
+V:3
+ .B,2 .E2 .G2 z E/F/ | GE/F/ GB GEEG- | G F2 E D2 z2 |$
+ d/d/d/d/ d/d/d/d/ c2 z2 | c/c/c/c/ c/c/c/c/ d2 z2 |$
+ e/e/e/e/ e/e/e/e/ e z d z | c z B z A z FG |$
+V:4
+ .G,2 .B,2 .E2 z B, | EB,ED EDB,B, | EDB,B, B,2 z2 |$
+ G/G/G/G/ G/G/G/G/ ^E2 z2 | F/F/F/F/ F/F/F/F/ F2 z2 |$
+ B/B/B/B/ B/B/B/B/ c z G z | A z E z F z DE |$
+V:5
+ .E,2 .E,,2 .E,2 z E,, | E,G,/F,/ E,G,/F,/ E,G,/F,/ E,D, | C,D,E,E,, B,,2 z2 |$
+ G,,/A,,/B,,/C,/ D,/E,/F,/G,/ C,2 z2 | F,,/G,,/A,,/B,,/ C,/D,/E,/F,/ B,,2 z2 |$
+ E,,/F,,/G,,/A,,/ B,,/C,/D,/E,/ C, C2 B, | A, A,,2 G,, F,, F,2 E, |$

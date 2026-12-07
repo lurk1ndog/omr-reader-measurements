@@ -1,0 +1,31 @@
+X:1
+%%score [ 1 2 3 4 ] { 5 }
+L:1/8
+M:none
+I:linebreak $
+K:E
+V:1 treble nm="Part_1"
+V:2 treble 
+V:3 treble 
+V:4 alto nm="Part_2"
+V:5 bass 
+V:1
+ G/(=d/e/d/) (e/d/)(e/d/) G/(d/e/d/) (e/d/)(e/d/) | G/(=d/e/d/) (e/d/)(e/d/) =G/(c/e/c/) (e/c/)(e/c/) |$
+ =G/(c/e/c/) (e/c/)(e/c/) G/(c/e/c/) (e/c/)(e/c/) | =G/(c/e/c/) (e/c/)(e/c/) F/(c/e/c/) (e/c/)(e/c/) |$
+ A/(c/e/c/) (e/c/)(e/c/) F/(c/e/c/) (e/c/)(e/c/) | F/(c/e/c/) (e/c/)(e/c/) F/(=d/b/d/) (b/d/)(b/d/) |$
+V:2
+ .B2 z G/A/ BG/A/ Be | BB/A/ GF/E/ AA, z A/G/ |$
+ AA,/B,/ CE AEAc | ecc=G .F2 .^A2 |$
+ .c2 z ^A/B/ cA/B/ cf | cc/B/ ^AG/F/ =dB, z B/A/ |$
+V:3
+ .B2 z G/A/ BG/A/ Be | BB/A/ GF/E/ AA, z A/G/ |$
+ AA,/B,/ CE AEAc | ecA=G .F2 .^A2 |$
+ .c2 z ^A/B/ cA/B/ cf | cc/B/ ^AG/F/ =dB, z B/A/ |$
+V:4
+ EEEE EEEE | EEEE EA,A,A, |$
+ A,A,A,A, A,A,A,A, | A,A,A,A, C^A,A,A, |$
+ ^A,A,A,A, A,A,A,A, | ^A,A,A,A, F,B,B,B, |$
+V:5
+ E,E,,/F,,/ G,,B,, E,B,,E,G, | B,G,E,G, .A,,2 .C,2 |$
+ .E,2 z C,/=D,/ E,C,/D,/ E,A, | E,E,/=D,/ C,B,,/A,,/ ^A,,2 z F, |$
+ F,F,,/G,,/ ^A,,C, F,C,F,^A, | C^A,F,A, .B,,2 .=D,2 |$

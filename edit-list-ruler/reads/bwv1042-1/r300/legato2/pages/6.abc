@@ -1,0 +1,33 @@
+X:1
+T:Allegro Spiration
+%%score [ 1 2 3 4 5 ]
+L:1/8
+Q:1/4=200
+M:none
+I:linebreak $
+K:E
+V:1 treble nm="Voice"
+V:2 treble nm="Voice"
+V:3 treble nm="Voice"
+V:4 alto nm="Voice"
+V:5 bass nm="Cembalo, Harpsichord"
+V:1
+!p! =d/c/B/A/ (G/A/B/G/) (E/G/F/E/)!pp! d/c/B/A/ | (G/A/B/G/) E!f! G/A/ BG/A/ Be | BB/A/ GF/E/ B/e/B/A/ (G/B/G/)F/ |$
+ E/=d/B/A/ (G/B/G/)F/ E/c/A/G/ (F/A/F/)E/ | (D/F/A/)c/ B>A (G/B/d/e/) (A/c/e/)e/ |$
+ (E/G/B/e/) (^A,/F/c/e/) d/B/F/D/ B,/ f/g/a/ |"_Tutti" b/b/b/b/ b/b/b/b/ b/g/^e/c/ (B/c/e/)g/ |$
+V:2
+!pp! .B2 .e2 .g2 z2 | z2 z!f! G/A/ BG/A/ Be | BB/A/ GF/E/ B,4- |$
+ B,4 z4 | z4 z!p! B z B |$
+ z B z ^A B z z2 |!f! b/b/b/b/ b/b/b/b/ b2 z2 |$
+V:3
+!pp! .G2 .B2 .e2 z2 | z2 z!f! E/F/ GE/F/ GB | GEEB,!p! G,4- |$
+ G,4 z4 | z4 z G z G |$
+ z G z F F z z2 |!f! d/d/d/d/ d/d/d/d/ c2 z2 |$
+V:4
+ .B2 z2 .E2 .G2 | .B2 z!f! B, EB,ED | EB,B,G,!p! E,4- |$
+ E,4 z4 | z4 z E z D |$
+ z C z F, B, z z2 |!f! G/G/G/G/ G/G/G/G/ ^E2 z2 |$
+V:5
+ E,E,, z E, E,E,, z2 | z2 z!f! E,, E,G,/F,/ E,G,/F,/ | E,G,/F,/ E,E,, E,G,/F,/ E,B,, |$
+ E,G,/F,/ E,B,, C,F,/E,/ D,C, | B,,C,D,B,, E, z D, z |$
+ C, z F,, z B,,2 z2 |!f! G,,/A,,/B,,/C,/ D,/E,/F,/G,/ C,2 z2 |$
