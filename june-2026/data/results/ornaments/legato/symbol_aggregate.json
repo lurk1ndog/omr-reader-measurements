@@ -1,0 +1,27 @@
+{
+  "engine": "legato",
+  "n": 21,
+  "per_symbol_recall": {
+    "Trill": {
+      "gt": 56,
+      "matched": 0,
+      "recall": 0.0,
+      "spurious": 0
+    },
+    "Mordent": {
+      "gt": 56,
+      "matched": 0,
+      "recall": 0.0,
+      "spurious": 0
+    },
+    "Turn": {
+      "gt": 56,
+      "matched": 0,
+      "recall": 0.0,
+      "spurious": 0
+    }
+  },
+  "stream_recall": null,
+  "stream_gt": 0,
+  "stream_matched": 0
+}

@@ -1,0 +1,208 @@
+{
+  "n_total": 1152,
+  "n_valid": 1152,
+  "n_errors": 0,
+  "overall_accuracy": 0.4952,
+  "overall_pitch_acc": 0.4968,
+  "overall_rhythm_acc": 0.6814,
+  "overall_runtime_ms": 23448.8163,
+  "by_scale_type": {
+    "harmonic-minor": {
+      "n": 384,
+      "accuracy": 0.483,
+      "pitch_acc": 0.4845,
+      "rhythm_acc": 0.6915,
+      "runtime_ms": 23586.8807
+    },
+    "major": {
+      "n": 384,
+      "accuracy": 0.5134,
+      "pitch_acc": 0.5156,
+      "rhythm_acc": 0.6909,
+      "runtime_ms": 23984.5042
+    },
+    "melodic-minor": {
+      "n": 384,
+      "accuracy": 0.4892,
+      "pitch_acc": 0.4904,
+      "rhythm_acc": 0.6618,
+      "runtime_ms": 22775.0641
+    }
+  },
+  "by_clef": {
+    "alto": {
+      "n": 288,
+      "accuracy": 0.4348,
+      "pitch_acc": 0.437,
+      "rhythm_acc": 0.7485,
+      "runtime_ms": 23293.1059
+    },
+    "bass": {
+      "n": 288,
+      "accuracy": 0.8749,
+      "pitch_acc": 0.8772,
+      "rhythm_acc": 0.9317,
+      "runtime_ms": 12952.4917
+    },
+    "tenor": {
+      "n": 288,
+      "accuracy": 0.0835,
+      "pitch_acc": 0.0849,
+      "rhythm_acc": 0.2216,
+      "runtime_ms": 39391.5229
+    },
+    "treble": {
+      "n": 288,
+      "accuracy": 0.5876,
+      "pitch_acc": 0.5884,
+      "rhythm_acc": 0.8239,
+      "runtime_ms": 18158.1448
+    }
+  },
+  "by_octaves": {
+    "1": {
+      "n": 288,
+      "accuracy": 0.7231,
+      "pitch_acc": 0.7231,
+      "rhythm_acc": 0.7622,
+      "runtime_ms": 9862.6507
+    },
+    "2": {
+      "n": 288,
+      "accuracy": 0.6069,
+      "pitch_acc": 0.6069,
+      "rhythm_acc": 0.7505,
+      "runtime_ms": 22446.5163
+    },
+    "3": {
+      "n": 288,
+      "accuracy": 0.4279,
+      "pitch_acc": 0.4317,
+      "rhythm_acc": 0.715,
+      "runtime_ms": 26310.2472
+    },
+    "4": {
+      "n": 288,
+      "accuracy": 0.2229,
+      "pitch_acc": 0.2257,
+      "rhythm_acc": 0.4981,
+      "runtime_ms": 35175.851
+    }
+  },
+  "by_direction": {
+    "asc": {
+      "n": 576,
+      "accuracy": 0.5469,
+      "pitch_acc": 0.547,
+      "rhythm_acc": 0.5846,
+      "runtime_ms": 31400.625
+    },
+    "desc": {
+      "n": 576,
+      "accuracy": 0.4435,
+      "pitch_acc": 0.4467,
+      "rhythm_acc": 0.7782,
+      "runtime_ms": 15497.0076
+    }
+  },
+  "by_key": {
+    "A": {
+      "n": 96,
+      "accuracy": 0.4454,
+      "pitch_acc": 0.4489,
+      "rhythm_acc": 0.6179,
+      "runtime_ms": 27059.5573
+    },
+    "Ab": {
+      "n": 32,
+      "accuracy": 0.4712,
+      "pitch_acc": 0.4726,
+      "rhythm_acc": 0.7019,
+      "runtime_ms": 20606.6656
+    },
+    "B": {
+      "n": 96,
+      "accuracy": 0.443,
+      "pitch_acc": 0.4433,
+      "rhythm_acc": 0.6243,
+      "runtime_ms": 24957.8781
+    },
+    "Bb": {
+      "n": 96,
+      "accuracy": 0.449,
+      "pitch_acc": 0.4501,
+      "rhythm_acc": 0.6554,
+      "runtime_ms": 25346.9573
+    },
+    "C": {
+      "n": 96,
+      "accuracy": 0.5967,
+      "pitch_acc": 0.5974,
+      "rhythm_acc": 0.7279,
+      "runtime_ms": 21326.9937
+    },
+    "C#": {
+      "n": 64,
+      "accuracy": 0.4863,
+      "pitch_acc": 0.4879,
+      "rhythm_acc": 0.6951,
+      "runtime_ms": 23272.4813
+    },
+    "D": {
+      "n": 96,
+      "accuracy": 0.5432,
+      "pitch_acc": 0.5455,
+      "rhythm_acc": 0.7084,
+      "runtime_ms": 23076.2135
+    },
+    "Db": {
+      "n": 32,
+      "accuracy": 0.5009,
+      "pitch_acc": 0.5031,
+      "rhythm_acc": 0.6772,
+      "runtime_ms": 29821.1531
+    },
+    "E": {
+      "n": 96,
+      "accuracy": 0.5362,
+      "pitch_acc": 0.5383,
+      "rhythm_acc": 0.7095,
+      "runtime_ms": 21855.4417
+    },
+    "Eb": {
+      "n": 96,
+      "accuracy": 0.5216,
+      "pitch_acc": 0.5221,
+      "rhythm_acc": 0.6995,
+      "runtime_ms": 22472.6187
+    },
+    "F": {
+      "n": 96,
+      "accuracy": 0.5751,
+      "pitch_acc": 0.577,
+      "rhythm_acc": 0.7455,
+      "runtime_ms": 23249.1594
+    },
+    "F#": {
+      "n": 96,
+      "accuracy": 0.4568,
+      "pitch_acc": 0.4587,
+      "rhythm_acc": 0.6672,
+      "runtime_ms": 20063.7531
+    },
+    "G": {
+      "n": 96,
+      "accuracy": 0.473,
+      "pitch_acc": 0.4757,
+      "rhythm_acc": 0.6577,
+      "runtime_ms": 25256.751
+    },
+    "G#": {
+      "n": 64,
+      "accuracy": 0.3816,
+      "pitch_acc": 0.3821,
+      "rhythm_acc": 0.661,
+      "runtime_ms": 21594.3172
+    }
+  }
+}

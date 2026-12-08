@@ -1,0 +1,1163 @@
+{
+  "n_total": 1152,
+  "n_valid": 1152,
+  "n_errors": 0,
+  "overall_accuracy": 0.4954,
+  "overall_pitch_acc": 0.4967,
+  "overall_rhythm_acc": 0.7561,
+  "overall_runtime_ms": null,
+  "by_clef": {
+    "alto": {
+      "n": 288,
+      "accuracy": 0.2822,
+      "pitch_acc": 0.2836,
+      "rhythm_acc": 0.5123,
+      "runtime_ms": null
+    },
+    "bass": {
+      "n": 288,
+      "accuracy": 0.8923,
+      "pitch_acc": 0.893,
+      "rhythm_acc": 0.9262,
+      "runtime_ms": null
+    },
+    "tenor": {
+      "n": 288,
+      "accuracy": 0.1177,
+      "pitch_acc": 0.1181,
+      "rhythm_acc": 0.717,
+      "runtime_ms": null
+    },
+    "treble": {
+      "n": 288,
+      "accuracy": 0.6894,
+      "pitch_acc": 0.692,
+      "rhythm_acc": 0.8689,
+      "runtime_ms": null
+    }
+  },
+  "by_direction": {
+    "asc": {
+      "n": 576,
+      "accuracy": 0.5498,
+      "pitch_acc": 0.5504,
+      "rhythm_acc": 0.7821,
+      "runtime_ms": null
+    },
+    "desc": {
+      "n": 576,
+      "accuracy": 0.441,
+      "pitch_acc": 0.443,
+      "rhythm_acc": 0.73,
+      "runtime_ms": null
+    }
+  },
+  "by_ending_pitch": {
+    "A-3": {
+      "n": 2,
+      "accuracy": 1.0,
+      "pitch_acc": 1.0,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "A-4": {
+      "n": 4,
+      "accuracy": 0.4833,
+      "pitch_acc": 0.4833,
+      "rhythm_acc": 0.9375,
+      "runtime_ms": null
+    },
+    "A-5": {
+      "n": 8,
+      "accuracy": 0.5554,
+      "pitch_acc": 0.5554,
+      "rhythm_acc": 0.7663,
+      "runtime_ms": null
+    },
+    "A-6": {
+      "n": 8,
+      "accuracy": 0.5723,
+      "pitch_acc": 0.5723,
+      "rhythm_acc": 0.7114,
+      "runtime_ms": null
+    },
+    "A-7": {
+      "n": 6,
+      "accuracy": 0.3472,
+      "pitch_acc": 0.3472,
+      "rhythm_acc": 0.7328,
+      "runtime_ms": null
+    },
+    "A-8": {
+      "n": 4,
+      "accuracy": 0.181,
+      "pitch_acc": 0.181,
+      "rhythm_acc": 0.3707,
+      "runtime_ms": null
+    },
+    "A3": {
+      "n": 6,
+      "accuracy": 1.0,
+      "pitch_acc": 1.0,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "A4": {
+      "n": 12,
+      "accuracy": 0.5625,
+      "pitch_acc": 0.5625,
+      "rhythm_acc": 0.9583,
+      "runtime_ms": null
+    },
+    "A5": {
+      "n": 24,
+      "accuracy": 0.5469,
+      "pitch_acc": 0.5469,
+      "rhythm_acc": 0.9154,
+      "runtime_ms": null
+    },
+    "A6": {
+      "n": 24,
+      "accuracy": 0.5509,
+      "pitch_acc": 0.5509,
+      "rhythm_acc": 0.6517,
+      "runtime_ms": null
+    },
+    "A7": {
+      "n": 18,
+      "accuracy": 0.2449,
+      "pitch_acc": 0.2449,
+      "rhythm_acc": 0.4343,
+      "runtime_ms": null
+    },
+    "A8": {
+      "n": 12,
+      "accuracy": 0.2385,
+      "pitch_acc": 0.2385,
+      "rhythm_acc": 0.5891,
+      "runtime_ms": null
+    },
+    "B-3": {
+      "n": 6,
+      "accuracy": 1.0,
+      "pitch_acc": 1.0,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "B-4": {
+      "n": 12,
+      "accuracy": 0.4667,
+      "pitch_acc": 0.4833,
+      "rhythm_acc": 0.7271,
+      "runtime_ms": null
+    },
+    "B-5": {
+      "n": 24,
+      "accuracy": 0.5788,
+      "pitch_acc": 0.5788,
+      "rhythm_acc": 0.8379,
+      "runtime_ms": null
+    },
+    "B-6": {
+      "n": 24,
+      "accuracy": 0.4696,
+      "pitch_acc": 0.4696,
+      "rhythm_acc": 0.6759,
+      "runtime_ms": null
+    },
+    "B-7": {
+      "n": 18,
+      "accuracy": 0.1843,
+      "pitch_acc": 0.1843,
+      "rhythm_acc": 0.3434,
+      "runtime_ms": null
+    },
+    "B-8": {
+      "n": 12,
+      "accuracy": 0.046,
+      "pitch_acc": 0.046,
+      "rhythm_acc": 0.3132,
+      "runtime_ms": null
+    },
+    "B3": {
+      "n": 6,
+      "accuracy": 1.0,
+      "pitch_acc": 1.0,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "B4": {
+      "n": 12,
+      "accuracy": 0.5,
+      "pitch_acc": 0.5,
+      "rhythm_acc": 0.625,
+      "runtime_ms": null
+    },
+    "B5": {
+      "n": 24,
+      "accuracy": 0.5241,
+      "pitch_acc": 0.5241,
+      "rhythm_acc": 0.8343,
+      "runtime_ms": null
+    },
+    "B6": {
+      "n": 24,
+      "accuracy": 0.4187,
+      "pitch_acc": 0.4215,
+      "rhythm_acc": 0.5802,
+      "runtime_ms": null
+    },
+    "B7": {
+      "n": 18,
+      "accuracy": 0.149,
+      "pitch_acc": 0.149,
+      "rhythm_acc": 0.3579,
+      "runtime_ms": null
+    },
+    "B8": {
+      "n": 12,
+      "accuracy": 0.0287,
+      "pitch_acc": 0.0287,
+      "rhythm_acc": 0.3822,
+      "runtime_ms": null
+    },
+    "C#3": {
+      "n": 4,
+      "accuracy": 0.9688,
+      "pitch_acc": 0.9688,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "C#4": {
+      "n": 8,
+      "accuracy": 0.4917,
+      "pitch_acc": 0.4917,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "C#5": {
+      "n": 16,
+      "accuracy": 0.7383,
+      "pitch_acc": 0.7383,
+      "rhythm_acc": 0.9538,
+      "runtime_ms": null
+    },
+    "C#6": {
+      "n": 16,
+      "accuracy": 0.6283,
+      "pitch_acc": 0.6283,
+      "rhythm_acc": 0.8134,
+      "runtime_ms": null
+    },
+    "C#7": {
+      "n": 12,
+      "accuracy": 0.5064,
+      "pitch_acc": 0.5093,
+      "rhythm_acc": 0.7194,
+      "runtime_ms": null
+    },
+    "C#8": {
+      "n": 8,
+      "accuracy": 0.2328,
+      "pitch_acc": 0.2328,
+      "rhythm_acc": 0.681,
+      "runtime_ms": null
+    },
+    "C3": {
+      "n": 6,
+      "accuracy": 1.0,
+      "pitch_acc": 1.0,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "C4": {
+      "n": 12,
+      "accuracy": 0.5,
+      "pitch_acc": 0.5,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "C5": {
+      "n": 24,
+      "accuracy": 0.7237,
+      "pitch_acc": 0.7237,
+      "rhythm_acc": 0.8636,
+      "runtime_ms": null
+    },
+    "C6": {
+      "n": 24,
+      "accuracy": 0.7046,
+      "pitch_acc": 0.7065,
+      "rhythm_acc": 0.8433,
+      "runtime_ms": null
+    },
+    "C7": {
+      "n": 18,
+      "accuracy": 0.4222,
+      "pitch_acc": 0.4222,
+      "rhythm_acc": 0.6498,
+      "runtime_ms": null
+    },
+    "C8": {
+      "n": 12,
+      "accuracy": 0.204,
+      "pitch_acc": 0.2069,
+      "rhythm_acc": 0.5661,
+      "runtime_ms": null
+    },
+    "D-3": {
+      "n": 2,
+      "accuracy": 1.0,
+      "pitch_acc": 1.0,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "D-4": {
+      "n": 4,
+      "accuracy": 0.5,
+      "pitch_acc": 0.5,
+      "rhythm_acc": 0.9375,
+      "runtime_ms": null
+    },
+    "D-5": {
+      "n": 8,
+      "accuracy": 0.6534,
+      "pitch_acc": 0.6534,
+      "rhythm_acc": 0.9247,
+      "runtime_ms": null
+    },
+    "D-6": {
+      "n": 8,
+      "accuracy": 0.6062,
+      "pitch_acc": 0.6312,
+      "rhythm_acc": 0.7664,
+      "runtime_ms": null
+    },
+    "D-7": {
+      "n": 6,
+      "accuracy": 0.5455,
+      "pitch_acc": 0.5455,
+      "rhythm_acc": 0.9052,
+      "runtime_ms": null
+    },
+    "D-8": {
+      "n": 4,
+      "accuracy": 0.2241,
+      "pitch_acc": 0.2241,
+      "rhythm_acc": 0.6724,
+      "runtime_ms": null
+    },
+    "D3": {
+      "n": 6,
+      "accuracy": 1.0,
+      "pitch_acc": 1.0,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "D4": {
+      "n": 12,
+      "accuracy": 0.5,
+      "pitch_acc": 0.5,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "D5": {
+      "n": 24,
+      "accuracy": 0.6931,
+      "pitch_acc": 0.6931,
+      "rhythm_acc": 0.8969,
+      "runtime_ms": null
+    },
+    "D6": {
+      "n": 24,
+      "accuracy": 0.6519,
+      "pitch_acc": 0.6519,
+      "rhythm_acc": 0.8416,
+      "runtime_ms": null
+    },
+    "D7": {
+      "n": 18,
+      "accuracy": 0.4822,
+      "pitch_acc": 0.4842,
+      "rhythm_acc": 0.8384,
+      "runtime_ms": null
+    },
+    "D8": {
+      "n": 12,
+      "accuracy": 0.1724,
+      "pitch_acc": 0.1724,
+      "rhythm_acc": 0.5489,
+      "runtime_ms": null
+    },
+    "E-3": {
+      "n": 6,
+      "accuracy": 1.0,
+      "pitch_acc": 1.0,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "E-4": {
+      "n": 12,
+      "accuracy": 0.5,
+      "pitch_acc": 0.5,
+      "rhythm_acc": 0.9792,
+      "runtime_ms": null
+    },
+    "E-5": {
+      "n": 24,
+      "accuracy": 0.6525,
+      "pitch_acc": 0.6525,
+      "rhythm_acc": 0.9446,
+      "runtime_ms": null
+    },
+    "E-6": {
+      "n": 24,
+      "accuracy": 0.5344,
+      "pitch_acc": 0.5344,
+      "rhythm_acc": 0.6116,
+      "runtime_ms": null
+    },
+    "E-7": {
+      "n": 18,
+      "accuracy": 0.1813,
+      "pitch_acc": 0.1813,
+      "rhythm_acc": 0.6186,
+      "runtime_ms": null
+    },
+    "E-8": {
+      "n": 12,
+      "accuracy": 0.0805,
+      "pitch_acc": 0.0805,
+      "rhythm_acc": 0.4741,
+      "runtime_ms": null
+    },
+    "E3": {
+      "n": 6,
+      "accuracy": 1.0,
+      "pitch_acc": 1.0,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "E4": {
+      "n": 12,
+      "accuracy": 0.5,
+      "pitch_acc": 0.5,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "E5": {
+      "n": 24,
+      "accuracy": 0.6828,
+      "pitch_acc": 0.688,
+      "rhythm_acc": 0.8745,
+      "runtime_ms": null
+    },
+    "E6": {
+      "n": 24,
+      "accuracy": 0.5832,
+      "pitch_acc": 0.5832,
+      "rhythm_acc": 0.8113,
+      "runtime_ms": null
+    },
+    "E7": {
+      "n": 18,
+      "accuracy": 0.3534,
+      "pitch_acc": 0.3534,
+      "rhythm_acc": 0.5972,
+      "runtime_ms": null
+    },
+    "E8": {
+      "n": 12,
+      "accuracy": 0.0029,
+      "pitch_acc": 0.0029,
+      "rhythm_acc": 0.3276,
+      "runtime_ms": null
+    },
+    "F#3": {
+      "n": 6,
+      "accuracy": 0.9792,
+      "pitch_acc": 0.9792,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "F#4": {
+      "n": 12,
+      "accuracy": 0.4944,
+      "pitch_acc": 0.4944,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "F#5": {
+      "n": 24,
+      "accuracy": 0.4981,
+      "pitch_acc": 0.5137,
+      "rhythm_acc": 0.8011,
+      "runtime_ms": null
+    },
+    "F#6": {
+      "n": 24,
+      "accuracy": 0.4907,
+      "pitch_acc": 0.4907,
+      "rhythm_acc": 0.6013,
+      "runtime_ms": null
+    },
+    "F#7": {
+      "n": 18,
+      "accuracy": 0.2323,
+      "pitch_acc": 0.2323,
+      "rhythm_acc": 0.5691,
+      "runtime_ms": null
+    },
+    "F#8": {
+      "n": 12,
+      "accuracy": 0.1293,
+      "pitch_acc": 0.1351,
+      "rhythm_acc": 0.4138,
+      "runtime_ms": null
+    },
+    "F3": {
+      "n": 6,
+      "accuracy": 1.0,
+      "pitch_acc": 1.0,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "F4": {
+      "n": 12,
+      "accuracy": 0.6667,
+      "pitch_acc": 0.6667,
+      "rhythm_acc": 0.9792,
+      "runtime_ms": null
+    },
+    "F5": {
+      "n": 24,
+      "accuracy": 0.6458,
+      "pitch_acc": 0.6458,
+      "rhythm_acc": 0.8845,
+      "runtime_ms": null
+    },
+    "F6": {
+      "n": 24,
+      "accuracy": 0.6507,
+      "pitch_acc": 0.6507,
+      "rhythm_acc": 0.8661,
+      "runtime_ms": null
+    },
+    "F7": {
+      "n": 18,
+      "accuracy": 0.2818,
+      "pitch_acc": 0.2818,
+      "rhythm_acc": 0.7416,
+      "runtime_ms": null
+    },
+    "F8": {
+      "n": 12,
+      "accuracy": 0.1897,
+      "pitch_acc": 0.1897,
+      "rhythm_acc": 0.5632,
+      "runtime_ms": null
+    },
+    "G#3": {
+      "n": 4,
+      "accuracy": 0.9688,
+      "pitch_acc": 0.9688,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "G#4": {
+      "n": 8,
+      "accuracy": 0.5,
+      "pitch_acc": 0.5,
+      "rhythm_acc": 0.9375,
+      "runtime_ms": null
+    },
+    "G#5": {
+      "n": 16,
+      "accuracy": 0.554,
+      "pitch_acc": 0.5618,
+      "rhythm_acc": 0.9182,
+      "runtime_ms": null
+    },
+    "G#6": {
+      "n": 16,
+      "accuracy": 0.4862,
+      "pitch_acc": 0.4862,
+      "rhythm_acc": 0.8576,
+      "runtime_ms": null
+    },
+    "G#7": {
+      "n": 12,
+      "accuracy": 0.2847,
+      "pitch_acc": 0.2847,
+      "rhythm_acc": 0.7079,
+      "runtime_ms": null
+    },
+    "G#8": {
+      "n": 8,
+      "accuracy": 0.0302,
+      "pitch_acc": 0.0302,
+      "rhythm_acc": 0.5,
+      "runtime_ms": null
+    },
+    "G3": {
+      "n": 6,
+      "accuracy": 1.0,
+      "pitch_acc": 1.0,
+      "rhythm_acc": 1.0,
+      "runtime_ms": null
+    },
+    "G4": {
+      "n": 12,
+      "accuracy": 0.5,
+      "pitch_acc": 0.5,
+      "rhythm_acc": 0.9375,
+      "runtime_ms": null
+    },
+    "G5": {
+      "n": 24,
+      "accuracy": 0.6087,
+      "pitch_acc": 0.6139,
+      "rhythm_acc": 0.8722,
+      "runtime_ms": null
+    },
+    "G6": {
+      "n": 24,
+      "accuracy": 0.6383,
+      "pitch_acc": 0.6383,
+      "rhythm_acc": 0.8091,
+      "runtime_ms": null
+    },
+    "G7": {
+      "n": 18,
+      "accuracy": 0.2137,
+      "pitch_acc": 0.2137,
+      "rhythm_acc": 0.4689,
+      "runtime_ms": null
+    },
+    "G8": {
+      "n": 12,
+      "accuracy": 0.158,
+      "pitch_acc": 0.158,
+      "rhythm_acc": 0.6006,
+      "runtime_ms": null
+    }
+  },
+  "by_key": {
+    "A": {
+      "n": 96,
+      "accuracy": 0.483,
+      "pitch_acc": 0.483,
+      "rhythm_acc": 0.7291,
+      "runtime_ms": null
+    },
+    "Ab": {
+      "n": 32,
+      "accuracy": 0.4926,
+      "pitch_acc": 0.4926,
+      "rhythm_acc": 0.7328,
+      "runtime_ms": null
+    },
+    "B": {
+      "n": 96,
+      "accuracy": 0.3922,
+      "pitch_acc": 0.3929,
+      "rhythm_acc": 0.6091,
+      "runtime_ms": null
+    },
+    "Bb": {
+      "n": 96,
+      "accuracy": 0.4232,
+      "pitch_acc": 0.4253,
+      "rhythm_acc": 0.6354,
+      "runtime_ms": null
+    },
+    "C": {
+      "n": 96,
+      "accuracy": 0.5868,
+      "pitch_acc": 0.5876,
+      "rhythm_acc": 0.8068,
+      "runtime_ms": null
+    },
+    "C#": {
+      "n": 64,
+      "accuracy": 0.5877,
+      "pitch_acc": 0.5882,
+      "rhythm_acc": 0.8493,
+      "runtime_ms": null
+    },
+    "D": {
+      "n": 96,
+      "accuracy": 0.5732,
+      "pitch_acc": 0.5736,
+      "rhythm_acc": 0.8479,
+      "runtime_ms": null
+    },
+    "Db": {
+      "n": 32,
+      "accuracy": 0.5702,
+      "pitch_acc": 0.5764,
+      "rhythm_acc": 0.8562,
+      "runtime_ms": null
+    },
+    "E": {
+      "n": 96,
+      "accuracy": 0.5081,
+      "pitch_acc": 0.5094,
+      "rhythm_acc": 0.7619,
+      "runtime_ms": null
+    },
+    "Eb": {
+      "n": 96,
+      "accuracy": 0.4658,
+      "pitch_acc": 0.4658,
+      "rhythm_acc": 0.7492,
+      "runtime_ms": null
+    },
+    "F": {
+      "n": 96,
+      "accuracy": 0.5465,
+      "pitch_acc": 0.5465,
+      "rhythm_acc": 0.832,
+      "runtime_ms": null
+    },
+    "F#": {
+      "n": 96,
+      "accuracy": 0.4299,
+      "pitch_acc": 0.4346,
+      "rhythm_acc": 0.6965,
+      "runtime_ms": null
+    },
+    "G": {
+      "n": 96,
+      "accuracy": 0.4966,
+      "pitch_acc": 0.4979,
+      "rhythm_acc": 0.763,
+      "runtime_ms": null
+    },
+    "G#": {
+      "n": 64,
+      "accuracy": 0.4403,
+      "pitch_acc": 0.4422,
+      "rhythm_acc": 0.8189,
+      "runtime_ms": null
+    }
+  },
+  "by_key_signature_sharps": {
+    "0": {
+      "n": 1152,
+      "accuracy": 0.4954,
+      "pitch_acc": 0.4967,
+      "rhythm_acc": 0.7561,
+      "runtime_ms": null
+    }
+  },
+  "by_num_notes": {
+    "15": {
+      "n": 288,
+      "accuracy": 0.5933,
+      "pitch_acc": 0.5949,
+      "rhythm_acc": 0.8303,
+      "runtime_ms": null
+    },
+    "22": {
+      "n": 288,
+      "accuracy": 0.4631,
+      "pitch_acc": 0.4632,
+      "rhythm_acc": 0.7407,
+      "runtime_ms": null
+    },
+    "29": {
+      "n": 288,
+      "accuracy": 0.2795,
+      "pitch_acc": 0.2801,
+      "rhythm_acc": 0.5548,
+      "runtime_ms": null
+    },
+    "8": {
+      "n": 288,
+      "accuracy": 0.6458,
+      "pitch_acc": 0.6484,
+      "rhythm_acc": 0.8984,
+      "runtime_ms": null
+    }
+  },
+  "by_octaves": {
+    "1": {
+      "n": 288,
+      "accuracy": 0.6458,
+      "pitch_acc": 0.6484,
+      "rhythm_acc": 0.8984,
+      "runtime_ms": null
+    },
+    "2": {
+      "n": 288,
+      "accuracy": 0.5933,
+      "pitch_acc": 0.5949,
+      "rhythm_acc": 0.8303,
+      "runtime_ms": null
+    },
+    "3": {
+      "n": 288,
+      "accuracy": 0.4631,
+      "pitch_acc": 0.4632,
+      "rhythm_acc": 0.7407,
+      "runtime_ms": null
+    },
+    "4": {
+      "n": 288,
+      "accuracy": 0.2795,
+      "pitch_acc": 0.2801,
+      "rhythm_acc": 0.5548,
+      "runtime_ms": null
+    }
+  },
+  "by_scale_type": {
+    "harmonic-minor": {
+      "n": 384,
+      "accuracy": 0.4818,
+      "pitch_acc": 0.4835,
+      "rhythm_acc": 0.7755,
+      "runtime_ms": null
+    },
+    "major": {
+      "n": 384,
+      "accuracy": 0.5016,
+      "pitch_acc": 0.5028,
+      "rhythm_acc": 0.7235,
+      "runtime_ms": null
+    },
+    "melodic-minor": {
+      "n": 384,
+      "accuracy": 0.5029,
+      "pitch_acc": 0.5036,
+      "rhythm_acc": 0.7692,
+      "runtime_ms": null
+    }
+  },
+  "by_starting_pitch": {
+    "A-2": {
+      "n": 8,
+      "accuracy": 0.887,
+      "pitch_acc": 0.887,
+      "rhythm_acc": 0.9269,
+      "runtime_ms": null
+    },
+    "A-3": {
+      "n": 8,
+      "accuracy": 0.1013,
+      "pitch_acc": 0.1013,
+      "rhythm_acc": 0.6482,
+      "runtime_ms": null
+    },
+    "A-4": {
+      "n": 16,
+      "accuracy": 0.4909,
+      "pitch_acc": 0.4909,
+      "rhythm_acc": 0.6781,
+      "runtime_ms": null
+    },
+    "A2": {
+      "n": 24,
+      "accuracy": 0.8793,
+      "pitch_acc": 0.8793,
+      "rhythm_acc": 0.8945,
+      "runtime_ms": null
+    },
+    "A3": {
+      "n": 24,
+      "accuracy": 0.0445,
+      "pitch_acc": 0.0445,
+      "rhythm_acc": 0.5153,
+      "runtime_ms": null
+    },
+    "A4": {
+      "n": 48,
+      "accuracy": 0.5041,
+      "pitch_acc": 0.5041,
+      "rhythm_acc": 0.7534,
+      "runtime_ms": null
+    },
+    "B-2": {
+      "n": 24,
+      "accuracy": 0.8257,
+      "pitch_acc": 0.834,
+      "rhythm_acc": 0.8543,
+      "runtime_ms": null
+    },
+    "B-3": {
+      "n": 24,
+      "accuracy": 0.0821,
+      "pitch_acc": 0.0821,
+      "rhythm_acc": 0.5595,
+      "runtime_ms": null
+    },
+    "B-4": {
+      "n": 48,
+      "accuracy": 0.3926,
+      "pitch_acc": 0.3926,
+      "rhythm_acc": 0.5639,
+      "runtime_ms": null
+    },
+    "B2": {
+      "n": 24,
+      "accuracy": 0.7972,
+      "pitch_acc": 0.7972,
+      "rhythm_acc": 0.8346,
+      "runtime_ms": null
+    },
+    "B3": {
+      "n": 24,
+      "accuracy": 0.0582,
+      "pitch_acc": 0.0582,
+      "rhythm_acc": 0.454,
+      "runtime_ms": null
+    },
+    "B4": {
+      "n": 48,
+      "accuracy": 0.3568,
+      "pitch_acc": 0.3582,
+      "rhythm_acc": 0.5739,
+      "runtime_ms": null
+    },
+    "C#2": {
+      "n": 16,
+      "accuracy": 0.9108,
+      "pitch_acc": 0.9108,
+      "rhythm_acc": 0.9579,
+      "runtime_ms": null
+    },
+    "C#3": {
+      "n": 16,
+      "accuracy": 0.2438,
+      "pitch_acc": 0.246,
+      "rhythm_acc": 0.9572,
+      "runtime_ms": null
+    },
+    "C#4": {
+      "n": 32,
+      "accuracy": 0.5981,
+      "pitch_acc": 0.5981,
+      "rhythm_acc": 0.7411,
+      "runtime_ms": null
+    },
+    "C2": {
+      "n": 24,
+      "accuracy": 0.9367,
+      "pitch_acc": 0.9367,
+      "rhythm_acc": 0.9477,
+      "runtime_ms": null
+    },
+    "C3": {
+      "n": 24,
+      "accuracy": 0.2109,
+      "pitch_acc": 0.2128,
+      "rhythm_acc": 0.779,
+      "runtime_ms": null
+    },
+    "C4": {
+      "n": 48,
+      "accuracy": 0.5997,
+      "pitch_acc": 0.6005,
+      "rhythm_acc": 0.7503,
+      "runtime_ms": null
+    },
+    "D-2": {
+      "n": 8,
+      "accuracy": 0.9142,
+      "pitch_acc": 0.9142,
+      "rhythm_acc": 0.9414,
+      "runtime_ms": null
+    },
+    "D-3": {
+      "n": 8,
+      "accuracy": 0.233,
+      "pitch_acc": 0.233,
+      "rhythm_acc": 0.9317,
+      "runtime_ms": null
+    },
+    "D-4": {
+      "n": 16,
+      "accuracy": 0.5668,
+      "pitch_acc": 0.5793,
+      "rhythm_acc": 0.7759,
+      "runtime_ms": null
+    },
+    "D2": {
+      "n": 24,
+      "accuracy": 0.9199,
+      "pitch_acc": 0.9199,
+      "rhythm_acc": 0.9481,
+      "runtime_ms": null
+    },
+    "D3": {
+      "n": 24,
+      "accuracy": 0.1618,
+      "pitch_acc": 0.1632,
+      "rhythm_acc": 0.8884,
+      "runtime_ms": null
+    },
+    "D4": {
+      "n": 48,
+      "accuracy": 0.6056,
+      "pitch_acc": 0.6056,
+      "rhythm_acc": 0.7776,
+      "runtime_ms": null
+    },
+    "E-2": {
+      "n": 24,
+      "accuracy": 0.9122,
+      "pitch_acc": 0.9122,
+      "rhythm_acc": 0.9466,
+      "runtime_ms": null
+    },
+    "E-3": {
+      "n": 24,
+      "accuracy": 0.0242,
+      "pitch_acc": 0.0242,
+      "rhythm_acc": 0.641,
+      "runtime_ms": null
+    },
+    "E-4": {
+      "n": 48,
+      "accuracy": 0.4633,
+      "pitch_acc": 0.4633,
+      "rhythm_acc": 0.7046,
+      "runtime_ms": null
+    },
+    "E2": {
+      "n": 24,
+      "accuracy": 0.895,
+      "pitch_acc": 0.895,
+      "rhythm_acc": 0.9419,
+      "runtime_ms": null
+    },
+    "E3": {
+      "n": 24,
+      "accuracy": 0.1684,
+      "pitch_acc": 0.1684,
+      "rhythm_acc": 0.8456,
+      "runtime_ms": null
+    },
+    "E4": {
+      "n": 48,
+      "accuracy": 0.4845,
+      "pitch_acc": 0.4871,
+      "rhythm_acc": 0.63,
+      "runtime_ms": null
+    },
+    "F#2": {
+      "n": 24,
+      "accuracy": 0.9125,
+      "pitch_acc": 0.9125,
+      "rhythm_acc": 0.9463,
+      "runtime_ms": null
+    },
+    "F#3": {
+      "n": 24,
+      "accuracy": 0.0322,
+      "pitch_acc": 0.0322,
+      "rhythm_acc": 0.675,
+      "runtime_ms": null
+    },
+    "F#4": {
+      "n": 48,
+      "accuracy": 0.3875,
+      "pitch_acc": 0.3968,
+      "rhythm_acc": 0.5825,
+      "runtime_ms": null
+    },
+    "F2": {
+      "n": 24,
+      "accuracy": 0.9195,
+      "pitch_acc": 0.9195,
+      "rhythm_acc": 0.952,
+      "runtime_ms": null
+    },
+    "F3": {
+      "n": 24,
+      "accuracy": 0.1678,
+      "pitch_acc": 0.1678,
+      "rhythm_acc": 0.7863,
+      "runtime_ms": null
+    },
+    "F4": {
+      "n": 48,
+      "accuracy": 0.5494,
+      "pitch_acc": 0.5494,
+      "rhythm_acc": 0.7948,
+      "runtime_ms": null
+    },
+    "G#2": {
+      "n": 16,
+      "accuracy": 0.8498,
+      "pitch_acc": 0.8498,
+      "rhythm_acc": 0.9464,
+      "runtime_ms": null
+    },
+    "G#3": {
+      "n": 16,
+      "accuracy": 0.1262,
+      "pitch_acc": 0.1262,
+      "rhythm_acc": 0.8327,
+      "runtime_ms": null
+    },
+    "G#4": {
+      "n": 32,
+      "accuracy": 0.3925,
+      "pitch_acc": 0.3964,
+      "rhythm_acc": 0.7482,
+      "runtime_ms": null
+    },
+    "G2": {
+      "n": 24,
+      "accuracy": 0.9351,
+      "pitch_acc": 0.9351,
+      "rhythm_acc": 0.9557,
+      "runtime_ms": null
+    },
+    "G3": {
+      "n": 24,
+      "accuracy": 0.1042,
+      "pitch_acc": 0.1042,
+      "rhythm_acc": 0.7395,
+      "runtime_ms": null
+    },
+    "G4": {
+      "n": 48,
+      "accuracy": 0.4735,
+      "pitch_acc": 0.4761,
+      "rhythm_acc": 0.6784,
+      "runtime_ms": null
+    }
+  },
+  "by_time_signature": {
+    "15/4": {
+      "n": 288,
+      "accuracy": 0.5933,
+      "pitch_acc": 0.5949,
+      "rhythm_acc": 0.8303,
+      "runtime_ms": null
+    },
+    "22/4": {
+      "n": 288,
+      "accuracy": 0.4631,
+      "pitch_acc": 0.4632,
+      "rhythm_acc": 0.7407,
+      "runtime_ms": null
+    },
+    "29/4": {
+      "n": 288,
+      "accuracy": 0.2795,
+      "pitch_acc": 0.2801,
+      "rhythm_acc": 0.5548,
+      "runtime_ms": null
+    },
+    "8/4": {
+      "n": 288,
+      "accuracy": 0.6458,
+      "pitch_acc": 0.6484,
+      "rhythm_acc": 0.8984,
+      "runtime_ms": null
+    }
+  }
+}

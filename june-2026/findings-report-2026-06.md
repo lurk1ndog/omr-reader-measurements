@@ -1,6 +1,6 @@
 # OMR Engine Benchmark — Findings Report
 
-> **Status, December 2026.** This is the report as written in June 2026, apart from three phrases reworded in December 2026; its numbers are June's and have not been rerun. The corpora, scripts and raw engine outputs it describes are not included in this repository. Readers released since (LEGATO 2, copista, homr) were measured later on different pages with a different ruler; see the top-level README. The two sets of numbers are not comparable.
+> **Status, December 2026.** This is the report as written in June 2026, apart from three phrases reworded in December 2026; its numbers are June's and have not been rerun. The corpora, scripts and score files it describes were added in December 2026 under `data/` beside this file; the raw engine outputs are not included. Readers released since (LEGATO 2, copista, homr) were measured later on different pages with a different ruler; see the top-level README. The two sets of numbers are not comparable.
 
 **Date:** 2026-06-03 (updated 2026-06-09 · audited 2026-06-10 · OMR-NED cross-check + LEGATO GPT-5 baseline added 2026-06-18 · revised 2026-06-23, annotation pass · revised 2026-06-26, annotations folded in) · **Author:** Scott Thompson
 

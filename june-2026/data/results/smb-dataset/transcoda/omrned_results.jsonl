@@ -1,0 +1,685 @@
+{"id": "00001", "engine": "transcoda", "omr_ned": 0.9471, "omr_ed": 3439, "gt_symbols": 1796}
+{"id": "00002", "engine": "transcoda", "omr_ned": 0.9676, "omr_ed": 3587, "gt_symbols": 1829}
+{"id": "00003", "engine": "transcoda", "omr_ned": 0.9987, "omr_ed": 1490, "gt_symbols": 745}
+{"id": "00004", "engine": "transcoda", "omr_ned": 0.317, "omr_ed": 1345, "gt_symbols": 2098}
+{"id": "00005", "engine": "transcoda", "omr_ned": 0.9855, "omr_ed": 1223, "gt_symbols": 592}
+{"id": "00006", "engine": "transcoda", "error": "no output"}
+{"id": "00007", "engine": "transcoda", "omr_ned": 0.9742, "omr_ed": 3355, "gt_symbols": 1754}
+{"id": "00008", "engine": "transcoda", "error": "no output"}
+{"id": "00009", "engine": "transcoda", "omr_ned": 0.9987, "omr_ed": 4742, "gt_symbols": 2319}
+{"id": "00010", "engine": "transcoda", "error": "no output"}
+{"id": "00011", "engine": "transcoda", "error": "no output"}
+{"id": "00012", "engine": "transcoda", "omr_ned": 0.9831, "omr_ed": 4083, "gt_symbols": 2060}
+{"id": "00013", "engine": "transcoda", "omr_ned": 0.9986, "omr_ed": 4365, "gt_symbols": 2293}
+{"id": "00014", "engine": "transcoda", "omr_ned": 0.2933, "omr_ed": 711, "gt_symbols": 1151}
+{"id": "00015", "engine": "transcoda", "omr_ned": 0.327, "omr_ed": 985, "gt_symbols": 1460}
+{"id": "00016", "engine": "transcoda", "error": "no output"}
+{"id": "00017", "engine": "transcoda", "omr_ned": 0.4969, "omr_ed": 1053, "gt_symbols": 1026}
+{"id": "00018", "engine": "transcoda", "omr_ned": 0.415, "omr_ed": 1076, "gt_symbols": 1114}
+{"id": "00019", "engine": "transcoda", "omr_ned": 0.2043, "omr_ed": 604, "gt_symbols": 1352}
+{"id": "00020", "engine": "transcoda", "omr_ned": 0.6372, "omr_ed": 1809, "gt_symbols": 1389}
+{"id": "00021", "engine": "transcoda", "omr_ned": 0.4015, "omr_ed": 1419, "gt_symbols": 1603}
+{"id": "00022", "engine": "transcoda", "omr_ned": 0.997, "omr_ed": 1318, "gt_symbols": 734}
+{"id": "00023", "engine": "transcoda", "omr_ned": 0.9452, "omr_ed": 2294, "gt_symbols": 1223}
+{"id": "00024", "engine": "transcoda", "omr_ned": 0.7049, "omr_ed": 3872, "gt_symbols": 2591}
+{"id": "00025", "engine": "transcoda", "omr_ned": 0.9988, "omr_ed": 5151, "gt_symbols": 2480}
+{"id": "00026", "engine": "transcoda", "omr_ned": 0.9967, "omr_ed": 608, "gt_symbols": 310}
+{"id": "00027", "engine": "transcoda", "error": "no output"}
+{"id": "00028", "engine": "transcoda", "omr_ned": 0.9897, "omr_ed": 1639, "gt_symbols": 756}
+{"id": "00029", "engine": "transcoda", "error": "no output"}
+{"id": "00030", "engine": "transcoda", "error": "no output"}
+{"id": "00031", "engine": "transcoda", "error": "no output"}
+{"id": "00032", "engine": "transcoda", "error": "no output"}
+{"id": "00033", "engine": "transcoda", "omr_ned": 0.9009, "omr_ed": 2717, "gt_symbols": 1305}
+{"id": "00034", "engine": "transcoda", "omr_ned": 0.9557, "omr_ed": 1381, "gt_symbols": 1347}
+{"id": "00035", "engine": "transcoda", "error": "no output"}
+{"id": "00036", "engine": "transcoda", "error": "no output"}
+{"id": "00037", "engine": "transcoda", "omr_ned": 0.9157, "omr_ed": 1216, "gt_symbols": 1011}
+{"id": "00038", "engine": "transcoda", "error": "no output"}
+{"id": "00039", "engine": "transcoda", "omr_ned": 0.9797, "omr_ed": 1546, "gt_symbols": 744}
+{"id": "00040", "engine": "transcoda", "omr_ned": 0.9868, "omr_ed": 2236, "gt_symbols": 1157}
+{"id": "00041", "engine": "transcoda", "omr_ned": 0.9927, "omr_ed": 1627, "gt_symbols": 872}
+{"id": "00042", "engine": "transcoda", "omr_ned": 0.9756, "omr_ed": 1678, "gt_symbols": 868}
+{"id": "00043", "engine": "transcoda", "omr_ned": 0.9822, "omr_ed": 1103, "gt_symbols": 571}
+{"id": "00044", "engine": "transcoda", "error": "Cannot find file in smb/musicxml/00044.musicxml"}
+{"id": "00045", "engine": "transcoda", "omr_ned": 0.9985, "omr_ed": 2591, "gt_symbols": 1248}
+{"id": "00046", "engine": "transcoda", "error": "no output"}
+{"id": "00047", "engine": "transcoda", "omr_ned": 0.9287, "omr_ed": 2410, "gt_symbols": 1324}
+{"id": "00048", "engine": "transcoda", "omr_ned": 0.1454, "omr_ed": 333, "gt_symbols": 1197}
+{"id": "00049", "engine": "transcoda", "omr_ned": 0.2858, "omr_ed": 699, "gt_symbols": 1210}
+{"id": "00050", "engine": "transcoda", "omr_ned": 0.1031, "omr_ed": 262, "gt_symbols": 1272}
+{"id": "00051", "engine": "transcoda", "omr_ned": 0.966, "omr_ed": 2386, "gt_symbols": 1198}
+{"id": "00052", "engine": "transcoda", "error": "no output"}
+{"id": "00053", "engine": "transcoda", "error": "no output"}
+{"id": "00054", "engine": "transcoda", "omr_ned": 0.9996, "omr_ed": 5152, "gt_symbols": 2480}
+{"id": "00055", "engine": "transcoda", "omr_ned": 0.9802, "omr_ed": 1388, "gt_symbols": 649}
+{"id": "00056", "engine": "transcoda", "omr_ned": 0.4878, "omr_ed": 841, "gt_symbols": 817}
+{"id": "00057", "engine": "transcoda", "error": "no output"}
+{"id": "00058", "engine": "transcoda", "error": "Cannot find file in smb/musicxml/00058.musicxml"}
+{"id": "00059", "engine": "transcoda", "omr_ned": 0.9646, "omr_ed": 1962, "gt_symbols": 1056}
+{"id": "00060", "engine": "transcoda", "omr_ned": 0.9874, "omr_ed": 2194, "gt_symbols": 1119}
+{"id": "00061", "engine": "transcoda", "omr_ned": 0.9822, "omr_ed": 1988, "gt_symbols": 1021}
+{"id": "00062", "engine": "transcoda", "omr_ned": 0.9971, "omr_ed": 2094, "gt_symbols": 1042}
+{"id": "00063", "engine": "transcoda", "omr_ned": 0.1193, "omr_ed": 104, "gt_symbols": 440}
+{"id": "00064", "engine": "transcoda", "omr_ned": 0.9979, "omr_ed": 4800, "gt_symbols": 2436}
+{"id": "00065", "engine": "transcoda", "omr_ned": 0.997, "omr_ed": 4590, "gt_symbols": 2610}
+{"id": "00066", "engine": "transcoda", "omr_ned": 1.0, "omr_ed": 4987, "gt_symbols": 2304}
+{"id": "00067", "engine": "transcoda", "error": "Cannot find file in smb/musicxml/00067.musicxml"}
+{"id": "00068", "engine": "transcoda", "omr_ned": 0.9808, "omr_ed": 3159, "gt_symbols": 1553}
+{"id": "00069", "engine": "transcoda", "error": "no output"}
+{"id": "00070", "engine": "transcoda", "error": "no output"}
+{"id": "00071", "engine": "transcoda", "omr_ned": 0.9968, "omr_ed": 3164, "gt_symbols": 1717}
+{"id": "00072", "engine": "transcoda", "omr_ned": 0.9979, "omr_ed": 2916, "gt_symbols": 1518}
+{"id": "00073", "engine": "transcoda", "error": "no output"}
+{"id": "00074", "engine": "transcoda", "omr_ned": 0.9971, "omr_ed": 3438, "gt_symbols": 1751}
+{"id": "00075", "engine": "transcoda", "error": "no output"}
+{"id": "00076", "engine": "transcoda", "omr_ned": 0.98, "omr_ed": 3285, "gt_symbols": 1736}
+{"id": "00077", "engine": "transcoda", "omr_ned": 0.0318, "omr_ed": 62, "gt_symbols": 970}
+{"id": "00078", "engine": "transcoda", "omr_ned": 0.9909, "omr_ed": 2620, "gt_symbols": 1312}
+{"id": "00079", "engine": "transcoda", "omr_ned": 0.0897, "omr_ed": 246, "gt_symbols": 1358}
+{"id": "00080", "engine": "transcoda", "omr_ned": 0.9777, "omr_ed": 2721, "gt_symbols": 1436}
+{"id": "00081", "engine": "transcoda", "omr_ned": 0.9965, "omr_ed": 2869, "gt_symbols": 1506}
+{"id": "00082", "engine": "transcoda", "omr_ned": 0.4974, "omr_ed": 1549, "gt_symbols": 1718}
+{"id": "00083", "engine": "transcoda", "omr_ned": 0.9987, "omr_ed": 3076, "gt_symbols": 1552}
+{"id": "00084", "engine": "transcoda", "omr_ned": 0.9729, "omr_ed": 3128, "gt_symbols": 1857}
+{"id": "00085", "engine": "transcoda", "error": "no output"}
+{"id": "00086", "engine": "transcoda", "error": "no output"}
+{"id": "00087", "engine": "transcoda", "omr_ned": 0.0422, "omr_ed": 41, "gt_symbols": 495}
+{"id": "00088", "engine": "transcoda", "omr_ned": 0.4965, "omr_ed": 570, "gt_symbols": 564}
+{"id": "00089", "engine": "transcoda", "omr_ned": 0.3798, "omr_ed": 338, "gt_symbols": 443}
+{"id": "00090", "engine": "transcoda", "omr_ned": 0.9654, "omr_ed": 2095, "gt_symbols": 1073}
+{"id": "00091", "engine": "transcoda", "error": "no output"}
+{"id": "00092", "engine": "transcoda", "omr_ned": 0.2519, "omr_ed": 775, "gt_symbols": 1512}
+{"id": "00093", "engine": "transcoda", "error": "no output"}
+{"id": "00094", "engine": "transcoda", "omr_ned": 0.9947, "omr_ed": 1887, "gt_symbols": 864}
+{"id": "00095", "engine": "transcoda", "error": "no output"}
+{"id": "00096", "engine": "transcoda", "error": "no output"}
+{"id": "00097", "engine": "transcoda", "error": "no output"}
+{"id": "00098", "engine": "transcoda", "omr_ned": 0.9898, "omr_ed": 2142, "gt_symbols": 1396}
+{"id": "00099", "engine": "transcoda", "omr_ned": 0.9967, "omr_ed": 3883, "gt_symbols": 1604}
+{"id": "00100", "engine": "transcoda", "omr_ned": 0.9964, "omr_ed": 2754, "gt_symbols": 1171}
+{"id": "00101", "engine": "transcoda", "omr_ned": 0.9967, "omr_ed": 3679, "gt_symbols": 2313}
+{"id": "00102", "engine": "transcoda", "error": "no output"}
+{"id": "00103", "engine": "transcoda", "error": "no output"}
+{"id": "00104", "engine": "transcoda", "omr_ned": 0.9934, "omr_ed": 1206, "gt_symbols": 1198}
+{"id": "00105", "engine": "transcoda", "omr_ned": 0.9772, "omr_ed": 2660, "gt_symbols": 277}
+{"id": "00106", "engine": "transcoda", "omr_ned": 0.9902, "omr_ed": 2028, "gt_symbols": 931}
+{"id": "00107", "engine": "transcoda", "error": "no output"}
+{"id": "00108", "engine": "transcoda", "omr_ned": 0.9753, "omr_ed": 1897, "gt_symbols": 968}
+{"id": "00109", "engine": "transcoda", "omr_ned": 0.9713, "omr_ed": 2163, "gt_symbols": 1107}
+{"id": "00110", "engine": "transcoda", "error": "no output"}
+{"id": "00111", "engine": "transcoda", "omr_ned": 0.9787, "omr_ed": 3310, "gt_symbols": 1663}
+{"id": "00112", "engine": "transcoda", "omr_ned": 0.9956, "omr_ed": 3172, "gt_symbols": 1600}
+{"id": "00113", "engine": "transcoda", "error": "no output"}
+{"id": "00114", "engine": "transcoda", "omr_ned": 0.9515, "omr_ed": 2472, "gt_symbols": 1275}
+{"id": "00115", "engine": "transcoda", "error": "no output"}
+{"id": "00116", "engine": "transcoda", "omr_ned": 0.9642, "omr_ed": 2959, "gt_symbols": 1542}
+{"id": "00117", "engine": "transcoda", "omr_ned": 0.9776, "omr_ed": 3320, "gt_symbols": 1791}
+{"id": "00118", "engine": "transcoda", "error": "no output"}
+{"id": "00119", "engine": "transcoda", "omr_ned": 0.9294, "omr_ed": 3026, "gt_symbols": 1656}
+{"id": "00120", "engine": "transcoda", "omr_ned": 0.9976, "omr_ed": 1639, "gt_symbols": 860}
+{"id": "00121", "engine": "transcoda", "error": "no output"}
+{"id": "00122", "engine": "transcoda", "omr_ned": 0.9883, "omr_ed": 844, "gt_symbols": 399}
+{"id": "00123", "engine": "transcoda", "omr_ned": 0.9659, "omr_ed": 2152, "gt_symbols": 1081}
+{"id": "00124", "engine": "transcoda", "error": "no output"}
+{"id": "00125", "engine": "transcoda", "error": "no output"}
+{"id": "00126", "engine": "transcoda", "omr_ned": 0.9613, "omr_ed": 3375, "gt_symbols": 1691}
+{"id": "00127", "engine": "transcoda", "omr_ned": 0.7903, "omr_ed": 1726, "gt_symbols": 1226}
+{"id": "00128", "engine": "transcoda", "error": "no output"}
+{"id": "00129", "engine": "transcoda", "omr_ned": 0.6431, "omr_ed": 1247, "gt_symbols": 967}
+{"id": "00130", "engine": "transcoda", "omr_ned": 0.9989, "omr_ed": 5518, "gt_symbols": 2282}
+{"id": "00131", "engine": "transcoda", "omr_ned": 0.9995, "omr_ed": 4275, "gt_symbols": 2344}
+{"id": "00132", "engine": "transcoda", "omr_ned": 0.4609, "omr_ed": 2061, "gt_symbols": 2093}
+{"id": "00133", "engine": "transcoda", "omr_ned": 0.9991, "omr_ed": 4456, "gt_symbols": 2136}
+{"id": "00134", "engine": "transcoda", "omr_ned": 0.9989, "omr_ed": 1842, "gt_symbols": 888}
+{"id": "00135", "engine": "transcoda", "omr_ned": 0.9669, "omr_ed": 935, "gt_symbols": 409}
+{"id": "00136", "engine": "transcoda", "omr_ned": 0.3828, "omr_ed": 1053, "gt_symbols": 1357}
+{"id": "00137", "engine": "transcoda", "omr_ned": 0.9773, "omr_ed": 2930, "gt_symbols": 1442}
+{"id": "00138", "engine": "transcoda", "omr_ned": 0.979, "omr_ed": 2844, "gt_symbols": 1253}
+{"id": "00139", "engine": "transcoda", "omr_ned": 0.2527, "omr_ed": 420, "gt_symbols": 715}
+{"id": "00140", "engine": "transcoda", "omr_ned": 0.5292, "omr_ed": 1143, "gt_symbols": 995}
+{"id": "00141", "engine": "transcoda", "omr_ned": 0.1747, "omr_ed": 348, "gt_symbols": 910}
+{"id": "00142", "engine": "transcoda", "omr_ned": 0.4807, "omr_ed": 796, "gt_symbols": 803}
+{"id": "00143", "engine": "transcoda", "omr_ned": 0.9986, "omr_ed": 4336, "gt_symbols": 2051}
+{"id": "00144", "engine": "transcoda", "omr_ned": 1.0, "omr_ed": 1247, "gt_symbols": 623}
+{"id": "00145", "engine": "transcoda", "error": "no output"}
+{"id": "00146", "engine": "transcoda", "omr_ned": 0.9978, "omr_ed": 2694, "gt_symbols": 1204}
+{"id": "00147", "engine": "transcoda", "omr_ned": 0.3533, "omr_ed": 318, "gt_symbols": 430}
+{"id": "00148", "engine": "transcoda", "omr_ned": 0.4701, "omr_ed": 1570, "gt_symbols": 1573}
+{"id": "00149", "engine": "transcoda", "omr_ned": 0.9662, "omr_ed": 4089, "gt_symbols": 2017}
+{"id": "00150", "engine": "transcoda", "omr_ned": 0.9774, "omr_ed": 3539, "gt_symbols": 1735}
+{"id": "00151", "engine": "transcoda", "omr_ned": 0.9803, "omr_ed": 3786, "gt_symbols": 1813}
+{"id": "00152", "engine": "transcoda", "error": "no output"}
+{"id": "00153", "engine": "transcoda", "omr_ned": 0.2584, "omr_ed": 804, "gt_symbols": 1522}
+{"id": "00154", "engine": "transcoda", "omr_ned": 0.9718, "omr_ed": 3032, "gt_symbols": 1515}
+{"id": "00155", "engine": "transcoda", "omr_ned": 0.4217, "omr_ed": 1680, "gt_symbols": 1945}
+{"id": "00156", "engine": "transcoda", "omr_ned": 0.9843, "omr_ed": 3818, "gt_symbols": 1849}
+{"id": "00157", "engine": "transcoda", "omr_ned": 0.5604, "omr_ed": 2634, "gt_symbols": 2078}
+{"id": "00158", "engine": "transcoda", "omr_ned": 0.9724, "omr_ed": 3175, "gt_symbols": 1627}
+{"id": "00159", "engine": "transcoda", "omr_ned": 0.9939, "omr_ed": 980, "gt_symbols": 472}
+{"id": "00160", "engine": "transcoda", "omr_ned": 0.9901, "omr_ed": 1995, "gt_symbols": 1056}
+{"id": "00161", "engine": "transcoda", "omr_ned": 0.972, "omr_ed": 1738, "gt_symbols": 952}
+{"id": "00162", "engine": "transcoda", "omr_ned": 0.978, "omr_ed": 2000, "gt_symbols": 1060}
+{"id": "00163", "engine": "transcoda", "omr_ned": 0.9949, "omr_ed": 3123, "gt_symbols": 1133}
+{"id": "00164", "engine": "transcoda", "omr_ned": 0.9709, "omr_ed": 1601, "gt_symbols": 913}
+{"id": "00165", "engine": "transcoda", "omr_ned": 0.9986, "omr_ed": 4413, "gt_symbols": 2517}
+{"id": "00166", "engine": "transcoda", "omr_ned": 0.9966, "omr_ed": 7524, "gt_symbols": 4717}
+{"id": "00167", "engine": "transcoda", "omr_ned": 0.8306, "omr_ed": 4958, "gt_symbols": 3469}
+{"id": "00168", "engine": "transcoda", "omr_ned": 0.9592, "omr_ed": 3854, "gt_symbols": 2042}
+{"id": "00169", "engine": "transcoda", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 239}
+{"id": "00170", "engine": "transcoda", "omr_ned": 0.2075, "omr_ed": 891, "gt_symbols": 2101}
+{"id": "00171", "engine": "transcoda", "omr_ned": 0.9991, "omr_ed": 2198, "gt_symbols": 1339}
+{"id": "00172", "engine": "transcoda", "omr_ned": 0.973, "omr_ed": 2232, "gt_symbols": 1093}
+{"id": "00173", "engine": "transcoda", "omr_ned": 0.9675, "omr_ed": 1252, "gt_symbols": 602}
+{"id": "00174", "engine": "transcoda", "omr_ned": 0.9752, "omr_ed": 1178, "gt_symbols": 1190}
+{"id": "00175", "engine": "transcoda", "error": "Cannot find file in smb/musicxml/00175.musicxml"}
+{"id": "00176", "engine": "transcoda", "omr_ned": 0.985, "omr_ed": 2628, "gt_symbols": 1327}
+{"id": "00177", "engine": "transcoda", "error": "no output"}
+{"id": "00178", "engine": "transcoda", "error": "no output"}
+{"id": "00179", "engine": "transcoda", "omr_ned": 0.9981, "omr_ed": 5140, "gt_symbols": 2433}
+{"id": "00180", "engine": "transcoda", "error": "no output"}
+{"id": "00181", "engine": "transcoda", "omr_ned": 0.9987, "omr_ed": 1517, "gt_symbols": 832}
+{"id": "00182", "engine": "transcoda", "error": "no output"}
+{"id": "00183", "engine": "transcoda", "omr_ned": 0.9702, "omr_ed": 1239, "gt_symbols": 597}
+{"id": "00184", "engine": "transcoda", "omr_ned": 0.9689, "omr_ed": 1310, "gt_symbols": 669}
+{"id": "00185", "engine": "transcoda", "error": "no output"}
+{"id": "00186", "engine": "transcoda", "omr_ned": 0.9389, "omr_ed": 1368, "gt_symbols": 673}
+{"id": "00187", "engine": "transcoda", "omr_ned": 0.999, "omr_ed": 2027, "gt_symbols": 1120}
+{"id": "00188", "engine": "transcoda", "omr_ned": 0.9991, "omr_ed": 4294, "gt_symbols": 2518}
+{"id": "00189", "engine": "transcoda", "omr_ned": 0.9996, "omr_ed": 4675, "gt_symbols": 2314}
+{"id": "00190", "engine": "transcoda", "omr_ned": 0.9977, "omr_ed": 1723, "gt_symbols": 863}
+{"id": "00191", "engine": "transcoda", "omr_ned": 0.2152, "omr_ed": 668, "gt_symbols": 1700}
+{"id": "00192", "engine": "transcoda", "omr_ned": 0.1434, "omr_ed": 156, "gt_symbols": 529}
+{"id": "00193", "engine": "transcoda", "omr_ned": 0.9873, "omr_ed": 1397, "gt_symbols": 708}
+{"id": "00194", "engine": "transcoda", "omr_ned": 0.9671, "omr_ed": 1647, "gt_symbols": 831}
+{"id": "00195", "engine": "transcoda", "omr_ned": 0.0312, "omr_ed": 18, "gt_symbols": 291}
+{"id": "00196", "engine": "transcoda", "omr_ned": 0.8388, "omr_ed": 2227, "gt_symbols": 1138}
+{"id": "00197", "engine": "transcoda", "error": "no output"}
+{"id": "00198", "engine": "transcoda", "omr_ned": 0.9975, "omr_ed": 7861, "gt_symbols": 4069}
+{"id": "00199", "engine": "transcoda", "omr_ned": 0.9951, "omr_ed": 1641, "gt_symbols": 1454}
+{"id": "00200", "engine": "transcoda", "omr_ned": 0.9941, "omr_ed": 2701, "gt_symbols": 2661}
+{"id": "00201", "engine": "transcoda", "error": "no output"}
+{"id": "00202", "engine": "transcoda", "error": "no output"}
+{"id": "00203", "engine": "transcoda", "omr_ned": 0.7707, "omr_ed": 1916, "gt_symbols": 1080}
+{"id": "00204", "engine": "transcoda", "omr_ned": 0.9702, "omr_ed": 2798, "gt_symbols": 1225}
+{"id": "00205", "engine": "transcoda", "omr_ned": 0.9698, "omr_ed": 2571, "gt_symbols": 1242}
+{"id": "00206", "engine": "transcoda", "omr_ned": 0.2905, "omr_ed": 850, "gt_symbols": 1398}
+{"id": "00207", "engine": "transcoda", "omr_ned": 0.9976, "omr_ed": 2523, "gt_symbols": 1335}
+{"id": "00208", "engine": "transcoda", "omr_ned": 0.0031, "omr_ed": 2, "gt_symbols": 321}
+{"id": "00209", "engine": "transcoda", "omr_ned": 0.9726, "omr_ed": 2204, "gt_symbols": 1122}
+{"id": "00210", "engine": "transcoda", "omr_ned": 0.968, "omr_ed": 1933, "gt_symbols": 1009}
+{"id": "00211", "engine": "transcoda", "omr_ned": 0.3837, "omr_ed": 927, "gt_symbols": 1156}
+{"id": "00212", "engine": "transcoda", "error": "no output"}
+{"id": "00213", "engine": "transcoda", "omr_ned": 0.999, "omr_ed": 2001, "gt_symbols": 1016}
+{"id": "00214", "engine": "transcoda", "omr_ned": 0.047, "omr_ed": 28, "gt_symbols": 299}
+{"id": "00215", "engine": "transcoda", "omr_ned": 0.967, "omr_ed": 1581, "gt_symbols": 811}
+{"id": "00216", "engine": "transcoda", "omr_ned": 0.9866, "omr_ed": 2137, "gt_symbols": 1071}
+{"id": "00217", "engine": "transcoda", "omr_ned": 0.5773, "omr_ed": 986, "gt_symbols": 806}
+{"id": "00218", "engine": "transcoda", "omr_ned": 0.9811, "omr_ed": 1351, "gt_symbols": 721}
+{"id": "00219", "engine": "transcoda", "omr_ned": 0.9774, "omr_ed": 1902, "gt_symbols": 972}
+{"id": "00220", "engine": "transcoda", "omr_ned": 0.9824, "omr_ed": 2571, "gt_symbols": 1262}
+{"id": "00221", "engine": "transcoda", "omr_ned": 0.9981, "omr_ed": 3181, "gt_symbols": 1543}
+{"id": "00222", "engine": "transcoda", "omr_ned": 0.9791, "omr_ed": 1777, "gt_symbols": 944}
+{"id": "00223", "engine": "transcoda", "omr_ned": 0.9769, "omr_ed": 2619, "gt_symbols": 1163}
+{"id": "00224", "engine": "transcoda", "omr_ned": 0.9737, "omr_ed": 2781, "gt_symbols": 1498}
+{"id": "00225", "engine": "transcoda", "omr_ned": 0.9777, "omr_ed": 2015, "gt_symbols": 1019}
+{"id": "00226", "engine": "transcoda", "omr_ned": 0.1009, "omr_ed": 218, "gt_symbols": 1077}
+{"id": "00227", "engine": "transcoda", "omr_ned": 0.9647, "omr_ed": 2622, "gt_symbols": 1266}
+{"id": "00228", "engine": "transcoda", "omr_ned": 0.0117, "omr_ed": 29, "gt_symbols": 1235}
+{"id": "00229", "engine": "transcoda", "omr_ned": 0.0215, "omr_ed": 59, "gt_symbols": 1365}
+{"id": "00230", "engine": "transcoda", "omr_ned": 0.9949, "omr_ed": 2752, "gt_symbols": 1056}
+{"id": "00231", "engine": "transcoda", "error": "no output"}
+{"id": "00232", "engine": "transcoda", "omr_ned": 0.9986, "omr_ed": 4376, "gt_symbols": 2420}
+{"id": "00233", "engine": "transcoda", "omr_ned": 0.0497, "omr_ed": 70, "gt_symbols": 717}
+{"id": "00234", "engine": "transcoda", "omr_ned": 0.9973, "omr_ed": 2187, "gt_symbols": 1838}
+{"id": "00235", "engine": "transcoda", "omr_ned": 0.9893, "omr_ed": 1935, "gt_symbols": 1201}
+{"id": "00236", "engine": "transcoda", "error": "no output"}
+{"id": "00237", "engine": "transcoda", "omr_ned": 0.9887, "omr_ed": 1398, "gt_symbols": 1351}
+{"id": "00238", "engine": "transcoda", "error": "no output"}
+{"id": "00239", "engine": "transcoda", "omr_ned": 0.9845, "omr_ed": 1524, "gt_symbols": 910}
+{"id": "00240", "engine": "transcoda", "omr_ned": 0.999, "omr_ed": 4130, "gt_symbols": 2097}
+{"id": "00241", "engine": "transcoda", "omr_ned": 0.9968, "omr_ed": 1252, "gt_symbols": 619}
+{"id": "00242", "engine": "transcoda", "omr_ned": 0.2752, "omr_ed": 758, "gt_symbols": 1303}
+{"id": "00243", "engine": "transcoda", "omr_ned": 0.9747, "omr_ed": 3153, "gt_symbols": 1721}
+{"id": "00244", "engine": "transcoda", "omr_ned": 0.9786, "omr_ed": 2886, "gt_symbols": 1426}
+{"id": "00245", "engine": "transcoda", "omr_ned": 0.9809, "omr_ed": 2667, "gt_symbols": 1414}
+{"id": "00246", "engine": "transcoda", "omr_ned": 0.9801, "omr_ed": 2369, "gt_symbols": 1238}
+{"id": "00247", "engine": "transcoda", "omr_ned": 0.9726, "omr_ed": 2912, "gt_symbols": 1535}
+{"id": "00248", "engine": "transcoda", "omr_ned": 0.999, "omr_ed": 1934, "gt_symbols": 967}
+{"id": "00249", "engine": "transcoda", "error": "no output"}
+{"id": "00250", "engine": "transcoda", "error": "no output"}
+{"id": "00251", "engine": "transcoda", "error": "no output"}
+{"id": "00252", "engine": "transcoda", "error": "no output"}
+{"id": "00253", "engine": "transcoda", "omr_ned": 0.9702, "omr_ed": 3293, "gt_symbols": 1699}
+{"id": "00254", "engine": "transcoda", "omr_ned": 0.0638, "omr_ed": 212, "gt_symbols": 1660}
+{"id": "00255", "engine": "transcoda", "omr_ned": 0.0875, "omr_ed": 236, "gt_symbols": 1346}
+{"id": "00256", "engine": "transcoda", "omr_ned": 0.0425, "omr_ed": 120, "gt_symbols": 1417}
+{"id": "00257", "engine": "transcoda", "omr_ned": 0.9996, "omr_ed": 5089, "gt_symbols": 2528}
+{"id": "00258", "engine": "transcoda", "omr_ned": 0.5134, "omr_ed": 1321, "gt_symbols": 1523}
+{"id": "00259", "engine": "transcoda", "omr_ned": 0.0193, "omr_ed": 15, "gt_symbols": 395}
+{"id": "00260", "engine": "transcoda", "omr_ned": 0.1312, "omr_ed": 484, "gt_symbols": 1917}
+{"id": "00261", "engine": "transcoda", "omr_ned": 0.9997, "omr_ed": 5957, "gt_symbols": 3475}
+{"id": "00262", "engine": "transcoda", "omr_ned": 0.0022, "omr_ed": 2, "gt_symbols": 464}
+{"id": "00263", "engine": "transcoda", "omr_ned": 0.9955, "omr_ed": 876, "gt_symbols": 424}
+{"id": "00264", "engine": "transcoda", "omr_ned": 0.9884, "omr_ed": 2378, "gt_symbols": 1141}
+{"id": "00265", "engine": "transcoda", "omr_ned": 0.9839, "omr_ed": 733, "gt_symbols": 447}
+{"id": "00266", "engine": "transcoda", "omr_ned": 0.9572, "omr_ed": 805, "gt_symbols": 407}
+{"id": "00267", "engine": "transcoda", "omr_ned": 0.1732, "omr_ed": 101, "gt_symbols": 273}
+{"id": "00268", "engine": "transcoda", "omr_ned": 0.9969, "omr_ed": 1932, "gt_symbols": 783}
+{"id": "00269", "engine": "transcoda", "omr_ned": 0.997, "omr_ed": 1974, "gt_symbols": 988}
+{"id": "00270", "engine": "transcoda", "error": "no output"}
+{"id": "00271", "engine": "transcoda", "error": "no output"}
+{"id": "00272", "engine": "transcoda", "omr_ned": 0.9801, "omr_ed": 2019, "gt_symbols": 1043}
+{"id": "00273", "engine": "transcoda", "omr_ned": 0.9609, "omr_ed": 810, "gt_symbols": 429}
+{"id": "00274", "engine": "transcoda", "omr_ned": 0.9682, "omr_ed": 3195, "gt_symbols": 1690}
+{"id": "00275", "engine": "transcoda", "omr_ned": 0.9985, "omr_ed": 3919, "gt_symbols": 1930}
+{"id": "00276", "engine": "transcoda", "omr_ned": 0.9941, "omr_ed": 4393, "gt_symbols": 2460}
+{"id": "00277", "engine": "transcoda", "omr_ned": 0.9811, "omr_ed": 624, "gt_symbols": 351}
+{"id": "00278", "engine": "transcoda", "omr_ned": 0.9843, "omr_ed": 2254, "gt_symbols": 1155}
+{"id": "00279", "engine": "transcoda", "omr_ned": 0.9733, "omr_ed": 2438, "gt_symbols": 1270}
+{"id": "00280", "engine": "transcoda", "omr_ned": 0.9686, "omr_ed": 2125, "gt_symbols": 1116}
+{"id": "00281", "engine": "transcoda", "omr_ned": 0.9762, "omr_ed": 2546, "gt_symbols": 1334}
+{"id": "00282", "engine": "transcoda", "omr_ned": 0.964, "omr_ed": 1769, "gt_symbols": 795}
+{"id": "00283", "engine": "transcoda", "omr_ned": 0.9809, "omr_ed": 2469, "gt_symbols": 1247}
+{"id": "00284", "engine": "transcoda", "omr_ned": 0.9892, "omr_ed": 2190, "gt_symbols": 1125}
+{"id": "00285", "engine": "transcoda", "omr_ned": 0.9738, "omr_ed": 2006, "gt_symbols": 1019}
+{"id": "00286", "engine": "transcoda", "omr_ned": 0.9988, "omr_ed": 3432, "gt_symbols": 1690}
+{"id": "00287", "engine": "transcoda", "omr_ned": 0.0123, "omr_ed": 8, "gt_symbols": 327}
+{"id": "00288", "engine": "transcoda", "omr_ned": 1.0, "omr_ed": 2917, "gt_symbols": 1476}
+{"id": "00289", "engine": "transcoda", "error": "maximum recursion depth exceeded"}
+{"id": "00290", "engine": "transcoda", "omr_ned": 0.4741, "omr_ed": 1080, "gt_symbols": 931}
+{"id": "00291", "engine": "transcoda", "error": "no output"}
+{"id": "00292", "engine": "transcoda", "error": "no output"}
+{"id": "00293", "engine": "transcoda", "error": "no output"}
+{"id": "00294", "engine": "transcoda", "omr_ned": 0.4074, "omr_ed": 985, "gt_symbols": 1132}
+{"id": "00295", "engine": "transcoda", "omr_ned": 0.9248, "omr_ed": 1784, "gt_symbols": 946}
+{"id": "00296", "engine": "transcoda", "omr_ned": 0.9597, "omr_ed": 1785, "gt_symbols": 845}
+{"id": "00297", "engine": "transcoda", "omr_ned": 0.5491, "omr_ed": 1375, "gt_symbols": 1168}
+{"id": "00298", "engine": "transcoda", "omr_ned": 0.9791, "omr_ed": 937, "gt_symbols": 887}
+{"id": "00299", "engine": "transcoda", "omr_ned": 0.8525, "omr_ed": 1410, "gt_symbols": 831}
+{"id": "00300", "engine": "transcoda", "omr_ned": 0.7484, "omr_ed": 1547, "gt_symbols": 1019}
+{"id": "00301", "engine": "transcoda", "error": "Cannot find file in smb/musicxml/00301.musicxml"}
+{"id": "00302", "engine": "transcoda", "omr_ned": 0.1875, "omr_ed": 245, "gt_symbols": 677}
+{"id": "00303", "engine": "transcoda", "omr_ned": 0.9993, "omr_ed": 2986, "gt_symbols": 1496}
+{"id": "00304", "engine": "transcoda", "omr_ned": 0.9656, "omr_ed": 4177, "gt_symbols": 2202}
+{"id": "00305", "engine": "transcoda", "omr_ned": 0.0753, "omr_ed": 289, "gt_symbols": 1940}
+{"id": "00306", "engine": "transcoda", "omr_ned": 0.5825, "omr_ed": 1547, "gt_symbols": 1905}
+{"id": "00307", "engine": "transcoda", "omr_ned": 0.9783, "omr_ed": 3427, "gt_symbols": 1915}
+{"id": "00308", "engine": "transcoda", "omr_ned": 0.9403, "omr_ed": 3686, "gt_symbols": 1977}
+{"id": "00309", "engine": "transcoda", "omr_ned": 0.9972, "omr_ed": 1431, "gt_symbols": 689}
+{"id": "00310", "engine": "transcoda", "omr_ned": 0.7084, "omr_ed": 865, "gt_symbols": 180}
+{"id": "00311", "engine": "transcoda", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 211}
+{"id": "00312", "engine": "transcoda", "omr_ned": 0.0497, "omr_ed": 38, "gt_symbols": 381}
+{"id": "00313", "engine": "transcoda", "omr_ned": 0.9978, "omr_ed": 1799, "gt_symbols": 867}
+{"id": "00314", "engine": "transcoda", "omr_ned": 1.0, "omr_ed": 3960, "gt_symbols": 2026}
+{"id": "00315", "engine": "transcoda", "omr_ned": 0.9975, "omr_ed": 2352, "gt_symbols": 1062}
+{"id": "00316", "engine": "transcoda", "error": "no output"}
+{"id": "00317", "engine": "transcoda", "omr_ned": 0.9473, "omr_ed": 467, "gt_symbols": 207}
+{"id": "00318", "engine": "transcoda", "error": "Cannot find file in smb/musicxml/00318.musicxml"}
+{"id": "00319", "engine": "transcoda", "omr_ned": 0.9985, "omr_ed": 3988, "gt_symbols": 2081}
+{"id": "00320", "engine": "transcoda", "omr_ned": 0.9978, "omr_ed": 1796, "gt_symbols": 881}
+{"id": "00321", "engine": "transcoda", "omr_ned": 0.9459, "omr_ed": 420, "gt_symbols": 196}
+{"id": "00322", "engine": "transcoda", "omr_ned": 0.9971, "omr_ed": 3422, "gt_symbols": 1678}
+{"id": "00323", "engine": "transcoda", "error": "no output"}
+{"id": "00324", "engine": "transcoda", "error": "no output"}
+{"id": "00325", "engine": "transcoda", "omr_ned": 0.9738, "omr_ed": 3492, "gt_symbols": 1774}
+{"id": "00326", "engine": "transcoda", "omr_ned": 0.9959, "omr_ed": 2428, "gt_symbols": 1184}
+{"id": "00327", "engine": "transcoda", "omr_ned": 0.9967, "omr_ed": 3050, "gt_symbols": 1439}
+{"id": "00328", "engine": "transcoda", "omr_ned": 0.9727, "omr_ed": 3774, "gt_symbols": 1855}
+{"id": "00329", "engine": "transcoda", "omr_ned": 0.9511, "omr_ed": 2802, "gt_symbols": 1411}
+{"id": "00330", "engine": "transcoda", "omr_ned": 0.0426, "omr_ed": 100, "gt_symbols": 1182}
+{"id": "00331", "engine": "transcoda", "omr_ned": 0.9793, "omr_ed": 2465, "gt_symbols": 1243}
+{"id": "00332", "engine": "transcoda", "omr_ned": 0.9749, "omr_ed": 2603, "gt_symbols": 1359}
+{"id": "00333", "engine": "transcoda", "omr_ned": 0.9856, "omr_ed": 2527, "gt_symbols": 1315}
+{"id": "00334", "engine": "transcoda", "omr_ned": 0.9879, "omr_ed": 2930, "gt_symbols": 1531}
+{"id": "00335", "engine": "transcoda", "omr_ned": 0.9882, "omr_ed": 2767, "gt_symbols": 1426}
+{"id": "00336", "engine": "transcoda", "omr_ned": 0.9986, "omr_ed": 4382, "gt_symbols": 2163}
+{"id": "00337", "engine": "transcoda", "omr_ned": 0.9933, "omr_ed": 5326, "gt_symbols": 3026}
+{"id": "00338", "engine": "transcoda", "omr_ned": 0.9897, "omr_ed": 2882, "gt_symbols": 1505}
+{"id": "00339", "engine": "transcoda", "omr_ned": 0.9981, "omr_ed": 3075, "gt_symbols": 1713}
+{"id": "00340", "engine": "transcoda", "omr_ned": 0.9938, "omr_ed": 963, "gt_symbols": 430}
+{"id": "00341", "engine": "transcoda", "omr_ned": 0.9976, "omr_ed": 2454, "gt_symbols": 1785}
+{"id": "00342", "engine": "transcoda", "error": "no output"}
+{"id": "00343", "engine": "transcoda", "omr_ned": 0.963, "omr_ed": 2135, "gt_symbols": 1110}
+{"id": "00344", "engine": "transcoda", "omr_ned": 0.9709, "omr_ed": 2868, "gt_symbols": 1509}
+{"id": "00345", "engine": "transcoda", "omr_ned": 0.3801, "omr_ed": 894, "gt_symbols": 1319}
+{"id": "00346", "engine": "transcoda", "omr_ned": 0.9996, "omr_ed": 4891, "gt_symbols": 2381}
+{"id": "00347", "engine": "transcoda", "omr_ned": 0.9993, "omr_ed": 5334, "gt_symbols": 2614}
+{"id": "00348", "engine": "transcoda", "omr_ned": 0.9983, "omr_ed": 3580, "gt_symbols": 1796}
+{"id": "00349", "engine": "transcoda", "omr_ned": 0.9638, "omr_ed": 3512, "gt_symbols": 1828}
+{"id": "00350", "engine": "transcoda", "omr_ned": 0.9974, "omr_ed": 2319, "gt_symbols": 1159}
+{"id": "00351", "engine": "transcoda", "omr_ned": 0.999, "omr_ed": 5802, "gt_symbols": 2495}
+{"id": "00352", "engine": "transcoda", "omr_ned": 0.9979, "omr_ed": 1868, "gt_symbols": 942}
+{"id": "00353", "engine": "transcoda", "omr_ned": 0.1334, "omr_ed": 139, "gt_symbols": 529}
+{"id": "00354", "engine": "transcoda", "omr_ned": 0.9991, "omr_ed": 4347, "gt_symbols": 2172}
+{"id": "00355", "engine": "transcoda", "omr_ned": 0.9987, "omr_ed": 4605, "gt_symbols": 2206}
+{"id": "00356", "engine": "transcoda", "omr_ned": 0.5942, "omr_ed": 1271, "gt_symbols": 1120}
+{"id": "00357", "engine": "transcoda", "omr_ned": 0.4871, "omr_ed": 1000, "gt_symbols": 1114}
+{"id": "00358", "engine": "transcoda", "omr_ned": 0.9892, "omr_ed": 1104, "gt_symbols": 1067}
+{"id": "00359", "engine": "transcoda", "omr_ned": 0.9717, "omr_ed": 3839, "gt_symbols": 2038}
+{"id": "00360", "engine": "transcoda", "omr_ned": 0.9649, "omr_ed": 4983, "gt_symbols": 2730}
+{"id": "00361", "engine": "transcoda", "omr_ned": 0.979, "omr_ed": 4653, "gt_symbols": 2424}
+{"id": "00362", "engine": "transcoda", "omr_ned": 0.9648, "omr_ed": 4770, "gt_symbols": 2480}
+{"id": "00363", "engine": "transcoda", "omr_ned": 0.9971, "omr_ed": 3427, "gt_symbols": 1854}
+{"id": "00364", "engine": "transcoda", "omr_ned": 0.9977, "omr_ed": 3483, "gt_symbols": 1962}
+{"id": "00365", "engine": "transcoda", "omr_ned": 0.0061, "omr_ed": 12, "gt_symbols": 987}
+{"id": "00366", "engine": "transcoda", "omr_ned": 0.9974, "omr_ed": 1562, "gt_symbols": 784}
+{"id": "00367", "engine": "transcoda", "omr_ned": 0.9667, "omr_ed": 3368, "gt_symbols": 1715}
+{"id": "00368", "engine": "transcoda", "omr_ned": 0.9658, "omr_ed": 3554, "gt_symbols": 1815}
+{"id": "00369", "engine": "transcoda", "omr_ned": 0.9727, "omr_ed": 3781, "gt_symbols": 1865}
+{"id": "00370", "engine": "transcoda", "omr_ned": 0.9751, "omr_ed": 3721, "gt_symbols": 1867}
+{"id": "00371", "engine": "transcoda", "omr_ned": 0.9991, "omr_ed": 2350, "gt_symbols": 1155}
+{"id": "00372", "engine": "transcoda", "omr_ned": 1.0, "omr_ed": 2578, "gt_symbols": 1395}
+{"id": "00373", "engine": "transcoda", "error": "Cannot find file in smb/musicxml/00373.musicxml"}
+{"id": "00374", "engine": "transcoda", "error": "no output"}
+{"id": "00375", "engine": "transcoda", "omr_ned": 0.9993, "omr_ed": 2747, "gt_symbols": 1469}
+{"id": "00376", "engine": "transcoda", "omr_ned": 0.9555, "omr_ed": 3137, "gt_symbols": 1866}
+{"id": "00377", "engine": "transcoda", "omr_ned": 0.9889, "omr_ed": 4295, "gt_symbols": 2009}
+{"id": "00378", "engine": "transcoda", "error": "no output"}
+{"id": "00379", "engine": "transcoda", "omr_ned": 0.9741, "omr_ed": 1880, "gt_symbols": 876}
+{"id": "00380", "engine": "transcoda", "omr_ned": 0.9963, "omr_ed": 2141, "gt_symbols": 973}
+{"id": "00381", "engine": "transcoda", "omr_ned": 0.9993, "omr_ed": 2805, "gt_symbols": 1629}
+{"id": "00382", "engine": "transcoda", "omr_ned": 0.9639, "omr_ed": 3312, "gt_symbols": 1700}
+{"id": "00383", "engine": "transcoda", "omr_ned": 0.9995, "omr_ed": 3866, "gt_symbols": 2282}
+{"id": "00384", "engine": "transcoda", "omr_ned": 0.9578, "omr_ed": 3491, "gt_symbols": 2136}
+{"id": "00385", "engine": "transcoda", "omr_ned": 0.477, "omr_ed": 3074, "gt_symbols": 2664}
+{"id": "00386", "engine": "transcoda", "omr_ned": 1.0, "omr_ed": 4794, "gt_symbols": 2337}
+{"id": "00387", "engine": "transcoda", "omr_ned": 0.1954, "omr_ed": 102, "gt_symbols": 257}
+{"id": "00388", "engine": "transcoda", "omr_ned": 0.9516, "omr_ed": 3009, "gt_symbols": 1567}
+{"id": "00389", "engine": "transcoda", "error": "no output"}
+{"id": "00390", "engine": "transcoda", "omr_ned": 0.8673, "omr_ed": 562, "gt_symbols": 320}
+{"id": "00391", "engine": "transcoda", "omr_ned": 0.9993, "omr_ed": 2712, "gt_symbols": 1399}
+{"id": "00392", "engine": "transcoda", "omr_ned": 0.9866, "omr_ed": 3391, "gt_symbols": 1989}
+{"id": "00393", "engine": "transcoda", "omr_ned": 0.9524, "omr_ed": 2958, "gt_symbols": 1569}
+{"id": "00394", "engine": "transcoda", "omr_ned": 0.996, "omr_ed": 3024, "gt_symbols": 1428}
+{"id": "00395", "engine": "transcoda", "omr_ned": 0.9993, "omr_ed": 2971, "gt_symbols": 1618}
+{"id": "00396", "engine": "transcoda", "omr_ned": 0.9852, "omr_ed": 3132, "gt_symbols": 1795}
+{"id": "00397", "engine": "transcoda", "omr_ned": 0.618, "omr_ed": 2029, "gt_symbols": 1864}
+{"id": "00398", "engine": "transcoda", "omr_ned": 0.1104, "omr_ed": 121, "gt_symbols": 530}
+{"id": "00399", "engine": "transcoda", "omr_ned": 0.9931, "omr_ed": 4151, "gt_symbols": 1463}
+{"id": "00400", "engine": "transcoda", "omr_ned": 0.7972, "omr_ed": 3259, "gt_symbols": 1399}
+{"id": "00401", "engine": "transcoda", "omr_ned": 0.9747, "omr_ed": 3123, "gt_symbols": 2175}
+{"id": "00402", "engine": "transcoda", "omr_ned": 0.9796, "omr_ed": 2689, "gt_symbols": 1377}
+{"id": "00403", "engine": "transcoda", "omr_ned": 0.9743, "omr_ed": 4239, "gt_symbols": 2778}
+{"id": "00404", "engine": "transcoda", "omr_ned": 0.3363, "omr_ed": 1753, "gt_symbols": 2149}
+{"id": "00405", "engine": "transcoda", "omr_ned": 0.9988, "omr_ed": 5050, "gt_symbols": 2259}
+{"id": "00406", "engine": "transcoda", "omr_ned": 0.97, "omr_ed": 1874, "gt_symbols": 1001}
+{"id": "00407", "engine": "transcoda", "omr_ned": 0.9671, "omr_ed": 2060, "gt_symbols": 1081}
+{"id": "00408", "engine": "transcoda", "error": "no output"}
+{"id": "00409", "engine": "transcoda", "omr_ned": 0.9978, "omr_ed": 2666, "gt_symbols": 1543}
+{"id": "00410", "engine": "transcoda", "omr_ned": 0.9937, "omr_ed": 1567, "gt_symbols": 1471}
+{"id": "00411", "engine": "transcoda", "omr_ned": 0.9984, "omr_ed": 3640, "gt_symbols": 2143}
+{"id": "00412", "engine": "transcoda", "omr_ned": 0.9971, "omr_ed": 2087, "gt_symbols": 1814}
+{"id": "00413", "engine": "transcoda", "error": "no output"}
+{"id": "00414", "engine": "transcoda", "error": "no output"}
+{"id": "00415", "engine": "transcoda", "error": "no output"}
+{"id": "00416", "engine": "transcoda", "omr_ned": 0.0088, "omr_ed": 17, "gt_symbols": 970}
+{"id": "00417", "engine": "transcoda", "omr_ned": 0.9402, "omr_ed": 1762, "gt_symbols": 1068}
+{"id": "00418", "engine": "transcoda", "omr_ned": 0.7887, "omr_ed": 1911, "gt_symbols": 1062}
+{"id": "00419", "engine": "transcoda", "omr_ned": 0.4677, "omr_ed": 1390, "gt_symbols": 1589}
+{"id": "00420", "engine": "transcoda", "omr_ned": 0.9992, "omr_ed": 5166, "gt_symbols": 2215}
+{"id": "00421", "engine": "transcoda", "omr_ned": 0.9994, "omr_ed": 3093, "gt_symbols": 1612}
+{"id": "00422", "engine": "transcoda", "omr_ned": 0.9678, "omr_ed": 3751, "gt_symbols": 1995}
+{"id": "00423", "engine": "transcoda", "omr_ned": 0.9861, "omr_ed": 5451, "gt_symbols": 2829}
+{"id": "00424", "engine": "transcoda", "omr_ned": 0.3805, "omr_ed": 1830, "gt_symbols": 2471}
+{"id": "00425", "engine": "transcoda", "omr_ned": 0.9835, "omr_ed": 4483, "gt_symbols": 2583}
+{"id": "00426", "engine": "transcoda", "omr_ned": 0.9891, "omr_ed": 4253, "gt_symbols": 2243}
+{"id": "00427", "engine": "transcoda", "omr_ned": 0.9736, "omr_ed": 3977, "gt_symbols": 2127}
+{"id": "00428", "engine": "transcoda", "omr_ned": 0.9732, "omr_ed": 4034, "gt_symbols": 2145}
+{"id": "00429", "engine": "transcoda", "omr_ned": 0.9991, "omr_ed": 4408, "gt_symbols": 2140}
+{"id": "00430", "engine": "transcoda", "omr_ned": 0.4598, "omr_ed": 1280, "gt_symbols": 1078}
+{"id": "00431", "engine": "transcoda", "omr_ned": 0.9957, "omr_ed": 2301, "gt_symbols": 1146}
+{"id": "00432", "engine": "transcoda", "omr_ned": 0.9878, "omr_ed": 3396, "gt_symbols": 1980}
+{"id": "00433", "engine": "transcoda", "omr_ned": 0.9804, "omr_ed": 2806, "gt_symbols": 1603}
+{"id": "00434", "engine": "transcoda", "omr_ned": 0.9878, "omr_ed": 3145, "gt_symbols": 1842}
+{"id": "00435", "engine": "transcoda", "omr_ned": 0.5146, "omr_ed": 1836, "gt_symbols": 1973}
+{"id": "00436", "engine": "transcoda", "omr_ned": 0.9844, "omr_ed": 2267, "gt_symbols": 1042}
+{"id": "00437", "engine": "transcoda", "omr_ned": 0.9702, "omr_ed": 2471, "gt_symbols": 1264}
+{"id": "00438", "engine": "transcoda", "omr_ned": 0.9994, "omr_ed": 3288, "gt_symbols": 1704}
+{"id": "00439", "engine": "transcoda", "error": "maximum recursion depth exceeded"}
+{"id": "00440", "engine": "transcoda", "omr_ned": 0.9857, "omr_ed": 3583, "gt_symbols": 1822}
+{"id": "00441", "engine": "transcoda", "omr_ned": 0.9655, "omr_ed": 4697, "gt_symbols": 2475}
+{"id": "00442", "engine": "transcoda", "omr_ned": 0.9973, "omr_ed": 2185, "gt_symbols": 1015}
+{"id": "00443", "engine": "transcoda", "omr_ned": 0.6422, "omr_ed": 1066, "gt_symbols": 852}
+{"id": "00444", "engine": "transcoda", "omr_ned": 0.9222, "omr_ed": 2228, "gt_symbols": 1067}
+{"id": "00445", "engine": "transcoda", "omr_ned": 0.4119, "omr_ed": 1019, "gt_symbols": 1272}
+{"id": "00446", "engine": "transcoda", "omr_ned": 0.9992, "omr_ed": 2472, "gt_symbols": 1234}
+{"id": "00447", "engine": "transcoda", "omr_ned": 0.9987, "omr_ed": 1592, "gt_symbols": 752}
+{"id": "00448", "engine": "transcoda", "omr_ned": 0.9994, "omr_ed": 3434, "gt_symbols": 1832}
+{"id": "00449", "engine": "transcoda", "omr_ned": 0.9986, "omr_ed": 4360, "gt_symbols": 2144}
+{"id": "00450", "engine": "transcoda", "omr_ned": 0.1443, "omr_ed": 70, "gt_symbols": 255}
+{"id": "00451", "engine": "transcoda", "omr_ned": 0.9992, "omr_ed": 4984, "gt_symbols": 2781}
+{"id": "00452", "engine": "transcoda", "error": "no output"}
+{"id": "00453", "engine": "transcoda", "error": "no output"}
+{"id": "00454", "engine": "transcoda", "omr_ned": 0.9984, "omr_ed": 5057, "gt_symbols": 2085}
+{"id": "00455", "engine": "transcoda", "error": "no output"}
+{"id": "00456", "engine": "transcoda", "omr_ned": 0.9914, "omr_ed": 689, "gt_symbols": 344}
+{"id": "00457", "engine": "transcoda", "omr_ned": 0.4486, "omr_ed": 1422, "gt_symbols": 1633}
+{"id": "00458", "engine": "transcoda", "omr_ned": 0.1581, "omr_ed": 575, "gt_symbols": 1887}
+{"id": "00459", "engine": "transcoda", "omr_ned": 0.181, "omr_ed": 583, "gt_symbols": 1606}
+{"id": "00460", "engine": "transcoda", "omr_ned": 0.8801, "omr_ed": 2651, "gt_symbols": 1516}
+{"id": "00461", "engine": "transcoda", "omr_ned": 0.9983, "omr_ed": 2335, "gt_symbols": 1168}
+{"id": "00462", "engine": "transcoda", "omr_ned": 0.9364, "omr_ed": 2475, "gt_symbols": 1553}
+{"id": "00463", "engine": "transcoda", "omr_ned": 0.3893, "omr_ed": 1030, "gt_symbols": 1364}
+{"id": "00464", "engine": "transcoda", "omr_ned": 0.0169, "omr_ed": 62, "gt_symbols": 1834}
+{"id": "00465", "engine": "transcoda", "omr_ned": 0.1066, "omr_ed": 331, "gt_symbols": 1536}
+{"id": "00466", "engine": "transcoda", "omr_ned": 0.8803, "omr_ed": 2516, "gt_symbols": 1436}
+{"id": "00467", "engine": "transcoda", "omr_ned": 0.908, "omr_ed": 2388, "gt_symbols": 1317}
+{"id": "00468", "engine": "transcoda", "omr_ned": 0.8975, "omr_ed": 2713, "gt_symbols": 1517}
+{"id": "00469", "engine": "transcoda", "omr_ned": 0.7759, "omr_ed": 2036, "gt_symbols": 1281}
+{"id": "00470", "engine": "transcoda", "omr_ned": 0.2711, "omr_ed": 1020, "gt_symbols": 1825}
+{"id": "00471", "engine": "transcoda", "omr_ned": 0.1184, "omr_ed": 223, "gt_symbols": 929}
+{"id": "00472", "engine": "transcoda", "omr_ned": 0.9145, "omr_ed": 2182, "gt_symbols": 1179}
+{"id": "00473", "engine": "transcoda", "omr_ned": 0.9989, "omr_ed": 3674, "gt_symbols": 1682}
+{"id": "00474", "engine": "transcoda", "error": "no output"}
+{"id": "00475", "engine": "transcoda", "omr_ned": 0.9979, "omr_ed": 2793, "gt_symbols": 1172}
+{"id": "00476", "engine": "transcoda", "omr_ned": 0.9965, "omr_ed": 1151, "gt_symbols": 587}
+{"id": "00477", "engine": "transcoda", "omr_ned": 0.9959, "omr_ed": 2930, "gt_symbols": 1476}
+{"id": "00478", "engine": "transcoda", "error": "no output"}
+{"id": "00479", "engine": "transcoda", "omr_ned": 0.9679, "omr_ed": 2743, "gt_symbols": 1396}
+{"id": "00480", "engine": "transcoda", "omr_ned": 0.9977, "omr_ed": 7323, "gt_symbols": 2234}
+{"id": "00481", "engine": "transcoda", "omr_ned": 0.0536, "omr_ed": 148, "gt_symbols": 1384}
+{"id": "00482", "engine": "transcoda", "omr_ned": 0.9994, "omr_ed": 3526, "gt_symbols": 1759}
+{"id": "00483", "engine": "transcoda", "omr_ned": 0.9521, "omr_ed": 2999, "gt_symbols": 1585}
+{"id": "00484", "engine": "transcoda", "omr_ned": 0.94, "omr_ed": 3026, "gt_symbols": 1616}
+{"id": "00485", "engine": "transcoda", "error": "Cannot find file in smb/musicxml/00485.musicxml"}
+{"id": "00486", "engine": "transcoda", "omr_ned": 0.1897, "omr_ed": 328, "gt_symbols": 819}
+{"id": "00487", "engine": "transcoda", "omr_ned": 0.5188, "omr_ed": 954, "gt_symbols": 985}
+{"id": "00488", "engine": "transcoda", "omr_ned": 0.9963, "omr_ed": 1625, "gt_symbols": 794}
+{"id": "00489", "engine": "transcoda", "omr_ned": 0.9862, "omr_ed": 1578, "gt_symbols": 848}
+{"id": "00490", "engine": "transcoda", "omr_ned": 0.9924, "omr_ed": 4038, "gt_symbols": 2385}
+{"id": "00491", "engine": "transcoda", "omr_ned": 0.992, "omr_ed": 3980, "gt_symbols": 2248}
+{"id": "00492", "engine": "transcoda", "omr_ned": 0.983, "omr_ed": 3885, "gt_symbols": 2196}
+{"id": "00493", "engine": "transcoda", "omr_ned": 0.9916, "omr_ed": 2604, "gt_symbols": 1517}
+{"id": "00494", "engine": "transcoda", "omr_ned": 0.9988, "omr_ed": 1609, "gt_symbols": 810}
+{"id": "00495", "engine": "transcoda", "omr_ned": 0.9983, "omr_ed": 3523, "gt_symbols": 1667}
+{"id": "00496", "engine": "transcoda", "error": "no output"}
+{"id": "00497", "engine": "transcoda", "error": "no output"}
+{"id": "00498", "engine": "transcoda", "omr_ned": 0.2609, "omr_ed": 1111, "gt_symbols": 2259}
+{"id": "00499", "engine": "transcoda", "omr_ned": 0.9972, "omr_ed": 719, "gt_symbols": 362}
+{"id": "00500", "engine": "transcoda", "omr_ned": 0.9986, "omr_ed": 1406, "gt_symbols": 593}
+{"id": "00501", "engine": "transcoda", "omr_ned": 0.9951, "omr_ed": 1219, "gt_symbols": 1133}
+{"id": "00502", "engine": "transcoda", "error": "no output"}
+{"id": "00503", "engine": "transcoda", "error": "no output"}
+{"id": "00504", "engine": "transcoda", "error": "no output"}
+{"id": "00505", "engine": "transcoda", "error": "no output"}
+{"id": "00506", "engine": "transcoda", "omr_ned": 0.988, "omr_ed": 1479, "gt_symbols": 1159}
+{"id": "00507", "engine": "transcoda", "omr_ned": 0.6111, "omr_ed": 1876, "gt_symbols": 1654}
+{"id": "00508", "engine": "transcoda", "omr_ned": 0.6221, "omr_ed": 1816, "gt_symbols": 1408}
+{"id": "00509", "engine": "transcoda", "omr_ned": 0.1218, "omr_ed": 125, "gt_symbols": 489}
+{"id": "00510", "engine": "transcoda", "omr_ned": 0.5713, "omr_ed": 1154, "gt_symbols": 906}
+{"id": "00511", "engine": "transcoda", "omr_ned": 0.3207, "omr_ed": 671, "gt_symbols": 977}
+{"id": "00512", "engine": "transcoda", "omr_ned": 0.999, "omr_ed": 1982, "gt_symbols": 1088}
+{"id": "00513", "engine": "transcoda", "omr_ned": 0.1588, "omr_ed": 409, "gt_symbols": 1275}
+{"id": "00514", "engine": "transcoda", "omr_ned": 0.8876, "omr_ed": 2022, "gt_symbols": 1147}
+{"id": "00515", "engine": "transcoda", "omr_ned": 0.0952, "omr_ed": 263, "gt_symbols": 1383}
+{"id": "00516", "engine": "transcoda", "omr_ned": 0.649, "omr_ed": 954, "gt_symbols": 1153}
+{"id": "00517", "engine": "transcoda", "omr_ned": 0.8881, "omr_ed": 2381, "gt_symbols": 1340}
+{"id": "00518", "engine": "transcoda", "omr_ned": 0.9992, "omr_ed": 4870, "gt_symbols": 2348}
+{"id": "00519", "engine": "transcoda", "omr_ned": 0.0204, "omr_ed": 32, "gt_symbols": 786}
+{"id": "00520", "engine": "transcoda", "omr_ned": 0.9996, "omr_ed": 5651, "gt_symbols": 2613}
+{"id": "00521", "engine": "transcoda", "omr_ned": 0.9993, "omr_ed": 5338, "gt_symbols": 2306}
+{"id": "00522", "engine": "transcoda", "omr_ned": 0.9973, "omr_ed": 2235, "gt_symbols": 1134}
+{"id": "00523", "engine": "transcoda", "omr_ned": 0.9624, "omr_ed": 2404, "gt_symbols": 1238}
+{"id": "00524", "engine": "transcoda", "omr_ned": 0.2304, "omr_ed": 994, "gt_symbols": 2158}
+{"id": "00525", "engine": "transcoda", "omr_ned": 0.9992, "omr_ed": 5288, "gt_symbols": 2400}
+{"id": "00526", "engine": "transcoda", "omr_ned": 0.9996, "omr_ed": 5048, "gt_symbols": 2675}
+{"id": "00527", "engine": "transcoda", "omr_ned": 0.9996, "omr_ed": 4713, "gt_symbols": 2546}
+{"id": "00528", "engine": "transcoda", "omr_ned": 0.1861, "omr_ed": 514, "gt_symbols": 1318}
+{"id": "00529", "engine": "transcoda", "omr_ned": 0.0914, "omr_ed": 267, "gt_symbols": 1471}
+{"id": "00530", "engine": "transcoda", "omr_ned": 0.1702, "omr_ed": 412, "gt_symbols": 1205}
+{"id": "00531", "engine": "transcoda", "omr_ned": 0.1741, "omr_ed": 541, "gt_symbols": 1468}
+{"id": "00532", "engine": "transcoda", "omr_ned": 0.9543, "omr_ed": 4807, "gt_symbols": 1613}
+{"id": "00533", "engine": "transcoda", "omr_ned": 0.3583, "omr_ed": 928, "gt_symbols": 1286}
+{"id": "00534", "engine": "transcoda", "omr_ned": 0.2115, "omr_ed": 644, "gt_symbols": 1531}
+{"id": "00535", "engine": "transcoda", "omr_ned": 0.8814, "omr_ed": 1814, "gt_symbols": 1147}
+{"id": "00536", "engine": "transcoda", "omr_ned": 0.9993, "omr_ed": 2738, "gt_symbols": 1658}
+{"id": "00537", "engine": "transcoda", "omr_ned": 0.4725, "omr_ed": 1056, "gt_symbols": 896}
+{"id": "00538", "engine": "transcoda", "omr_ned": 0.9301, "omr_ed": 1597, "gt_symbols": 1053}
+{"id": "00539", "engine": "transcoda", "error": "Cannot find file in smb/musicxml/00539.musicxml"}
+{"id": "00540", "engine": "transcoda", "omr_ned": 0.9842, "omr_ed": 2739, "gt_symbols": 1887}
+{"id": "00541", "engine": "transcoda", "omr_ned": 0.9712, "omr_ed": 3614, "gt_symbols": 1849}
+{"id": "00542", "engine": "transcoda", "omr_ned": 0.9534, "omr_ed": 3603, "gt_symbols": 1826}
+{"id": "00543", "engine": "transcoda", "omr_ned": 0.9938, "omr_ed": 1614, "gt_symbols": 795}
+{"id": "00544", "engine": "transcoda", "omr_ned": 0.9947, "omr_ed": 2236, "gt_symbols": 1115}
+{"id": "00545", "engine": "transcoda", "omr_ned": 0.6028, "omr_ed": 2046, "gt_symbols": 1503}
+{"id": "00546", "engine": "transcoda", "omr_ned": 0.4671, "omr_ed": 1294, "gt_symbols": 1400}
+{"id": "00547", "engine": "transcoda", "omr_ned": 0.9766, "omr_ed": 3126, "gt_symbols": 1626}
+{"id": "00548", "engine": "transcoda", "omr_ned": 0.0285, "omr_ed": 108, "gt_symbols": 1888}
+{"id": "00549", "engine": "transcoda", "omr_ned": 0.9807, "omr_ed": 3804, "gt_symbols": 1970}
+{"id": "00550", "engine": "transcoda", "omr_ned": 0.969, "omr_ed": 3569, "gt_symbols": 1872}
+{"id": "00551", "engine": "transcoda", "omr_ned": 0.9986, "omr_ed": 2927, "gt_symbols": 1501}
+{"id": "00552", "engine": "transcoda", "omr_ned": 0.0095, "omr_ed": 6, "gt_symbols": 317}
+{"id": "00553", "engine": "transcoda", "omr_ned": 0.9846, "omr_ed": 1276, "gt_symbols": 613}
+{"id": "00554", "engine": "transcoda", "omr_ned": 0.9971, "omr_ed": 1373, "gt_symbols": 683}
+{"id": "00555", "engine": "transcoda", "omr_ned": 0.9741, "omr_ed": 1577, "gt_symbols": 778}
+{"id": "00556", "engine": "transcoda", "omr_ned": 0.952, "omr_ed": 1526, "gt_symbols": 792}
+{"id": "00557", "engine": "transcoda", "omr_ned": 0.9993, "omr_ed": 5427, "gt_symbols": 2470}
+{"id": "00558", "engine": "transcoda", "omr_ned": 0.9625, "omr_ed": 1694, "gt_symbols": 843}
+{"id": "00559", "engine": "transcoda", "omr_ned": 0.9683, "omr_ed": 2080, "gt_symbols": 1006}
+{"id": "00560", "engine": "transcoda", "omr_ned": 0.8633, "omr_ed": 6069, "gt_symbols": 2099}
+{"id": "00561", "engine": "transcoda", "omr_ned": 0.999, "omr_ed": 3889, "gt_symbols": 2033}
+{"id": "00562", "engine": "transcoda", "omr_ned": 0.9829, "omr_ed": 1899, "gt_symbols": 974}
+{"id": "00563", "engine": "transcoda", "error": "no output"}
+{"id": "00564", "engine": "transcoda", "error": "no output"}
+{"id": "00565", "engine": "transcoda", "omr_ned": 0.9624, "omr_ed": 2380, "gt_symbols": 1237}
+{"id": "00566", "engine": "transcoda", "omr_ned": 0.1117, "omr_ed": 182, "gt_symbols": 806}
+{"id": "00567", "engine": "transcoda", "omr_ned": 0.9994, "omr_ed": 3383, "gt_symbols": 1630}
+{"id": "00568", "engine": "transcoda", "omr_ned": 0.4695, "omr_ed": 2108, "gt_symbols": 1827}
+{"id": "00569", "engine": "transcoda", "error": "no output"}
+{"id": "00570", "engine": "transcoda", "omr_ned": 0.9963, "omr_ed": 3224, "gt_symbols": 1377}
+{"id": "00571", "engine": "transcoda", "error": "no output"}
+{"id": "00572", "engine": "transcoda", "omr_ned": 0.9985, "omr_ed": 2713, "gt_symbols": 1633}
+{"id": "00573", "engine": "transcoda", "omr_ned": 0.999, "omr_ed": 4161, "gt_symbols": 2065}
+{"id": "00574", "engine": "transcoda", "omr_ned": 0.9996, "omr_ed": 4722, "gt_symbols": 2166}
+{"id": "00575", "engine": "transcoda", "error": "Cannot find file in smb/musicxml/00575.musicxml"}
+{"id": "00576", "engine": "transcoda", "omr_ned": 0.1798, "omr_ed": 480, "gt_symbols": 1327}
+{"id": "00577", "engine": "transcoda", "omr_ned": 0.7623, "omr_ed": 2399, "gt_symbols": 1503}
+{"id": "00578", "engine": "transcoda", "omr_ned": 0.9773, "omr_ed": 3233, "gt_symbols": 1644}
+{"id": "00579", "engine": "transcoda", "omr_ned": 0.9719, "omr_ed": 3593, "gt_symbols": 1855}
+{"id": "00580", "engine": "transcoda", "omr_ned": 0.9489, "omr_ed": 3064, "gt_symbols": 1598}
+{"id": "00581", "engine": "transcoda", "omr_ned": 0.9622, "omr_ed": 509, "gt_symbols": 246}
+{"id": "00582", "engine": "transcoda", "omr_ned": 0.2125, "omr_ed": 938, "gt_symbols": 2181}
+{"id": "00583", "engine": "transcoda", "omr_ned": 0.9975, "omr_ed": 3973, "gt_symbols": 1992}
+{"id": "00584", "engine": "transcoda", "omr_ned": 0.9916, "omr_ed": 4711, "gt_symbols": 2486}
+{"id": "00585", "engine": "transcoda", "omr_ned": 0.9972, "omr_ed": 3580, "gt_symbols": 1728}
+{"id": "00586", "engine": "transcoda", "omr_ned": 0.9967, "omr_ed": 3630, "gt_symbols": 1820}
+{"id": "00587", "engine": "transcoda", "omr_ned": 0.9954, "omr_ed": 4300, "gt_symbols": 2627}
+{"id": "00588", "engine": "transcoda", "omr_ned": 0.9974, "omr_ed": 3846, "gt_symbols": 1993}
+{"id": "00589", "engine": "transcoda", "omr_ned": 0.3813, "omr_ed": 1711, "gt_symbols": 2163}
+{"id": "00590", "engine": "transcoda", "omr_ned": 0.9977, "omr_ed": 4282, "gt_symbols": 2098}
+{"id": "00591", "engine": "transcoda", "omr_ned": 0.9982, "omr_ed": 4457, "gt_symbols": 2256}
+{"id": "00592", "engine": "transcoda", "omr_ned": 0.9971, "omr_ed": 3460, "gt_symbols": 1672}
+{"id": "00593", "engine": "transcoda", "omr_ned": 0.9698, "omr_ed": 4209, "gt_symbols": 2314}
+{"id": "00594", "engine": "transcoda", "omr_ned": 0.9966, "omr_ed": 3479, "gt_symbols": 1728}
+{"id": "00595", "engine": "transcoda", "omr_ned": 0.3927, "omr_ed": 278, "gt_symbols": 350}
+{"id": "00596", "engine": "transcoda", "omr_ned": 0.9975, "omr_ed": 3179, "gt_symbols": 1598}
+{"id": "00597", "engine": "transcoda", "omr_ned": 0.9993, "omr_ed": 2797, "gt_symbols": 1413}
+{"id": "00598", "engine": "transcoda", "omr_ned": 0.9988, "omr_ed": 3385, "gt_symbols": 1703}
+{"id": "00599", "engine": "transcoda", "omr_ned": 1.0, "omr_ed": 3637, "gt_symbols": 1984}
+{"id": "00600", "engine": "transcoda", "omr_ned": 0.4259, "omr_ed": 888, "gt_symbols": 1110}
+{"id": "00601", "engine": "transcoda", "error": "no output"}
+{"id": "00602", "engine": "transcoda", "omr_ned": 0.9784, "omr_ed": 1816, "gt_symbols": 952}
+{"id": "00603", "engine": "transcoda", "omr_ned": 0.9995, "omr_ed": 4301, "gt_symbols": 2258}
+{"id": "00604", "engine": "transcoda", "omr_ned": 0.9928, "omr_ed": 829, "gt_symbols": 384}
+{"id": "00605", "engine": "transcoda", "error": "no output"}
+{"id": "00606", "engine": "transcoda", "omr_ned": 0.9973, "omr_ed": 2236, "gt_symbols": 1141}
+{"id": "00607", "engine": "transcoda", "error": "no output"}
+{"id": "00608", "engine": "transcoda", "error": "no output"}
+{"id": "00609", "engine": "transcoda", "error": "no output"}
+{"id": "00610", "engine": "transcoda", "omr_ned": 0.974, "omr_ed": 1197, "gt_symbols": 584}
+{"id": "00611", "engine": "transcoda", "error": "no output"}
+{"id": "00612", "engine": "transcoda", "omr_ned": 0.9565, "omr_ed": 2201, "gt_symbols": 1153}
+{"id": "00613", "engine": "transcoda", "omr_ned": 0.9843, "omr_ed": 1820, "gt_symbols": 944}
+{"id": "00614", "engine": "transcoda", "omr_ned": 0.9756, "omr_ed": 2356, "gt_symbols": 1194}
+{"id": "00615", "engine": "transcoda", "error": "Cannot find file in smb/musicxml/00615.musicxml"}
+{"id": "00616", "engine": "transcoda", "omr_ned": 0.977, "omr_ed": 3479, "gt_symbols": 1949}
+{"id": "00617", "engine": "transcoda", "omr_ned": 0.9702, "omr_ed": 3456, "gt_symbols": 1930}
+{"id": "00618", "engine": "transcoda", "omr_ned": 0.9671, "omr_ed": 4291, "gt_symbols": 2352}
+{"id": "00619", "engine": "transcoda", "omr_ned": 0.9671, "omr_ed": 2117, "gt_symbols": 1138}
+{"id": "00620", "engine": "transcoda", "omr_ned": 0.9711, "omr_ed": 3566, "gt_symbols": 1856}
+{"id": "00621", "engine": "transcoda", "omr_ned": 0.954, "omr_ed": 3649, "gt_symbols": 1913}
+{"id": "00622", "engine": "transcoda", "omr_ned": 0.9987, "omr_ed": 3108, "gt_symbols": 1427}
+{"id": "00623", "engine": "transcoda", "omr_ned": 0.093, "omr_ed": 296, "gt_symbols": 1590}
+{"id": "00624", "engine": "transcoda", "error": "no output"}
+{"id": "00625", "engine": "transcoda", "omr_ned": 0.1505, "omr_ed": 594, "gt_symbols": 1949}
+{"id": "00626", "engine": "transcoda", "omr_ned": 0.9948, "omr_ed": 3816, "gt_symbols": 1754}
+{"id": "00627", "engine": "transcoda", "omr_ned": 0.2717, "omr_ed": 1157, "gt_symbols": 2112}
+{"id": "00628", "engine": "transcoda", "omr_ned": 0.1044, "omr_ed": 435, "gt_symbols": 2068}
+{"id": "00629", "engine": "transcoda", "omr_ned": 0.1804, "omr_ed": 752, "gt_symbols": 2090}
+{"id": "00630", "engine": "transcoda", "omr_ned": 1.0, "omr_ed": 3725, "gt_symbols": 1963}
+{"id": "00631", "engine": "transcoda", "omr_ned": 0.1492, "omr_ed": 227, "gt_symbols": 791}
+{"id": "00632", "engine": "transcoda", "omr_ned": 0.252, "omr_ed": 288, "gt_symbols": 528}
+{"id": "00633", "engine": "transcoda", "error": "no output"}
+{"id": "00634", "engine": "transcoda", "error": "no output"}
+{"id": "00635", "engine": "transcoda", "error": "no output"}
+{"id": "00636", "engine": "transcoda", "omr_ned": 0.0044, "omr_ed": 3, "gt_symbols": 343}
+{"id": "00637", "engine": "transcoda", "omr_ned": 0.9979, "omr_ed": 3788, "gt_symbols": 1827}
+{"id": "00638", "engine": "transcoda", "omr_ned": 0.9995, "omr_ed": 4188, "gt_symbols": 2202}
+{"id": "00639", "engine": "transcoda", "error": "no output"}
+{"id": "00640", "engine": "transcoda", "error": "no output"}
+{"id": "00641", "engine": "transcoda", "error": "no output"}
+{"id": "00642", "engine": "transcoda", "error": "no output"}
+{"id": "00643", "engine": "transcoda", "omr_ned": 0.9985, "omr_ed": 2711, "gt_symbols": 1560}
+{"id": "00644", "engine": "transcoda", "omr_ned": 0.9993, "omr_ed": 2957, "gt_symbols": 1491}
+{"id": "00645", "engine": "transcoda", "error": "no output"}
+{"id": "00646", "engine": "transcoda", "omr_ned": 0.9991, "omr_ed": 2296, "gt_symbols": 1150}
+{"id": "00647", "engine": "transcoda", "omr_ned": 0.9898, "omr_ed": 1741, "gt_symbols": 1705}
+{"id": "00648", "engine": "transcoda", "omr_ned": 0.9867, "omr_ed": 3941, "gt_symbols": 1781}
+{"id": "00649", "engine": "transcoda", "error": "no output"}
+{"id": "00650", "engine": "transcoda", "omr_ned": 0.9985, "omr_ed": 4117, "gt_symbols": 1830}
+{"id": "00651", "engine": "transcoda", "omr_ned": 0.9985, "omr_ed": 5481, "gt_symbols": 2132}
+{"id": "00652", "engine": "transcoda", "error": "no output"}
+{"id": "00653", "engine": "transcoda", "omr_ned": 0.2318, "omr_ed": 756, "gt_symbols": 1636}
+{"id": "00654", "engine": "transcoda", "omr_ned": 0.0163, "omr_ed": 53, "gt_symbols": 1642}
+{"id": "00655", "engine": "transcoda", "omr_ned": 0.1252, "omr_ed": 440, "gt_symbols": 1764}
+{"id": "00656", "engine": "transcoda", "omr_ned": 0.9984, "omr_ed": 3753, "gt_symbols": 1855}
+{"id": "00657", "engine": "transcoda", "omr_ned": 0.9986, "omr_ed": 4273, "gt_symbols": 2204}
+{"id": "00658", "engine": "transcoda", "error": "no output"}
+{"id": "00659", "engine": "transcoda", "omr_ned": 0.9942, "omr_ed": 4140, "gt_symbols": 2065}
+{"id": "00660", "engine": "transcoda", "error": "no output"}
+{"id": "00661", "engine": "transcoda", "omr_ned": 0.9619, "omr_ed": 1060, "gt_symbols": 504}
+{"id": "00662", "engine": "transcoda", "omr_ned": 0.9984, "omr_ed": 1213, "gt_symbols": 600}
+{"id": "00663", "engine": "transcoda", "omr_ned": 0.9983, "omr_ed": 1163, "gt_symbols": 541}
+{"id": "00664", "engine": "transcoda", "omr_ned": 0.99, "omr_ed": 1183, "gt_symbols": 560}
+{"id": "00665", "engine": "transcoda", "error": "no output"}
+{"id": "00666", "engine": "transcoda", "omr_ned": 0.0737, "omr_ed": 94, "gt_symbols": 658}
+{"id": "00667", "engine": "transcoda", "omr_ned": 0.976, "omr_ed": 1830, "gt_symbols": 889}
+{"id": "00668", "engine": "transcoda", "omr_ned": 0.9849, "omr_ed": 2481, "gt_symbols": 1287}
+{"id": "00669", "engine": "transcoda", "omr_ned": 0.9969, "omr_ed": 3222, "gt_symbols": 1586}
+{"id": "00670", "engine": "transcoda", "omr_ned": 0.9932, "omr_ed": 3201, "gt_symbols": 1543}
+{"id": "00671", "engine": "transcoda", "omr_ned": 0.9657, "omr_ed": 3095, "gt_symbols": 1540}
+{"id": "00672", "engine": "transcoda", "error": "no output"}
+{"id": "00673", "engine": "transcoda", "omr_ned": 0.9825, "omr_ed": 2810, "gt_symbols": 1396}
+{"id": "00674", "engine": "transcoda", "omr_ned": 0.997, "omr_ed": 3338, "gt_symbols": 1632}
+{"id": "00675", "engine": "transcoda", "error": "no output"}
+{"id": "00676", "engine": "transcoda", "omr_ned": 0.9925, "omr_ed": 2368, "gt_symbols": 2266}
+{"id": "00677", "engine": "transcoda", "omr_ned": 0.998, "omr_ed": 2948, "gt_symbols": 1511}
+{"id": "00678", "engine": "transcoda", "omr_ned": 0.9985, "omr_ed": 3899, "gt_symbols": 1992}
+{"id": "00679", "engine": "transcoda", "error": "Cannot find file in smb/musicxml/00679.musicxml"}
+{"id": "00680", "engine": "transcoda", "omr_ned": 0.995, "omr_ed": 2799, "gt_symbols": 1461}
+{"id": "00681", "engine": "transcoda", "error": "no output"}
+{"id": "00682", "engine": "transcoda", "omr_ned": 0.9783, "omr_ed": 3070, "gt_symbols": 1579}
+{"id": "00683", "engine": "transcoda", "omr_ned": 0.9481, "omr_ed": 2889, "gt_symbols": 1628}
+{"id": "00684", "engine": "transcoda", "omr_ned": 0.9747, "omr_ed": 3424, "gt_symbols": 1887}
+{"id": "00685", "engine": "transcoda", "omr_ned": 0.7731, "omr_ed": 3084, "gt_symbols": 2187}

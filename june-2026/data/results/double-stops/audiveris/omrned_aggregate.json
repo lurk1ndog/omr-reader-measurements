@@ -1,0 +1,8 @@
+{
+  "engine": "audiveris",
+  "tag": "interval-scale-v0",
+  "n": 2880,
+  "n_scored": 2866,
+  "n_errors": 14,
+  "mean_omr_ned": 0.0323
+}

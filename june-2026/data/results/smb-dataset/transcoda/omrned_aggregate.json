@@ -1,0 +1,8 @@
+{
+  "engine": "transcoda",
+  "tag": "smb",
+  "n": 685,
+  "n_scored": 560,
+  "n_errors": 125,
+  "mean_omr_ned": 0.8043
+}

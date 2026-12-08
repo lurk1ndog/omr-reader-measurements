@@ -1,0 +1,8 @@
+{
+  "engine": "audiveris",
+  "tag": "chordquality-v0",
+  "n": 432,
+  "n_scored": 420,
+  "n_errors": 12,
+  "mean_omr_ned": 0.07
+}

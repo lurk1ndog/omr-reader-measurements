@@ -1,0 +1,12 @@
+{"id": "major_C_treble_oct5_asc", "accuracy": 1.0, "pitch_acc": 1.0, "rhythm_acc": 1.0, "engine_notes": 8, "gt_notes": 8, "runtime_ms": 5864.313165890053, "input_tokens": 5409, "output_tokens": 164}
+{"id": "major_C_alto_oct4_asc", "accuracy": 1.0, "pitch_acc": 1.0, "rhythm_acc": 1.0, "engine_notes": 8, "gt_notes": 8, "runtime_ms": 4068.607624969445, "input_tokens": 5409, "output_tokens": 164}
+{"id": "major_C_tenor_oct4_asc", "accuracy": 1.0, "pitch_acc": 1.0, "rhythm_acc": 1.0, "engine_notes": 8, "gt_notes": 8, "runtime_ms": 8921.381999971345, "input_tokens": 5409, "output_tokens": 164}
+{"id": "major_C_bass_oct3_asc", "accuracy": 1.0, "pitch_acc": 1.0, "rhythm_acc": 1.0, "engine_notes": 8, "gt_notes": 8, "runtime_ms": 4490.720500005409, "input_tokens": 5409, "output_tokens": 164}
+{"id": "harmonic-minor_C_treble_oct5_asc", "accuracy": 1.0, "pitch_acc": 1.0, "rhythm_acc": 1.0, "engine_notes": 8, "gt_notes": 8, "runtime_ms": 3985.2323749801144, "input_tokens": 5409, "output_tokens": 168}
+{"id": "harmonic-minor_C_alto_oct4_asc", "accuracy": 1.0, "pitch_acc": 1.0, "rhythm_acc": 1.0, "engine_notes": 8, "gt_notes": 8, "runtime_ms": 5091.216750093736, "input_tokens": 5409, "output_tokens": 168}
+{"id": "harmonic-minor_C_tenor_oct4_asc", "accuracy": 1.0, "pitch_acc": 1.0, "rhythm_acc": 1.0, "engine_notes": 8, "gt_notes": 8, "runtime_ms": 5491.513667046092, "input_tokens": 5409, "output_tokens": 168}
+{"id": "harmonic-minor_C_bass_oct3_asc", "accuracy": 1.0, "pitch_acc": 1.0, "rhythm_acc": 1.0, "engine_notes": 8, "gt_notes": 8, "runtime_ms": 4217.780375038274, "input_tokens": 5409, "output_tokens": 168}
+{"id": "melodic-minor_C_treble_oct5_asc", "accuracy": 1.0, "pitch_acc": 1.0, "rhythm_acc": 1.0, "engine_notes": 8, "gt_notes": 8, "runtime_ms": 3882.886542007327, "input_tokens": 5409, "output_tokens": 166}
+{"id": "melodic-minor_C_alto_oct4_asc", "accuracy": 1.0, "pitch_acc": 1.0, "rhythm_acc": 1.0, "engine_notes": 8, "gt_notes": 8, "runtime_ms": 7497.919249930419, "input_tokens": 5409, "output_tokens": 166}
+{"id": "melodic-minor_C_tenor_oct4_asc", "accuracy": 1.0, "pitch_acc": 1.0, "rhythm_acc": 1.0, "engine_notes": 8, "gt_notes": 8, "runtime_ms": 3415.668125031516, "input_tokens": 5409, "output_tokens": 166}
+{"id": "melodic-minor_C_bass_oct3_asc", "accuracy": 1.0, "pitch_acc": 1.0, "rhythm_acc": 1.0, "engine_notes": 8, "gt_notes": 8, "runtime_ms": 6622.984332963824, "input_tokens": 5409, "output_tokens": 167}

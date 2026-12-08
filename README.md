@@ -129,13 +129,15 @@ The real-edition scans are not redistributed. They are on IMSLP as items 70851 (
 
 `june-2026/findings-report-2026-06.md` is the report as written in June 2026. Its question was narrower: which kinds of notation each reader fails on, found by building synthetic pages that vary one thing at a time (pitch range, rhythm, intervals, chords, polyphony, articulations, dynamics, ornaments, layout), then checking the picture against 685 real scanned pages.
 
-Its numbers are June's. They have not been rerun, and the corpora, scripts and raw outputs behind them are not in this repository.
+Its numbers are June's and have not been rerun. The corpora, the scripts and the score files behind them were added in December 2026 under `june-2026/data/`; start with the README there. The page images are attached to the GitHub release as zips, and the readers' raw outputs are not included.
 
 ## Licence
 
-**MIT** for the code in `edit-list-ruler/` (the ruler, the reader wrappers, the tests and the two scripts). See `LICENSE`.
+**MIT** for the code in `edit-list-ruler/` (the ruler, the reader wrappers, the tests and the two scripts) and in `june-2026/data/code/`. See `LICENSE`.
 
-The licence covers that code only. The answer keys and page images come from public-domain Mutopia editions. The files under `edit-list-ruler/reads/` are the unedited outputs of other people's readers. Each reader keeps its own licence (table above), and none of their code or weights is in this repository.
+**CC BY 4.0** for the June 2026 synthetic corpora (answer keys, manifests and page images). See `june-2026/data/LICENSE-DATA.md`.
+
+The MIT licence covers that code only. The Part 2 answer keys and page images come from public-domain Mutopia editions. The files under `edit-list-ruler/reads/` are the unedited outputs of other people's readers. Each reader keeps its own licence (table above), and none of their code or weights is in this repository.
 
 ## Sources
 

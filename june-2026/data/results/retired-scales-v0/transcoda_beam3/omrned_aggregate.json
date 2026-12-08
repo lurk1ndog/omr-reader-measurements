@@ -1,0 +1,8 @@
+{
+  "engine": "transcoda_beam3",
+  "tag": "v0-single-measure-unusual-ts",
+  "n": 1152,
+  "n_scored": 1151,
+  "n_errors": 1,
+  "mean_omr_ned": 0.6134
+}

@@ -1,0 +1,8 @@
+{
+  "engine": "transcoda_beam3",
+  "tag": "broken-interval-v0",
+  "n": 4032,
+  "n_scored": 4032,
+  "n_errors": 0,
+  "mean_omr_ned": 0.2415
+}

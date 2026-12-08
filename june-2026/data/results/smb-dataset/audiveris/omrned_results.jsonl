@@ -1,0 +1,685 @@
+{"id": "00001", "engine": "audiveris", "omr_ned": 0.451, "omr_ed": 1666, "gt_symbols": 1796}
+{"id": "00002", "engine": "audiveris", "omr_ned": 0.5275, "omr_ed": 2051, "gt_symbols": 1829}
+{"id": "00003", "engine": "audiveris", "omr_ned": 0.1319, "omr_ed": 206, "gt_symbols": 745}
+{"id": "00004", "engine": "audiveris", "omr_ned": 0.1944, "omr_ed": 820, "gt_symbols": 2098}
+{"id": "00005", "engine": "audiveris", "omr_ned": 0.0516, "omr_ed": 62, "gt_symbols": 592}
+{"id": "00006", "engine": "audiveris", "omr_ned": 0.2668, "omr_ed": 1044, "gt_symbols": 2022}
+{"id": "00007", "engine": "audiveris", "omr_ned": 0.1601, "omr_ed": 555, "gt_symbols": 1754}
+{"id": "00008", "engine": "audiveris", "omr_ned": 0.1597, "omr_ed": 871, "gt_symbols": 2746}
+{"id": "00009", "engine": "audiveris", "omr_ned": 0.3044, "omr_ed": 1405, "gt_symbols": 2319}
+{"id": "00010", "engine": "audiveris", "omr_ned": 0.2269, "omr_ed": 789, "gt_symbols": 1740}
+{"id": "00011", "engine": "audiveris", "omr_ned": 0.3672, "omr_ed": 1350, "gt_symbols": 1859}
+{"id": "00012", "engine": "audiveris", "omr_ned": 0.2407, "omr_ed": 980, "gt_symbols": 2060}
+{"id": "00013", "engine": "audiveris", "omr_ned": 0.3631, "omr_ed": 1608, "gt_symbols": 2293}
+{"id": "00014", "engine": "audiveris", "error": "no output"}
+{"id": "00015", "engine": "audiveris", "omr_ned": 0.6683, "omr_ed": 2202, "gt_symbols": 1460}
+{"id": "00016", "engine": "audiveris", "omr_ned": 0.7833, "omr_ed": 2418, "gt_symbols": 1434}
+{"id": "00017", "engine": "audiveris", "omr_ned": 0.582, "omr_ed": 1320, "gt_symbols": 1026}
+{"id": "00018", "engine": "audiveris", "omr_ned": 0.6967, "omr_ed": 1587, "gt_symbols": 1114}
+{"id": "00019", "engine": "audiveris", "omr_ned": 0.6094, "omr_ed": 1771, "gt_symbols": 1352}
+{"id": "00020", "engine": "audiveris", "omr_ned": 0.7582, "omr_ed": 2283, "gt_symbols": 1389}
+{"id": "00021", "engine": "audiveris", "omr_ned": 0.3758, "omr_ed": 1285, "gt_symbols": 1603}
+{"id": "00022", "engine": "audiveris", "error": "no output"}
+{"id": "00023", "engine": "audiveris", "error": "no output"}
+{"id": "00024", "engine": "audiveris", "error": "no output"}
+{"id": "00025", "engine": "audiveris", "error": "no output"}
+{"id": "00026", "engine": "audiveris", "error": "no output"}
+{"id": "00027", "engine": "audiveris", "omr_ned": 0.1964, "omr_ed": 294, "gt_symbols": 731}
+{"id": "00028", "engine": "audiveris", "omr_ned": 0.3558, "omr_ed": 554, "gt_symbols": 756}
+{"id": "00029", "engine": "audiveris", "omr_ned": 0.3175, "omr_ed": 508, "gt_symbols": 768}
+{"id": "00030", "engine": "audiveris", "omr_ned": 0.297, "omr_ed": 517, "gt_symbols": 849}
+{"id": "00031", "engine": "audiveris", "omr_ned": 0.2066, "omr_ed": 463, "gt_symbols": 1114}
+{"id": "00032", "engine": "audiveris", "omr_ned": 0.1803, "omr_ed": 351, "gt_symbols": 970}
+{"id": "00033", "engine": "audiveris", "omr_ned": 0.4272, "omr_ed": 1041, "gt_symbols": 1305}
+{"id": "00034", "engine": "audiveris", "omr_ned": 0.2818, "omr_ed": 777, "gt_symbols": 1347}
+{"id": "00035", "engine": "audiveris", "omr_ned": 0.6878, "omr_ed": 1835, "gt_symbols": 1401}
+{"id": "00036", "engine": "audiveris", "omr_ned": 0.5733, "omr_ed": 1823, "gt_symbols": 1613}
+{"id": "00037", "engine": "audiveris", "omr_ned": 0.7244, "omr_ed": 1501, "gt_symbols": 1011}
+{"id": "00038", "engine": "audiveris", "omr_ned": 0.3121, "omr_ed": 951, "gt_symbols": 1541}
+{"id": "00039", "engine": "audiveris", "omr_ned": 0.1476, "omr_ed": 227, "gt_symbols": 744}
+{"id": "00040", "engine": "audiveris", "omr_ned": 0.4835, "omr_ed": 1039, "gt_symbols": 1157}
+{"id": "00041", "engine": "audiveris", "omr_ned": 0.2591, "omr_ed": 440, "gt_symbols": 872}
+{"id": "00042", "engine": "audiveris", "omr_ned": 0.2927, "omr_ed": 494, "gt_symbols": 868}
+{"id": "00043", "engine": "audiveris", "omr_ned": 0.5898, "omr_ed": 670, "gt_symbols": 571}
+{"id": "00044", "engine": "audiveris", "error": "Cannot find file in smb/musicxml/00044.musicxml"}
+{"id": "00045", "engine": "audiveris", "error": "no output"}
+{"id": "00046", "engine": "audiveris", "omr_ned": 0.387, "omr_ed": 1060, "gt_symbols": 1350}
+{"id": "00047", "engine": "audiveris", "omr_ned": 0.4508, "omr_ed": 1137, "gt_symbols": 1324}
+{"id": "00048", "engine": "audiveris", "error": "no output"}
+{"id": "00049", "engine": "audiveris", "omr_ned": 0.5009, "omr_ed": 1150, "gt_symbols": 1210}
+{"id": "00050", "engine": "audiveris", "omr_ned": 0.657, "omr_ed": 1613, "gt_symbols": 1272}
+{"id": "00051", "engine": "audiveris", "omr_ned": 0.5801, "omr_ed": 1379, "gt_symbols": 1198}
+{"id": "00052", "engine": "audiveris", "omr_ned": 0.2982, "omr_ed": 645, "gt_symbols": 1093}
+{"id": "00053", "engine": "audiveris", "omr_ned": 0.3467, "omr_ed": 856, "gt_symbols": 1292}
+{"id": "00054", "engine": "audiveris", "error": "no output"}
+{"id": "00055", "engine": "audiveris", "omr_ned": 0.4097, "omr_ed": 574, "gt_symbols": 649}
+{"id": "00056", "engine": "audiveris", "omr_ned": 0.619, "omr_ed": 1014, "gt_symbols": 817}
+{"id": "00057", "engine": "audiveris", "error": "no output"}
+{"id": "00058", "engine": "audiveris", "error": "Cannot find file in smb/musicxml/00058.musicxml"}
+{"id": "00059", "engine": "audiveris", "omr_ned": 0.2299, "omr_ed": 454, "gt_symbols": 1056}
+{"id": "00060", "engine": "audiveris", "omr_ned": 0.2359, "omr_ed": 520, "gt_symbols": 1119}
+{"id": "00061", "engine": "audiveris", "omr_ned": 0.3674, "omr_ed": 704, "gt_symbols": 1021}
+{"id": "00062", "engine": "audiveris", "omr_ned": 0.5503, "omr_ed": 1094, "gt_symbols": 1042}
+{"id": "00063", "engine": "audiveris", "omr_ned": 0.3597, "omr_ed": 300, "gt_symbols": 440}
+{"id": "00064", "engine": "audiveris", "omr_ned": 0.4747, "omr_ed": 2020, "gt_symbols": 2436}
+{"id": "00065", "engine": "audiveris", "omr_ned": 0.5435, "omr_ed": 2705, "gt_symbols": 2610}
+{"id": "00066", "engine": "audiveris", "omr_ned": 0.4059, "omr_ed": 1806, "gt_symbols": 2304}
+{"id": "00067", "engine": "audiveris", "error": "Cannot find file in smb/musicxml/00067.musicxml"}
+{"id": "00068", "engine": "audiveris", "omr_ned": 0.1752, "omr_ed": 551, "gt_symbols": 1553}
+{"id": "00069", "engine": "audiveris", "omr_ned": 0.3241, "omr_ed": 1046, "gt_symbols": 1597}
+{"id": "00070", "engine": "audiveris", "omr_ned": 0.4709, "omr_ed": 1761, "gt_symbols": 1968}
+{"id": "00071", "engine": "audiveris", "omr_ned": 0.4409, "omr_ed": 1414, "gt_symbols": 1717}
+{"id": "00072", "engine": "audiveris", "omr_ned": 0.147, "omr_ed": 434, "gt_symbols": 1518}
+{"id": "00073", "engine": "audiveris", "omr_ned": 0.2578, "omr_ed": 649, "gt_symbols": 1256}
+{"id": "00074", "engine": "audiveris", "omr_ned": 0.1542, "omr_ed": 545, "gt_symbols": 1751}
+{"id": "00075", "engine": "audiveris", "omr_ned": 0.3674, "omr_ed": 1085, "gt_symbols": 1470}
+{"id": "00076", "engine": "audiveris", "omr_ned": 0.5254, "omr_ed": 1756, "gt_symbols": 1736}
+{"id": "00077", "engine": "audiveris", "error": "no output"}
+{"id": "00078", "engine": "audiveris", "error": "no output"}
+{"id": "00079", "engine": "audiveris", "error": "no output"}
+{"id": "00080", "engine": "audiveris", "omr_ned": 0.2997, "omr_ed": 844, "gt_symbols": 1436}
+{"id": "00081", "engine": "audiveris", "omr_ned": 0.3984, "omr_ed": 1164, "gt_symbols": 1506}
+{"id": "00082", "engine": "audiveris", "omr_ned": 0.5221, "omr_ed": 1640, "gt_symbols": 1718}
+{"id": "00083", "engine": "audiveris", "omr_ned": 0.4367, "omr_ed": 1348, "gt_symbols": 1552}
+{"id": "00084", "engine": "audiveris", "omr_ned": 0.5873, "omr_ed": 1974, "gt_symbols": 1857}
+{"id": "00085", "engine": "audiveris", "error": "no output"}
+{"id": "00086", "engine": "audiveris", "error": "no output"}
+{"id": "00087", "engine": "audiveris", "omr_ned": 0.1961, "omr_ed": 202, "gt_symbols": 495}
+{"id": "00088", "engine": "audiveris", "omr_ned": 0.4098, "omr_ed": 520, "gt_symbols": 564}
+{"id": "00089", "engine": "audiveris", "omr_ned": 0.257, "omr_ed": 238, "gt_symbols": 443}
+{"id": "00090", "engine": "audiveris", "omr_ned": 0.2502, "omr_ed": 528, "gt_symbols": 1073}
+{"id": "00091", "engine": "audiveris", "omr_ned": 0.28, "omr_ed": 924, "gt_symbols": 1630}
+{"id": "00092", "engine": "audiveris", "omr_ned": 0.2232, "omr_ed": 676, "gt_symbols": 1512}
+{"id": "00093", "engine": "audiveris", "omr_ned": 0.3736, "omr_ed": 1298, "gt_symbols": 1713}
+{"id": "00094", "engine": "audiveris", "omr_ned": 0.8203, "omr_ed": 1251, "gt_symbols": 864}
+{"id": "00095", "engine": "audiveris", "omr_ned": 0.327, "omr_ed": 774, "gt_symbols": 1192}
+{"id": "00096", "engine": "audiveris", "omr_ned": 0.355, "omr_ed": 886, "gt_symbols": 1239}
+{"id": "00097", "engine": "audiveris", "omr_ned": 0.6002, "omr_ed": 1024, "gt_symbols": 903}
+{"id": "00098", "engine": "audiveris", "omr_ned": 0.5772, "omr_ed": 1446, "gt_symbols": 1396}
+{"id": "00099", "engine": "audiveris", "omr_ned": 0.6015, "omr_ed": 1906, "gt_symbols": 1604}
+{"id": "00100", "engine": "audiveris", "omr_ned": 0.422, "omr_ed": 1095, "gt_symbols": 1171}
+{"id": "00101", "engine": "audiveris", "omr_ned": 0.8552, "omr_ed": 3414, "gt_symbols": 2313}
+{"id": "00102", "engine": "audiveris", "omr_ned": 0.5395, "omr_ed": 1631, "gt_symbols": 1446}
+{"id": "00103", "engine": "audiveris", "omr_ned": 0.5706, "omr_ed": 1567, "gt_symbols": 1377}
+{"id": "00104", "engine": "audiveris", "omr_ned": 0.5052, "omr_ed": 1352, "gt_symbols": 1198}
+{"id": "00105", "engine": "audiveris", "omr_ned": 0.5633, "omr_ed": 338, "gt_symbols": 277}
+{"id": "00106", "engine": "audiveris", "omr_ned": 0.2802, "omr_ed": 529, "gt_symbols": 931}
+{"id": "00107", "engine": "audiveris", "omr_ned": 0.1887, "omr_ed": 365, "gt_symbols": 926}
+{"id": "00108", "engine": "audiveris", "omr_ned": 0.3201, "omr_ed": 629, "gt_symbols": 968}
+{"id": "00109", "engine": "audiveris", "omr_ned": 0.1846, "omr_ed": 420, "gt_symbols": 1107}
+{"id": "00110", "engine": "audiveris", "omr_ned": 0.2479, "omr_ed": 290, "gt_symbols": 562}
+{"id": "00111", "engine": "audiveris", "omr_ned": 0.1529, "omr_ed": 516, "gt_symbols": 1663}
+{"id": "00112", "engine": "audiveris", "omr_ned": 0.2114, "omr_ed": 673, "gt_symbols": 1600}
+{"id": "00113", "engine": "audiveris", "omr_ned": 0.1895, "omr_ed": 700, "gt_symbols": 1779}
+{"id": "00114", "engine": "audiveris", "omr_ned": 0.3258, "omr_ed": 853, "gt_symbols": 1275}
+{"id": "00115", "engine": "audiveris", "omr_ned": 0.1566, "omr_ed": 419, "gt_symbols": 1310}
+{"id": "00116", "engine": "audiveris", "error": "no output"}
+{"id": "00117", "engine": "audiveris", "omr_ned": 0.1853, "omr_ed": 679, "gt_symbols": 1791}
+{"id": "00118", "engine": "audiveris", "omr_ned": 0.6969, "omr_ed": 1904, "gt_symbols": 1321}
+{"id": "00119", "engine": "audiveris", "omr_ned": 0.1969, "omr_ed": 652, "gt_symbols": 1656}
+{"id": "00120", "engine": "audiveris", "error": "no output"}
+{"id": "00121", "engine": "audiveris", "error": "no output"}
+{"id": "00122", "engine": "audiveris", "omr_ned": 0.4816, "omr_ed": 393, "gt_symbols": 399}
+{"id": "00123", "engine": "audiveris", "omr_ned": 0.397, "omr_ed": 840, "gt_symbols": 1081}
+{"id": "00124", "engine": "audiveris", "omr_ned": 0.4585, "omr_ed": 1098, "gt_symbols": 1207}
+{"id": "00125", "engine": "audiveris", "omr_ned": 0.3729, "omr_ed": 1005, "gt_symbols": 1334}
+{"id": "00126", "engine": "audiveris", "omr_ned": 0.4657, "omr_ed": 1568, "gt_symbols": 1691}
+{"id": "00127", "engine": "audiveris", "omr_ned": 0.4201, "omr_ed": 936, "gt_symbols": 1226}
+{"id": "00128", "engine": "audiveris", "omr_ned": 0.3794, "omr_ed": 1095, "gt_symbols": 1359}
+{"id": "00129", "engine": "audiveris", "omr_ned": 0.4031, "omr_ed": 761, "gt_symbols": 967}
+{"id": "00130", "engine": "audiveris", "error": "no output"}
+{"id": "00131", "engine": "audiveris", "omr_ned": 0.726, "omr_ed": 3073, "gt_symbols": 2344}
+{"id": "00132", "engine": "audiveris", "error": "no output"}
+{"id": "00133", "engine": "audiveris", "error": "no output"}
+{"id": "00134", "engine": "audiveris", "error": "no output"}
+{"id": "00135", "engine": "audiveris", "omr_ned": 0.3182, "omr_ed": 267, "gt_symbols": 409}
+{"id": "00136", "engine": "audiveris", "omr_ned": 0.4174, "omr_ed": 1124, "gt_symbols": 1357}
+{"id": "00137", "engine": "audiveris", "omr_ned": 0.9191, "omr_ed": 2749, "gt_symbols": 1442}
+{"id": "00138", "engine": "audiveris", "omr_ned": 0.2922, "omr_ed": 726, "gt_symbols": 1253}
+{"id": "00139", "engine": "audiveris", "omr_ned": 0.2664, "omr_ed": 411, "gt_symbols": 715}
+{"id": "00140", "engine": "audiveris", "omr_ned": 0.4588, "omr_ed": 963, "gt_symbols": 995}
+{"id": "00141", "engine": "audiveris", "error": "no output"}
+{"id": "00142", "engine": "audiveris", "error": "no output"}
+{"id": "00143", "engine": "audiveris", "error": "no output"}
+{"id": "00144", "engine": "audiveris", "error": "no output"}
+{"id": "00145", "engine": "audiveris", "omr_ned": 0.5515, "omr_ed": 284, "gt_symbols": 227}
+{"id": "00146", "engine": "audiveris", "omr_ned": 0.3498, "omr_ed": 814, "gt_symbols": 1204}
+{"id": "00147", "engine": "audiveris", "omr_ned": 0.301, "omr_ed": 248, "gt_symbols": 430}
+{"id": "00148", "engine": "audiveris", "omr_ned": 0.3448, "omr_ed": 1085, "gt_symbols": 1573}
+{"id": "00149", "engine": "audiveris", "omr_ned": 0.5305, "omr_ed": 2129, "gt_symbols": 2017}
+{"id": "00150", "engine": "audiveris", "omr_ned": 0.5084, "omr_ed": 1746, "gt_symbols": 1735}
+{"id": "00151", "engine": "audiveris", "omr_ned": 0.3344, "omr_ed": 1176, "gt_symbols": 1813}
+{"id": "00152", "engine": "audiveris", "omr_ned": 0.5049, "omr_ed": 2127, "gt_symbols": 2151}
+{"id": "00153", "engine": "audiveris", "omr_ned": 0.4184, "omr_ed": 1246, "gt_symbols": 1522}
+{"id": "00154", "engine": "audiveris", "omr_ned": 0.3797, "omr_ed": 1132, "gt_symbols": 1515}
+{"id": "00155", "engine": "audiveris", "omr_ned": 0.6956, "omr_ed": 2601, "gt_symbols": 1945}
+{"id": "00156", "engine": "audiveris", "omr_ned": 0.4018, "omr_ed": 1459, "gt_symbols": 1849}
+{"id": "00157", "engine": "audiveris", "omr_ned": 0.2838, "omr_ed": 1178, "gt_symbols": 2078}
+{"id": "00158", "engine": "audiveris", "omr_ned": 0.5984, "omr_ed": 1901, "gt_symbols": 1627}
+{"id": "00159", "engine": "audiveris", "omr_ned": 0.5345, "omr_ed": 488, "gt_symbols": 472}
+{"id": "00160", "engine": "audiveris", "omr_ned": 0.5633, "omr_ed": 1161, "gt_symbols": 1056}
+{"id": "00161", "engine": "audiveris", "omr_ned": 0.6709, "omr_ed": 1211, "gt_symbols": 952}
+{"id": "00162", "engine": "audiveris", "omr_ned": 0.6234, "omr_ed": 1339, "gt_symbols": 1060}
+{"id": "00163", "engine": "audiveris", "omr_ned": 0.6946, "omr_ed": 1492, "gt_symbols": 1133}
+{"id": "00164", "engine": "audiveris", "omr_ned": 0.7754, "omr_ed": 1384, "gt_symbols": 913}
+{"id": "00165", "engine": "audiveris", "error": "no output"}
+{"id": "00166", "engine": "audiveris", "error": "no output"}
+{"id": "00167", "engine": "audiveris", "error": "no output"}
+{"id": "00168", "engine": "audiveris", "error": "no output"}
+{"id": "00169", "engine": "audiveris", "omr_ned": 0.5166, "omr_ed": 265, "gt_symbols": 239}
+{"id": "00170", "engine": "audiveris", "error": "no output"}
+{"id": "00171", "engine": "audiveris", "error": "no output"}
+{"id": "00172", "engine": "audiveris", "omr_ned": 0.1442, "omr_ed": 320, "gt_symbols": 1093}
+{"id": "00173", "engine": "audiveris", "omr_ned": 0.2435, "omr_ed": 302, "gt_symbols": 602}
+{"id": "00174", "engine": "audiveris", "omr_ned": 0.3194, "omr_ed": 786, "gt_symbols": 1190}
+{"id": "00175", "engine": "audiveris", "error": "Cannot find file in smb/musicxml/00175.musicxml"}
+{"id": "00176", "engine": "audiveris", "error": "no output"}
+{"id": "00177", "engine": "audiveris", "error": "no output"}
+{"id": "00178", "engine": "audiveris", "error": "no output"}
+{"id": "00179", "engine": "audiveris", "error": "no output"}
+{"id": "00180", "engine": "audiveris", "omr_ned": 0.4884, "omr_ed": 609, "gt_symbols": 603}
+{"id": "00181", "engine": "audiveris", "omr_ned": 0.3836, "omr_ed": 638, "gt_symbols": 832}
+{"id": "00182", "engine": "audiveris", "omr_ned": 0.2573, "omr_ed": 486, "gt_symbols": 974}
+{"id": "00183", "engine": "audiveris", "omr_ned": 0.3301, "omr_ed": 407, "gt_symbols": 597}
+{"id": "00184", "engine": "audiveris", "omr_ned": 0.3774, "omr_ed": 525, "gt_symbols": 669}
+{"id": "00185", "engine": "audiveris", "omr_ned": 0.4846, "omr_ed": 725, "gt_symbols": 759}
+{"id": "00186", "engine": "audiveris", "omr_ned": 0.4942, "omr_ed": 685, "gt_symbols": 673}
+{"id": "00187", "engine": "audiveris", "error": "no output"}
+{"id": "00188", "engine": "audiveris", "error": "no output"}
+{"id": "00189", "engine": "audiveris", "error": "no output"}
+{"id": "00190", "engine": "audiveris", "omr_ned": 0.3363, "omr_ed": 603, "gt_symbols": 863}
+{"id": "00191", "engine": "audiveris", "omr_ned": 0.1629, "omr_ed": 561, "gt_symbols": 1700}
+{"id": "00192", "engine": "audiveris", "omr_ned": 0.3519, "omr_ed": 379, "gt_symbols": 529}
+{"id": "00193", "engine": "audiveris", "omr_ned": 0.4435, "omr_ed": 679, "gt_symbols": 708}
+{"id": "00194", "engine": "audiveris", "omr_ned": 0.2995, "omr_ed": 532, "gt_symbols": 831}
+{"id": "00195", "engine": "audiveris", "omr_ned": 0.136, "omr_ed": 85, "gt_symbols": 291}
+{"id": "00196", "engine": "audiveris", "error": "no output"}
+{"id": "00197", "engine": "audiveris", "error": "no output"}
+{"id": "00198", "engine": "audiveris", "error": "no output"}
+{"id": "00199", "engine": "audiveris", "error": "no output"}
+{"id": "00200", "engine": "audiveris", "error": "no output"}
+{"id": "00201", "engine": "audiveris", "error": "no output"}
+{"id": "00202", "engine": "audiveris", "error": "no output"}
+{"id": "00203", "engine": "audiveris", "omr_ned": 0.2018, "omr_ed": 448, "gt_symbols": 1080}
+{"id": "00204", "engine": "audiveris", "omr_ned": 0.3414, "omr_ed": 932, "gt_symbols": 1225}
+{"id": "00205", "engine": "audiveris", "omr_ned": 0.3123, "omr_ed": 810, "gt_symbols": 1242}
+{"id": "00206", "engine": "audiveris", "omr_ned": 0.3237, "omr_ed": 941, "gt_symbols": 1398}
+{"id": "00207", "engine": "audiveris", "omr_ned": 0.515, "omr_ed": 1390, "gt_symbols": 1335}
+{"id": "00208", "engine": "audiveris", "omr_ned": 0.1941, "omr_ed": 131, "gt_symbols": 321}
+{"id": "00209", "engine": "audiveris", "omr_ned": 0.5914, "omr_ed": 1381, "gt_symbols": 1122}
+{"id": "00210", "engine": "audiveris", "omr_ned": 0.6435, "omr_ed": 1466, "gt_symbols": 1009}
+{"id": "00211", "engine": "audiveris", "omr_ned": 0.4324, "omr_ed": 1052, "gt_symbols": 1156}
+{"id": "00212", "engine": "audiveris", "omr_ned": 0.6243, "omr_ed": 1183, "gt_symbols": 1099}
+{"id": "00213", "engine": "audiveris", "error": "no output"}
+{"id": "00214", "engine": "audiveris", "omr_ned": 0.1489, "omr_ed": 91, "gt_symbols": 299}
+{"id": "00215", "engine": "audiveris", "omr_ned": 0.3403, "omr_ed": 571, "gt_symbols": 811}
+{"id": "00216", "engine": "audiveris", "omr_ned": 0.2826, "omr_ed": 611, "gt_symbols": 1071}
+{"id": "00217", "engine": "audiveris", "omr_ned": 0.4059, "omr_ed": 673, "gt_symbols": 806}
+{"id": "00218", "engine": "audiveris", "omr_ned": 0.6596, "omr_ed": 928, "gt_symbols": 721}
+{"id": "00219", "engine": "audiveris", "error": "no output"}
+{"id": "00220", "engine": "audiveris", "omr_ned": 0.3184, "omr_ed": 768, "gt_symbols": 1262}
+{"id": "00221", "engine": "audiveris", "omr_ned": 0.5746, "omr_ed": 1759, "gt_symbols": 1543}
+{"id": "00222", "engine": "audiveris", "omr_ned": 0.6251, "omr_ed": 1169, "gt_symbols": 944}
+{"id": "00223", "engine": "audiveris", "omr_ned": 0.4513, "omr_ed": 1048, "gt_symbols": 1163}
+{"id": "00224", "engine": "audiveris", "omr_ned": 0.2544, "omr_ed": 733, "gt_symbols": 1498}
+{"id": "00225", "engine": "audiveris", "omr_ned": 0.3828, "omr_ed": 818, "gt_symbols": 1019}
+{"id": "00226", "engine": "audiveris", "omr_ned": 0.1563, "omr_ed": 335, "gt_symbols": 1077}
+{"id": "00227", "engine": "audiveris", "omr_ned": 0.517, "omr_ed": 1295, "gt_symbols": 1266}
+{"id": "00228", "engine": "audiveris", "omr_ned": 0.3733, "omr_ed": 882, "gt_symbols": 1235}
+{"id": "00229", "engine": "audiveris", "omr_ned": 0.2537, "omr_ed": 667, "gt_symbols": 1365}
+{"id": "00230", "engine": "audiveris", "omr_ned": 0.2654, "omr_ed": 561, "gt_symbols": 1056}
+{"id": "00231", "engine": "audiveris", "omr_ned": 0.2871, "omr_ed": 1363, "gt_symbols": 2456}
+{"id": "00232", "engine": "audiveris", "omr_ned": 0.2934, "omr_ed": 1414, "gt_symbols": 2420}
+{"id": "00233", "engine": "audiveris", "omr_ned": 0.3141, "omr_ed": 446, "gt_symbols": 717}
+{"id": "00234", "engine": "audiveris", "error": "no output"}
+{"id": "00235", "engine": "audiveris", "error": "no output"}
+{"id": "00236", "engine": "audiveris", "error": "no output"}
+{"id": "00237", "engine": "audiveris", "error": "no output"}
+{"id": "00238", "engine": "audiveris", "error": "no output"}
+{"id": "00239", "engine": "audiveris", "error": "no output"}
+{"id": "00240", "engine": "audiveris", "omr_ned": 0.3336, "omr_ed": 1489, "gt_symbols": 2097}
+{"id": "00241", "engine": "audiveris", "error": "no output"}
+{"id": "00242", "engine": "audiveris", "omr_ned": 0.1966, "omr_ed": 526, "gt_symbols": 1303}
+{"id": "00243", "engine": "audiveris", "omr_ned": 0.5606, "omr_ed": 1786, "gt_symbols": 1721}
+{"id": "00244", "engine": "audiveris", "omr_ned": 0.3085, "omr_ed": 918, "gt_symbols": 1426}
+{"id": "00245", "engine": "audiveris", "omr_ned": 0.383, "omr_ed": 1039, "gt_symbols": 1414}
+{"id": "00246", "engine": "audiveris", "omr_ned": 0.4506, "omr_ed": 1123, "gt_symbols": 1238}
+{"id": "00247", "engine": "audiveris", "omr_ned": 0.4071, "omr_ed": 1222, "gt_symbols": 1535}
+{"id": "00248", "engine": "audiveris", "error": "no output"}
+{"id": "00249", "engine": "audiveris", "omr_ned": 0.3466, "omr_ed": 436, "gt_symbols": 637}
+{"id": "00250", "engine": "audiveris", "omr_ned": 0.2807, "omr_ed": 697, "gt_symbols": 1210}
+{"id": "00251", "engine": "audiveris", "omr_ned": 0.2621, "omr_ed": 633, "gt_symbols": 1163}
+{"id": "00252", "engine": "audiveris", "omr_ned": 0.5117, "omr_ed": 1054, "gt_symbols": 820}
+{"id": "00253", "engine": "audiveris", "omr_ned": 0.4438, "omr_ed": 1395, "gt_symbols": 1699}
+{"id": "00254", "engine": "audiveris", "omr_ned": 0.9505, "omr_ed": 3479, "gt_symbols": 1660}
+{"id": "00255", "engine": "audiveris", "omr_ned": 0.6851, "omr_ed": 1838, "gt_symbols": 1346}
+{"id": "00256", "engine": "audiveris", "omr_ned": 0.4293, "omr_ed": 1254, "gt_symbols": 1417}
+{"id": "00257", "engine": "audiveris", "omr_ned": 0.2496, "omr_ed": 1270, "gt_symbols": 2528}
+{"id": "00258", "engine": "audiveris", "omr_ned": 0.2408, "omr_ed": 754, "gt_symbols": 1523}
+{"id": "00259", "engine": "audiveris", "omr_ned": 0.3077, "omr_ed": 256, "gt_symbols": 395}
+{"id": "00260", "engine": "audiveris", "omr_ned": 0.4061, "omr_ed": 1606, "gt_symbols": 1917}
+{"id": "00261", "engine": "audiveris", "error": "no output"}
+{"id": "00262", "engine": "audiveris", "omr_ned": 0.1154, "omr_ed": 108, "gt_symbols": 464}
+{"id": "00263", "engine": "audiveris", "error": "no output"}
+{"id": "00264", "engine": "audiveris", "omr_ned": 0.2345, "omr_ed": 530, "gt_symbols": 1141}
+{"id": "00265", "engine": "audiveris", "omr_ned": 0.8246, "omr_ed": 677, "gt_symbols": 447}
+{"id": "00266", "engine": "audiveris", "error": "no output"}
+{"id": "00267", "engine": "audiveris", "error": "no output"}
+{"id": "00268", "engine": "audiveris", "error": "no output"}
+{"id": "00269", "engine": "audiveris", "error": "no output"}
+{"id": "00270", "engine": "audiveris", "error": "no output"}
+{"id": "00271", "engine": "audiveris", "error": "no output"}
+{"id": "00272", "engine": "audiveris", "omr_ned": 0.3086, "omr_ed": 591, "gt_symbols": 1043}
+{"id": "00273", "engine": "audiveris", "omr_ned": 0.1871, "omr_ed": 163, "gt_symbols": 429}
+{"id": "00274", "engine": "audiveris", "omr_ned": 0.4256, "omr_ed": 1456, "gt_symbols": 1690}
+{"id": "00275", "engine": "audiveris", "omr_ned": 0.3905, "omr_ed": 1541, "gt_symbols": 1930}
+{"id": "00276", "engine": "audiveris", "omr_ned": 0.4182, "omr_ed": 2030, "gt_symbols": 2460}
+{"id": "00277", "engine": "audiveris", "omr_ned": 0.3677, "omr_ed": 257, "gt_symbols": 351}
+{"id": "00278", "engine": "audiveris", "omr_ned": 0.1788, "omr_ed": 421, "gt_symbols": 1155}
+{"id": "00279", "engine": "audiveris", "omr_ned": 0.2517, "omr_ed": 650, "gt_symbols": 1270}
+{"id": "00280", "engine": "audiveris", "omr_ned": 0.1701, "omr_ed": 385, "gt_symbols": 1116}
+{"id": "00281", "engine": "audiveris", "omr_ned": 0.2013, "omr_ed": 544, "gt_symbols": 1334}
+{"id": "00282", "engine": "audiveris", "omr_ned": 0.9242, "omr_ed": 1560, "gt_symbols": 795}
+{"id": "00283", "engine": "audiveris", "omr_ned": 0.8727, "omr_ed": 2330, "gt_symbols": 1247}
+{"id": "00284", "engine": "audiveris", "omr_ned": 0.2449, "omr_ed": 581, "gt_symbols": 1125}
+{"id": "00285", "engine": "audiveris", "omr_ned": 0.2146, "omr_ed": 452, "gt_symbols": 1019}
+{"id": "00286", "engine": "audiveris", "omr_ned": 0.4042, "omr_ed": 1376, "gt_symbols": 1690}
+{"id": "00287", "engine": "audiveris", "error": "no output"}
+{"id": "00288", "engine": "audiveris", "omr_ned": 0.3493, "omr_ed": 1052, "gt_symbols": 1476}
+{"id": "00289", "engine": "audiveris", "omr_ned": 0.4949, "omr_ed": 437, "gt_symbols": 409}
+{"id": "00290", "engine": "audiveris", "omr_ned": 0.3415, "omr_ed": 707, "gt_symbols": 931}
+{"id": "00291", "engine": "audiveris", "error": "no output"}
+{"id": "00292", "engine": "audiveris", "omr_ned": 0.5304, "omr_ed": 891, "gt_symbols": 796}
+{"id": "00293", "engine": "audiveris", "omr_ned": 0.5126, "omr_ed": 1018, "gt_symbols": 937}
+{"id": "00294", "engine": "audiveris", "omr_ned": 0.481, "omr_ed": 1151, "gt_symbols": 1132}
+{"id": "00295", "engine": "audiveris", "omr_ned": 0.3544, "omr_ed": 706, "gt_symbols": 946}
+{"id": "00296", "engine": "audiveris", "omr_ned": 0.3419, "omr_ed": 611, "gt_symbols": 845}
+{"id": "00297", "engine": "audiveris", "omr_ned": 0.3359, "omr_ed": 823, "gt_symbols": 1168}
+{"id": "00298", "engine": "audiveris", "omr_ned": 0.8028, "omr_ed": 1620, "gt_symbols": 887}
+{"id": "00299", "engine": "audiveris", "omr_ned": 0.8621, "omr_ed": 1526, "gt_symbols": 831}
+{"id": "00300", "engine": "audiveris", "omr_ned": 0.7948, "omr_ed": 1673, "gt_symbols": 1019}
+{"id": "00301", "engine": "audiveris", "error": "Cannot find file in smb/musicxml/00301.musicxml"}
+{"id": "00302", "engine": "audiveris", "omr_ned": 0.6364, "omr_ed": 791, "gt_symbols": 677}
+{"id": "00303", "engine": "audiveris", "omr_ned": 0.378, "omr_ed": 1108, "gt_symbols": 1496}
+{"id": "00304", "engine": "audiveris", "omr_ned": 0.3864, "omr_ed": 1709, "gt_symbols": 2202}
+{"id": "00305", "engine": "audiveris", "omr_ned": 0.3116, "omr_ed": 1192, "gt_symbols": 1940}
+{"id": "00306", "engine": "audiveris", "omr_ned": 0.9887, "omr_ed": 3665, "gt_symbols": 1905}
+{"id": "00307", "engine": "audiveris", "omr_ned": 0.3216, "omr_ed": 1240, "gt_symbols": 1915}
+{"id": "00308", "engine": "audiveris", "omr_ned": 0.2079, "omr_ed": 821, "gt_symbols": 1977}
+{"id": "00309", "engine": "audiveris", "error": "no output"}
+{"id": "00310", "engine": "audiveris", "error": "no output"}
+{"id": "00311", "engine": "audiveris", "error": "no output"}
+{"id": "00312", "engine": "audiveris", "error": "no output"}
+{"id": "00313", "engine": "audiveris", "error": "no output"}
+{"id": "00314", "engine": "audiveris", "error": "no output"}
+{"id": "00315", "engine": "audiveris", "omr_ned": 0.664, "omr_ed": 1399, "gt_symbols": 1062}
+{"id": "00316", "engine": "audiveris", "omr_ned": 0.4654, "omr_ed": 1104, "gt_symbols": 1149}
+{"id": "00317", "engine": "audiveris", "omr_ned": 0.4264, "omr_ed": 165, "gt_symbols": 207}
+{"id": "00318", "engine": "audiveris", "error": "Cannot find file in smb/musicxml/00318.musicxml"}
+{"id": "00319", "engine": "audiveris", "omr_ned": 0.3588, "omr_ed": 1539, "gt_symbols": 2081}
+{"id": "00320", "engine": "audiveris", "error": "no output"}
+{"id": "00321", "engine": "audiveris", "omr_ned": 0.5419, "omr_ed": 220, "gt_symbols": 196}
+{"id": "00322", "engine": "audiveris", "omr_ned": 0.4464, "omr_ed": 1458, "gt_symbols": 1678}
+{"id": "00323", "engine": "audiveris", "omr_ned": 0.5232, "omr_ed": 1966, "gt_symbols": 1890}
+{"id": "00324", "engine": "audiveris", "omr_ned": 0.3257, "omr_ed": 1160, "gt_symbols": 1794}
+{"id": "00325", "engine": "audiveris", "omr_ned": 0.3341, "omr_ed": 1157, "gt_symbols": 1774}
+{"id": "00326", "engine": "audiveris", "omr_ned": 0.4445, "omr_ed": 1098, "gt_symbols": 1184}
+{"id": "00327", "engine": "audiveris", "omr_ned": 0.4651, "omr_ed": 1432, "gt_symbols": 1439}
+{"id": "00328", "engine": "audiveris", "omr_ned": 0.4049, "omr_ed": 1539, "gt_symbols": 1855}
+{"id": "00329", "engine": "audiveris", "omr_ned": 0.2991, "omr_ed": 884, "gt_symbols": 1411}
+{"id": "00330", "engine": "audiveris", "error": "no output"}
+{"id": "00331", "engine": "audiveris", "omr_ned": 0.6036, "omr_ed": 1323, "gt_symbols": 1243}
+{"id": "00332", "engine": "audiveris", "omr_ned": 0.5827, "omr_ed": 1441, "gt_symbols": 1359}
+{"id": "00333", "engine": "audiveris", "omr_ned": 0.5494, "omr_ed": 1407, "gt_symbols": 1315}
+{"id": "00334", "engine": "audiveris", "omr_ned": 0.3423, "omr_ed": 985, "gt_symbols": 1531}
+{"id": "00335", "engine": "audiveris", "omr_ned": 0.2794, "omr_ed": 799, "gt_symbols": 1426}
+{"id": "00336", "engine": "audiveris", "omr_ned": 0.542, "omr_ed": 2377, "gt_symbols": 2163}
+{"id": "00337", "engine": "audiveris", "omr_ned": 0.7061, "omr_ed": 3662, "gt_symbols": 3026}
+{"id": "00338", "engine": "audiveris", "omr_ned": 0.3114, "omr_ed": 946, "gt_symbols": 1505}
+{"id": "00339", "engine": "audiveris", "omr_ned": 0.5132, "omr_ed": 1752, "gt_symbols": 1713}
+{"id": "00340", "engine": "audiveris", "omr_ned": 0.2681, "omr_ed": 230, "gt_symbols": 430}
+{"id": "00341", "engine": "audiveris", "omr_ned": 0.5304, "omr_ed": 1887, "gt_symbols": 1785}
+{"id": "00342", "engine": "audiveris", "omr_ned": 0.9456, "omr_ed": 3425, "gt_symbols": 1860}
+{"id": "00343", "engine": "audiveris", "omr_ned": 0.3531, "omr_ed": 787, "gt_symbols": 1110}
+{"id": "00344", "engine": "audiveris", "omr_ned": 0.2677, "omr_ed": 835, "gt_symbols": 1509}
+{"id": "00345", "engine": "audiveris", "omr_ned": 0.21, "omr_ed": 563, "gt_symbols": 1319}
+{"id": "00346", "engine": "audiveris", "omr_ned": 0.2323, "omr_ed": 1142, "gt_symbols": 2381}
+{"id": "00347", "engine": "audiveris", "omr_ned": 0.4273, "omr_ed": 2100, "gt_symbols": 2614}
+{"id": "00348", "engine": "audiveris", "omr_ned": 0.3478, "omr_ed": 1223, "gt_symbols": 1796}
+{"id": "00349", "engine": "audiveris", "omr_ned": 0.4505, "omr_ed": 1676, "gt_symbols": 1828}
+{"id": "00350", "engine": "audiveris", "omr_ned": 0.4828, "omr_ed": 1025, "gt_symbols": 1159}
+{"id": "00351", "engine": "audiveris", "error": "no output"}
+{"id": "00352", "engine": "audiveris", "omr_ned": 0.1814, "omr_ed": 370, "gt_symbols": 942}
+{"id": "00353", "engine": "audiveris", "omr_ned": 0.4045, "omr_ed": 415, "gt_symbols": 529}
+{"id": "00354", "engine": "audiveris", "omr_ned": 0.153, "omr_ed": 685, "gt_symbols": 2172}
+{"id": "00355", "engine": "audiveris", "omr_ned": 0.2381, "omr_ed": 1103, "gt_symbols": 2206}
+{"id": "00356", "engine": "audiveris", "error": "no output"}
+{"id": "00357", "engine": "audiveris", "omr_ned": 0.3798, "omr_ed": 874, "gt_symbols": 1114}
+{"id": "00358", "engine": "audiveris", "omr_ned": 0.3519, "omr_ed": 789, "gt_symbols": 1067}
+{"id": "00359", "engine": "audiveris", "omr_ned": 0.301, "omr_ed": 1189, "gt_symbols": 2038}
+{"id": "00360", "engine": "audiveris", "error": "no output"}
+{"id": "00361", "engine": "audiveris", "omr_ned": 0.3846, "omr_ed": 1853, "gt_symbols": 2424}
+{"id": "00362", "engine": "audiveris", "omr_ned": 0.4265, "omr_ed": 2091, "gt_symbols": 2480}
+{"id": "00363", "engine": "audiveris", "error": "no output"}
+{"id": "00364", "engine": "audiveris", "error": "no output"}
+{"id": "00365", "engine": "audiveris", "error": "no output"}
+{"id": "00366", "engine": "audiveris", "omr_ned": 0.262, "omr_ed": 397, "gt_symbols": 784}
+{"id": "00367", "engine": "audiveris", "omr_ned": 0.6589, "omr_ed": 1704, "gt_symbols": 1715}
+{"id": "00368", "engine": "audiveris", "omr_ned": 0.8683, "omr_ed": 3251, "gt_symbols": 1815}
+{"id": "00369", "engine": "audiveris", "omr_ned": 0.5874, "omr_ed": 2157, "gt_symbols": 1865}
+{"id": "00370", "engine": "audiveris", "omr_ned": 0.7263, "omr_ed": 2611, "gt_symbols": 1867}
+{"id": "00371", "engine": "audiveris", "omr_ned": 0.4712, "omr_ed": 1088, "gt_symbols": 1155}
+{"id": "00372", "engine": "audiveris", "omr_ned": 0.4629, "omr_ed": 1286, "gt_symbols": 1395}
+{"id": "00373", "engine": "audiveris", "error": "Cannot find file in smb/musicxml/00373.musicxml"}
+{"id": "00374", "engine": "audiveris", "omr_ned": 0.6405, "omr_ed": 1614, "gt_symbols": 1288}
+{"id": "00375", "engine": "audiveris", "error": "no output"}
+{"id": "00376", "engine": "audiveris", "error": "no output"}
+{"id": "00377", "engine": "audiveris", "error": "no output"}
+{"id": "00378", "engine": "audiveris", "error": "no output"}
+{"id": "00379", "engine": "audiveris", "omr_ned": 0.1732, "omr_ed": 317, "gt_symbols": 876}
+{"id": "00380", "engine": "audiveris", "omr_ned": 0.4443, "omr_ed": 898, "gt_symbols": 973}
+{"id": "00381", "engine": "audiveris", "omr_ned": 0.6267, "omr_ed": 1756, "gt_symbols": 1629}
+{"id": "00382", "engine": "audiveris", "omr_ned": 0.3953, "omr_ed": 1336, "gt_symbols": 1700}
+{"id": "00383", "engine": "audiveris", "omr_ned": 0.4796, "omr_ed": 2034, "gt_symbols": 2282}
+{"id": "00384", "engine": "audiveris", "omr_ned": 0.3963, "omr_ed": 1597, "gt_symbols": 2136}
+{"id": "00385", "engine": "audiveris", "error": "no output"}
+{"id": "00386", "engine": "audiveris", "error": "no output"}
+{"id": "00387", "engine": "audiveris", "omr_ned": 0.1759, "omr_ed": 89, "gt_symbols": 257}
+{"id": "00388", "engine": "audiveris", "omr_ned": 0.1961, "omr_ed": 620, "gt_symbols": 1567}
+{"id": "00389", "engine": "audiveris", "error": "no output"}
+{"id": "00390", "engine": "audiveris", "omr_ned": 0.1633, "omr_ed": 105, "gt_symbols": 320}
+{"id": "00391", "engine": "audiveris", "omr_ned": 0.5316, "omr_ed": 1330, "gt_symbols": 1399}
+{"id": "00392", "engine": "audiveris", "omr_ned": 0.6561, "omr_ed": 2242, "gt_symbols": 1989}
+{"id": "00393", "engine": "audiveris", "omr_ned": 0.5273, "omr_ed": 1528, "gt_symbols": 1569}
+{"id": "00394", "engine": "audiveris", "omr_ned": 0.2799, "omr_ed": 772, "gt_symbols": 1428}
+{"id": "00395", "engine": "audiveris", "omr_ned": 0.5572, "omr_ed": 1593, "gt_symbols": 1618}
+{"id": "00396", "engine": "audiveris", "omr_ned": 0.5987, "omr_ed": 1901, "gt_symbols": 1795}
+{"id": "00397", "engine": "audiveris", "omr_ned": 0.6586, "omr_ed": 2137, "gt_symbols": 1864}
+{"id": "00398", "engine": "audiveris", "omr_ned": 0.6714, "omr_ed": 617, "gt_symbols": 530}
+{"id": "00399", "engine": "audiveris", "omr_ned": 0.3032, "omr_ed": 913, "gt_symbols": 1463}
+{"id": "00400", "engine": "audiveris", "omr_ned": 0.3949, "omr_ed": 1173, "gt_symbols": 1399}
+{"id": "00401", "engine": "audiveris", "omr_ned": 0.5537, "omr_ed": 1736, "gt_symbols": 2175}
+{"id": "00402", "engine": "audiveris", "omr_ned": 0.365, "omr_ed": 960, "gt_symbols": 1377}
+{"id": "00403", "engine": "audiveris", "omr_ned": 0.4673, "omr_ed": 2003, "gt_symbols": 2778}
+{"id": "00404", "engine": "audiveris", "error": "no output"}
+{"id": "00405", "engine": "audiveris", "omr_ned": 0.2175, "omr_ed": 1026, "gt_symbols": 2259}
+{"id": "00406", "engine": "audiveris", "omr_ned": 0.401, "omr_ed": 699, "gt_symbols": 1001}
+{"id": "00407", "engine": "audiveris", "omr_ned": 0.9677, "omr_ed": 2038, "gt_symbols": 1081}
+{"id": "00408", "engine": "audiveris", "error": "no output"}
+{"id": "00409", "engine": "audiveris", "error": "no output"}
+{"id": "00410", "engine": "audiveris", "error": "no output"}
+{"id": "00411", "engine": "audiveris", "error": "no output"}
+{"id": "00412", "engine": "audiveris", "error": "no output"}
+{"id": "00413", "engine": "audiveris", "error": "no output"}
+{"id": "00414", "engine": "audiveris", "error": "no output"}
+{"id": "00415", "engine": "audiveris", "error": "no output"}
+{"id": "00416", "engine": "audiveris", "omr_ned": 0.1404, "omr_ed": 277, "gt_symbols": 970}
+{"id": "00417", "engine": "audiveris", "error": "no output"}
+{"id": "00418", "engine": "audiveris", "error": "no output"}
+{"id": "00419", "engine": "audiveris", "error": "no output"}
+{"id": "00420", "engine": "audiveris", "error": "no output"}
+{"id": "00421", "engine": "audiveris", "omr_ned": 0.4272, "omr_ed": 1408, "gt_symbols": 1612}
+{"id": "00422", "engine": "audiveris", "omr_ned": 0.3475, "omr_ed": 1386, "gt_symbols": 1995}
+{"id": "00423", "engine": "audiveris", "omr_ned": 0.5982, "omr_ed": 3299, "gt_symbols": 2829}
+{"id": "00424", "engine": "audiveris", "omr_ned": 0.2533, "omr_ed": 1286, "gt_symbols": 2471}
+{"id": "00425", "engine": "audiveris", "omr_ned": 0.5697, "omr_ed": 2794, "gt_symbols": 2583}
+{"id": "00426", "engine": "audiveris", "omr_ned": 0.3909, "omr_ed": 1683, "gt_symbols": 2243}
+{"id": "00427", "engine": "audiveris", "omr_ned": 0.4234, "omr_ed": 1720, "gt_symbols": 2127}
+{"id": "00428", "engine": "audiveris", "omr_ned": 0.3695, "omr_ed": 1515, "gt_symbols": 2145}
+{"id": "00429", "engine": "audiveris", "error": "no output"}
+{"id": "00430", "engine": "audiveris", "error": "no output"}
+{"id": "00431", "engine": "audiveris", "omr_ned": 0.79, "omr_ed": 1396, "gt_symbols": 1146}
+{"id": "00432", "engine": "audiveris", "omr_ned": 0.8041, "omr_ed": 2672, "gt_symbols": 1980}
+{"id": "00433", "engine": "audiveris", "omr_ned": 0.7631, "omr_ed": 2142, "gt_symbols": 1603}
+{"id": "00434", "engine": "audiveris", "omr_ned": 0.8288, "omr_ed": 2663, "gt_symbols": 1842}
+{"id": "00435", "engine": "audiveris", "omr_ned": 0.7297, "omr_ed": 2475, "gt_symbols": 1973}
+{"id": "00436", "engine": "audiveris", "omr_ned": 0.3223, "omr_ed": 690, "gt_symbols": 1042}
+{"id": "00437", "engine": "audiveris", "omr_ned": 0.4991, "omr_ed": 1317, "gt_symbols": 1264}
+{"id": "00438", "engine": "audiveris", "omr_ned": 0.2882, "omr_ed": 988, "gt_symbols": 1704}
+{"id": "00439", "engine": "audiveris", "omr_ned": 0.6129, "omr_ed": 247, "gt_symbols": 266}
+{"id": "00440", "engine": "audiveris", "omr_ned": 0.4304, "omr_ed": 1575, "gt_symbols": 1822}
+{"id": "00441", "engine": "audiveris", "omr_ned": 0.464, "omr_ed": 2305, "gt_symbols": 2475}
+{"id": "00442", "engine": "audiveris", "omr_ned": 0.2754, "omr_ed": 572, "gt_symbols": 1015}
+{"id": "00443", "engine": "audiveris", "omr_ned": 0.1205, "omr_ed": 209, "gt_symbols": 852}
+{"id": "00444", "engine": "audiveris", "omr_ned": 0.2402, "omr_ed": 523, "gt_symbols": 1067}
+{"id": "00445", "engine": "audiveris", "omr_ned": 0.1765, "omr_ed": 498, "gt_symbols": 1272}
+{"id": "00446", "engine": "audiveris", "omr_ned": 0.079, "omr_ed": 204, "gt_symbols": 1234}
+{"id": "00447", "engine": "audiveris", "omr_ned": 0.3297, "omr_ed": 510, "gt_symbols": 752}
+{"id": "00448", "engine": "audiveris", "error": "no output"}
+{"id": "00449", "engine": "audiveris", "error": "no output"}
+{"id": "00450", "engine": "audiveris", "omr_ned": 0.1406, "omr_ed": 72, "gt_symbols": 255}
+{"id": "00451", "engine": "audiveris", "error": "no output"}
+{"id": "00452", "engine": "audiveris", "error": "no output"}
+{"id": "00453", "engine": "audiveris", "error": "no output"}
+{"id": "00454", "engine": "audiveris", "error": "no output"}
+{"id": "00455", "engine": "audiveris", "error": "no output"}
+{"id": "00456", "engine": "audiveris", "omr_ned": 0.5124, "omr_ed": 330, "gt_symbols": 344}
+{"id": "00457", "engine": "audiveris", "omr_ned": 0.3108, "omr_ed": 904, "gt_symbols": 1633}
+{"id": "00458", "engine": "audiveris", "omr_ned": 0.3727, "omr_ed": 1443, "gt_symbols": 1887}
+{"id": "00459", "engine": "audiveris", "omr_ned": 0.4081, "omr_ed": 1332, "gt_symbols": 1606}
+{"id": "00460", "engine": "audiveris", "omr_ned": 0.726, "omr_ed": 2019, "gt_symbols": 1516}
+{"id": "00461", "engine": "audiveris", "omr_ned": 0.5306, "omr_ed": 1196, "gt_symbols": 1168}
+{"id": "00462", "engine": "audiveris", "omr_ned": 0.5625, "omr_ed": 1682, "gt_symbols": 1553}
+{"id": "00463", "engine": "audiveris", "error": "no output"}
+{"id": "00464", "engine": "audiveris", "omr_ned": 0.8164, "omr_ed": 2602, "gt_symbols": 1834}
+{"id": "00465", "engine": "audiveris", "omr_ned": 0.6046, "omr_ed": 1798, "gt_symbols": 1536}
+{"id": "00466", "engine": "audiveris", "omr_ned": 0.75, "omr_ed": 1968, "gt_symbols": 1436}
+{"id": "00467", "engine": "audiveris", "omr_ned": 0.5898, "omr_ed": 1487, "gt_symbols": 1317}
+{"id": "00468", "engine": "audiveris", "omr_ned": 0.4435, "omr_ed": 1342, "gt_symbols": 1517}
+{"id": "00469", "engine": "audiveris", "omr_ned": 0.729, "omr_ed": 1571, "gt_symbols": 1281}
+{"id": "00470", "engine": "audiveris", "omr_ned": 0.763, "omr_ed": 2753, "gt_symbols": 1825}
+{"id": "00471", "engine": "audiveris", "omr_ned": 0.6695, "omr_ed": 1031, "gt_symbols": 929}
+{"id": "00472", "engine": "audiveris", "error": "no output"}
+{"id": "00473", "engine": "audiveris", "error": "no output"}
+{"id": "00474", "engine": "audiveris", "error": "no output"}
+{"id": "00475", "engine": "audiveris", "error": "no output"}
+{"id": "00476", "engine": "audiveris", "omr_ned": 0.4548, "omr_ed": 544, "gt_symbols": 587}
+{"id": "00477", "engine": "audiveris", "omr_ned": 0.5666, "omr_ed": 1664, "gt_symbols": 1476}
+{"id": "00478", "engine": "audiveris", "omr_ned": 0.5758, "omr_ed": 1588, "gt_symbols": 1380}
+{"id": "00479", "engine": "audiveris", "omr_ned": 0.5854, "omr_ed": 1573, "gt_symbols": 1396}
+{"id": "00480", "engine": "audiveris", "omr_ned": 0.1788, "omr_ed": 798, "gt_symbols": 2234}
+{"id": "00481", "engine": "audiveris", "omr_ned": 0.1879, "omr_ed": 516, "gt_symbols": 1384}
+{"id": "00482", "engine": "audiveris", "omr_ned": 0.2993, "omr_ed": 1045, "gt_symbols": 1759}
+{"id": "00483", "engine": "audiveris", "omr_ned": 0.3856, "omr_ed": 1151, "gt_symbols": 1585}
+{"id": "00484", "engine": "audiveris", "omr_ned": 0.391, "omr_ed": 1248, "gt_symbols": 1616}
+{"id": "00485", "engine": "audiveris", "error": "Cannot find file in smb/musicxml/00485.musicxml"}
+{"id": "00486", "engine": "audiveris", "omr_ned": 0.8031, "omr_ed": 1150, "gt_symbols": 819}
+{"id": "00487", "engine": "audiveris", "omr_ned": 0.1819, "omr_ed": 365, "gt_symbols": 985}
+{"id": "00488", "engine": "audiveris", "omr_ned": 0.3569, "omr_ed": 536, "gt_symbols": 794}
+{"id": "00489", "engine": "audiveris", "omr_ned": 0.3682, "omr_ed": 627, "gt_symbols": 848}
+{"id": "00490", "engine": "audiveris", "omr_ned": 0.6831, "omr_ed": 2819, "gt_symbols": 2385}
+{"id": "00491", "engine": "audiveris", "omr_ned": 0.811, "omr_ed": 3137, "gt_symbols": 2248}
+{"id": "00492", "engine": "audiveris", "omr_ned": 0.8034, "omr_ed": 3248, "gt_symbols": 2196}
+{"id": "00493", "engine": "audiveris", "omr_ned": 0.8208, "omr_ed": 2189, "gt_symbols": 1517}
+{"id": "00494", "engine": "audiveris", "error": "no output"}
+{"id": "00495", "engine": "audiveris", "omr_ned": 0.2236, "omr_ed": 747, "gt_symbols": 1667}
+{"id": "00496", "engine": "audiveris", "omr_ned": 0.3955, "omr_ed": 1367, "gt_symbols": 1744}
+{"id": "00497", "engine": "audiveris", "omr_ned": 0.3986, "omr_ed": 1489, "gt_symbols": 1867}
+{"id": "00498", "engine": "audiveris", "omr_ned": 0.1536, "omr_ed": 686, "gt_symbols": 2259}
+{"id": "00499", "engine": "audiveris", "error": "no output"}
+{"id": "00500", "engine": "audiveris", "omr_ned": 0.8314, "omr_ed": 1075, "gt_symbols": 593}
+{"id": "00501", "engine": "audiveris", "error": "no output"}
+{"id": "00502", "engine": "audiveris", "error": "no output"}
+{"id": "00503", "engine": "audiveris", "error": "no output"}
+{"id": "00504", "engine": "audiveris", "error": "no output"}
+{"id": "00505", "engine": "audiveris", "error": "no output"}
+{"id": "00506", "engine": "audiveris", "error": "no output"}
+{"id": "00507", "engine": "audiveris", "omr_ned": 0.137, "omr_ed": 459, "gt_symbols": 1654}
+{"id": "00508", "engine": "audiveris", "omr_ned": 0.1456, "omr_ed": 423, "gt_symbols": 1408}
+{"id": "00509", "engine": "audiveris", "omr_ned": 0.3296, "omr_ed": 353, "gt_symbols": 489}
+{"id": "00510", "engine": "audiveris", "omr_ned": 0.5188, "omr_ed": 827, "gt_symbols": 906}
+{"id": "00511", "engine": "audiveris", "error": "no output"}
+{"id": "00512", "engine": "audiveris", "omr_ned": 0.6074, "omr_ed": 1162, "gt_symbols": 1088}
+{"id": "00513", "engine": "audiveris", "omr_ned": 0.4426, "omr_ed": 1094, "gt_symbols": 1275}
+{"id": "00514", "engine": "audiveris", "omr_ned": 0.5522, "omr_ed": 1207, "gt_symbols": 1147}
+{"id": "00515", "engine": "audiveris", "omr_ned": 0.5344, "omr_ed": 1446, "gt_symbols": 1383}
+{"id": "00516", "engine": "audiveris", "omr_ned": 0.6529, "omr_ed": 1452, "gt_symbols": 1153}
+{"id": "00517", "engine": "audiveris", "omr_ned": 0.7972, "omr_ed": 2052, "gt_symbols": 1340}
+{"id": "00518", "engine": "audiveris", "omr_ned": 0.2577, "omr_ed": 1216, "gt_symbols": 2348}
+{"id": "00519", "engine": "audiveris", "omr_ned": 0.1202, "omr_ed": 198, "gt_symbols": 786}
+{"id": "00520", "engine": "audiveris", "error": "no output"}
+{"id": "00521", "engine": "audiveris", "error": "no output"}
+{"id": "00522", "engine": "audiveris", "omr_ned": 0.5995, "omr_ed": 1238, "gt_symbols": 1134}
+{"id": "00523", "engine": "audiveris", "error": "no output"}
+{"id": "00524", "engine": "audiveris", "error": "no output"}
+{"id": "00525", "engine": "audiveris", "error": "no output"}
+{"id": "00526", "engine": "audiveris", "omr_ned": 0.5094, "omr_ed": 2500, "gt_symbols": 2675}
+{"id": "00527", "engine": "audiveris", "omr_ned": 0.5204, "omr_ed": 2444, "gt_symbols": 2546}
+{"id": "00528", "engine": "audiveris", "error": "no output"}
+{"id": "00529", "engine": "audiveris", "omr_ned": 0.4241, "omr_ed": 1193, "gt_symbols": 1471}
+{"id": "00530", "engine": "audiveris", "omr_ned": 0.4178, "omr_ed": 1004, "gt_symbols": 1205}
+{"id": "00531", "engine": "audiveris", "omr_ned": 0.6097, "omr_ed": 1973, "gt_symbols": 1468}
+{"id": "00532", "engine": "audiveris", "omr_ned": 0.7557, "omr_ed": 2404, "gt_symbols": 1613}
+{"id": "00533", "engine": "audiveris", "omr_ned": 0.4749, "omr_ed": 1200, "gt_symbols": 1286}
+{"id": "00534", "engine": "audiveris", "omr_ned": 0.4973, "omr_ed": 1464, "gt_symbols": 1531}
+{"id": "00535", "engine": "audiveris", "error": "no output"}
+{"id": "00536", "engine": "audiveris", "error": "no output"}
+{"id": "00537", "engine": "audiveris", "omr_ned": 0.3446, "omr_ed": 665, "gt_symbols": 896}
+{"id": "00538", "engine": "audiveris", "omr_ned": 0.6218, "omr_ed": 1256, "gt_symbols": 1053}
+{"id": "00539", "engine": "audiveris", "error": "Cannot find file in smb/musicxml/00539.musicxml"}
+{"id": "00540", "engine": "audiveris", "omr_ned": 0.2131, "omr_ed": 795, "gt_symbols": 1887}
+{"id": "00541", "engine": "audiveris", "error": "no output"}
+{"id": "00542", "engine": "audiveris", "omr_ned": 0.3325, "omr_ed": 1223, "gt_symbols": 1826}
+{"id": "00543", "engine": "audiveris", "omr_ned": 0.2811, "omr_ed": 466, "gt_symbols": 795}
+{"id": "00544", "engine": "audiveris", "omr_ned": 0.2568, "omr_ed": 565, "gt_symbols": 1115}
+{"id": "00545", "engine": "audiveris", "omr_ned": 0.3295, "omr_ed": 1001, "gt_symbols": 1503}
+{"id": "00546", "engine": "audiveris", "omr_ned": 0.2461, "omr_ed": 695, "gt_symbols": 1400}
+{"id": "00547", "engine": "audiveris", "omr_ned": 0.4267, "omr_ed": 1324, "gt_symbols": 1626}
+{"id": "00548", "engine": "audiveris", "omr_ned": 0.4094, "omr_ed": 1523, "gt_symbols": 1888}
+{"id": "00549", "engine": "audiveris", "omr_ned": 0.3591, "omr_ed": 1383, "gt_symbols": 1970}
+{"id": "00550", "engine": "audiveris", "omr_ned": 0.3596, "omr_ed": 1333, "gt_symbols": 1872}
+{"id": "00551", "engine": "audiveris", "omr_ned": 0.2518, "omr_ed": 754, "gt_symbols": 1501}
+{"id": "00552", "engine": "audiveris", "omr_ned": 0.2919, "omr_ed": 202, "gt_symbols": 317}
+{"id": "00553", "engine": "audiveris", "omr_ned": 0.2535, "omr_ed": 322, "gt_symbols": 613}
+{"id": "00554", "engine": "audiveris", "omr_ned": 0.3267, "omr_ed": 442, "gt_symbols": 683}
+{"id": "00555", "engine": "audiveris", "omr_ned": 0.2854, "omr_ed": 453, "gt_symbols": 778}
+{"id": "00556", "engine": "audiveris", "omr_ned": 0.3331, "omr_ed": 531, "gt_symbols": 792}
+{"id": "00557", "engine": "audiveris", "omr_ned": 0.3973, "omr_ed": 1798, "gt_symbols": 2470}
+{"id": "00558", "engine": "audiveris", "omr_ned": 0.158, "omr_ed": 275, "gt_symbols": 843}
+{"id": "00559", "engine": "audiveris", "omr_ned": 0.1369, "omr_ed": 276, "gt_symbols": 1006}
+{"id": "00560", "engine": "audiveris", "error": "no output"}
+{"id": "00561", "engine": "audiveris", "error": "no output"}
+{"id": "00562", "engine": "audiveris", "omr_ned": 0.1828, "omr_ed": 359, "gt_symbols": 974}
+{"id": "00563", "engine": "audiveris", "omr_ned": 0.2814, "omr_ed": 805, "gt_symbols": 1465}
+{"id": "00564", "engine": "audiveris", "omr_ned": 0.2376, "omr_ed": 568, "gt_symbols": 1190}
+{"id": "00565", "engine": "audiveris", "omr_ned": 0.2613, "omr_ed": 659, "gt_symbols": 1237}
+{"id": "00566", "engine": "audiveris", "omr_ned": 0.6034, "omr_ed": 843, "gt_symbols": 806}
+{"id": "00567", "engine": "audiveris", "error": "no output"}
+{"id": "00568", "engine": "audiveris", "error": "no output"}
+{"id": "00569", "engine": "audiveris", "error": "no output"}
+{"id": "00570", "engine": "audiveris", "error": "no output"}
+{"id": "00571", "engine": "audiveris", "error": "no output"}
+{"id": "00572", "engine": "audiveris", "error": "no output"}
+{"id": "00573", "engine": "audiveris", "omr_ned": 0.1849, "omr_ed": 781, "gt_symbols": 2065}
+{"id": "00574", "engine": "audiveris", "error": "no output"}
+{"id": "00575", "engine": "audiveris", "error": "no output"}
+{"id": "00576", "engine": "audiveris", "error": "no output"}
+{"id": "00577", "engine": "audiveris", "omr_ned": 0.5476, "omr_ed": 1622, "gt_symbols": 1503}
+{"id": "00578", "engine": "audiveris", "omr_ned": 0.1151, "omr_ed": 388, "gt_symbols": 1644}
+{"id": "00579", "engine": "audiveris", "omr_ned": 0.1592, "omr_ed": 605, "gt_symbols": 1855}
+{"id": "00580", "engine": "audiveris", "omr_ned": 0.3016, "omr_ed": 965, "gt_symbols": 1598}
+{"id": "00581", "engine": "audiveris", "omr_ned": 0.3147, "omr_ed": 158, "gt_symbols": 246}
+{"id": "00582", "engine": "audiveris", "omr_ned": 0.187, "omr_ed": 803, "gt_symbols": 2181}
+{"id": "00583", "engine": "audiveris", "omr_ned": 0.4037, "omr_ed": 1531, "gt_symbols": 1992}
+{"id": "00584", "engine": "audiveris", "omr_ned": 0.507, "omr_ed": 2297, "gt_symbols": 2486}
+{"id": "00585", "engine": "audiveris", "omr_ned": 0.4061, "omr_ed": 1405, "gt_symbols": 1728}
+{"id": "00586", "engine": "audiveris", "omr_ned": 0.2822, "omr_ed": 1020, "gt_symbols": 1820}
+{"id": "00587", "engine": "audiveris", "omr_ned": 0.8386, "omr_ed": 3636, "gt_symbols": 2627}
+{"id": "00588", "engine": "audiveris", "omr_ned": 0.5373, "omr_ed": 2017, "gt_symbols": 1993}
+{"id": "00589", "engine": "audiveris", "omr_ned": 0.3996, "omr_ed": 1714, "gt_symbols": 2163}
+{"id": "00590", "engine": "audiveris", "omr_ned": 0.3346, "omr_ed": 1404, "gt_symbols": 2098}
+{"id": "00591", "engine": "audiveris", "omr_ned": 0.6422, "omr_ed": 2594, "gt_symbols": 2256}
+{"id": "00592", "engine": "audiveris", "omr_ned": 0.4205, "omr_ed": 1415, "gt_symbols": 1672}
+{"id": "00593", "engine": "audiveris", "omr_ned": 0.3261, "omr_ed": 1473, "gt_symbols": 2314}
+{"id": "00594", "engine": "audiveris", "omr_ned": 0.4476, "omr_ed": 1575, "gt_symbols": 1728}
+{"id": "00595", "engine": "audiveris", "omr_ned": 0.566, "omr_ed": 390, "gt_symbols": 350}
+{"id": "00596", "engine": "audiveris", "omr_ned": 0.7248, "omr_ed": 1704, "gt_symbols": 1598}
+{"id": "00597", "engine": "audiveris", "omr_ned": 0.6274, "omr_ed": 1770, "gt_symbols": 1413}
+{"id": "00598", "engine": "audiveris", "omr_ned": 0.6218, "omr_ed": 1932, "gt_symbols": 1703}
+{"id": "00599", "engine": "audiveris", "omr_ned": 0.6774, "omr_ed": 2417, "gt_symbols": 1984}
+{"id": "00600", "engine": "audiveris", "omr_ned": 0.3295, "omr_ed": 684, "gt_symbols": 1110}
+{"id": "00601", "engine": "audiveris", "omr_ned": 0.2851, "omr_ed": 530, "gt_symbols": 875}
+{"id": "00602", "engine": "audiveris", "omr_ned": 0.6908, "omr_ed": 1191, "gt_symbols": 952}
+{"id": "00603", "engine": "audiveris", "error": "no output"}
+{"id": "00604", "engine": "audiveris", "omr_ned": 0.3504, "omr_ed": 273, "gt_symbols": 384}
+{"id": "00605", "engine": "audiveris", "error": "Cannot find file in smb/musicxml/00605.musicxml"}
+{"id": "00606", "engine": "audiveris", "error": "no output"}
+{"id": "00607", "engine": "audiveris", "error": "no output"}
+{"id": "00608", "engine": "audiveris", "error": "no output"}
+{"id": "00609", "engine": "audiveris", "error": "no output"}
+{"id": "00610", "engine": "audiveris", "omr_ned": 0.11, "omr_ed": 129, "gt_symbols": 584}
+{"id": "00611", "engine": "audiveris", "omr_ned": 0.1583, "omr_ed": 259, "gt_symbols": 768}
+{"id": "00612", "engine": "audiveris", "omr_ned": 0.3967, "omr_ed": 952, "gt_symbols": 1153}
+{"id": "00613", "engine": "audiveris", "omr_ned": 0.4985, "omr_ed": 1030, "gt_symbols": 944}
+{"id": "00614", "engine": "audiveris", "omr_ned": 0.2638, "omr_ed": 648, "gt_symbols": 1194}
+{"id": "00615", "engine": "audiveris", "error": "Cannot find file in smb/musicxml/00615.musicxml"}
+{"id": "00616", "engine": "audiveris", "omr_ned": 0.3918, "omr_ed": 1418, "gt_symbols": 1949}
+{"id": "00617", "engine": "audiveris", "omr_ned": 0.5083, "omr_ed": 1927, "gt_symbols": 1930}
+{"id": "00618", "engine": "audiveris", "omr_ned": 0.8742, "omr_ed": 4101, "gt_symbols": 2352}
+{"id": "00619", "engine": "audiveris", "omr_ned": 0.608, "omr_ed": 1407, "gt_symbols": 1138}
+{"id": "00620", "engine": "audiveris", "omr_ned": 0.3041, "omr_ed": 1128, "gt_symbols": 1856}
+{"id": "00621", "engine": "audiveris", "omr_ned": 0.2664, "omr_ed": 1034, "gt_symbols": 1913}
+{"id": "00622", "engine": "audiveris", "error": "no output"}
+{"id": "00623", "engine": "audiveris", "omr_ned": 0.3346, "omr_ed": 1050, "gt_symbols": 1590}
+{"id": "00624", "engine": "audiveris", "error": "no output"}
+{"id": "00625", "engine": "audiveris", "omr_ned": 0.1856, "omr_ed": 708, "gt_symbols": 1949}
+{"id": "00626", "engine": "audiveris", "omr_ned": 0.4382, "omr_ed": 1520, "gt_symbols": 1754}
+{"id": "00627", "engine": "audiveris", "omr_ned": 0.2, "omr_ed": 851, "gt_symbols": 2112}
+{"id": "00628", "engine": "audiveris", "omr_ned": 0.4591, "omr_ed": 1826, "gt_symbols": 2068}
+{"id": "00629", "engine": "audiveris", "omr_ned": 0.195, "omr_ed": 805, "gt_symbols": 2090}
+{"id": "00630", "engine": "audiveris", "error": "no output"}
+{"id": "00631", "engine": "audiveris", "error": "no output"}
+{"id": "00632", "engine": "audiveris", "omr_ned": 0.5168, "omr_ed": 523, "gt_symbols": 528}
+{"id": "00633", "engine": "audiveris", "omr_ned": 0.4335, "omr_ed": 798, "gt_symbols": 855}
+{"id": "00634", "engine": "audiveris", "omr_ned": 0.7304, "omr_ed": 1051, "gt_symbols": 710}
+{"id": "00635", "engine": "audiveris", "omr_ned": 0.5464, "omr_ed": 430, "gt_symbols": 381}
+{"id": "00636", "engine": "audiveris", "error": "no output"}
+{"id": "00637", "engine": "audiveris", "omr_ned": 0.3152, "omr_ed": 1117, "gt_symbols": 1827}
+{"id": "00638", "engine": "audiveris", "omr_ned": 0.4263, "omr_ed": 1797, "gt_symbols": 2202}
+{"id": "00639", "engine": "audiveris", "omr_ned": 0.1933, "omr_ed": 595, "gt_symbols": 1559}
+{"id": "00640", "engine": "audiveris", "omr_ned": 0.284, "omr_ed": 914, "gt_symbols": 1614}
+{"id": "00641", "engine": "audiveris", "omr_ned": 0.1391, "omr_ed": 527, "gt_symbols": 1889}
+{"id": "00642", "engine": "audiveris", "omr_ned": 0.3966, "omr_ed": 1485, "gt_symbols": 1881}
+{"id": "00643", "engine": "audiveris", "omr_ned": 0.4065, "omr_ed": 1245, "gt_symbols": 1560}
+{"id": "00644", "engine": "audiveris", "omr_ned": 0.2152, "omr_ed": 636, "gt_symbols": 1491}
+{"id": "00645", "engine": "audiveris", "omr_ned": 0.5319, "omr_ed": 1909, "gt_symbols": 1817}
+{"id": "00646", "engine": "audiveris", "error": "no output"}
+{"id": "00647", "engine": "audiveris", "error": "no output"}
+{"id": "00648", "engine": "audiveris", "error": "no output"}
+{"id": "00649", "engine": "audiveris", "error": "no output"}
+{"id": "00650", "engine": "audiveris", "error": "no output"}
+{"id": "00651", "engine": "audiveris", "error": "no output"}
+{"id": "00652", "engine": "audiveris", "error": "no output"}
+{"id": "00653", "engine": "audiveris", "omr_ned": 0.3147, "omr_ed": 964, "gt_symbols": 1636}
+{"id": "00654", "engine": "audiveris", "omr_ned": 0.1184, "omr_ed": 390, "gt_symbols": 1642}
+{"id": "00655", "engine": "audiveris", "omr_ned": 0.2275, "omr_ed": 811, "gt_symbols": 1764}
+{"id": "00656", "engine": "audiveris", "omr_ned": 0.243, "omr_ed": 906, "gt_symbols": 1855}
+{"id": "00657", "engine": "audiveris", "omr_ned": 0.9685, "omr_ed": 4023, "gt_symbols": 2204}
+{"id": "00658", "engine": "audiveris", "omr_ned": 0.9976, "omr_ed": 3715, "gt_symbols": 1942}
+{"id": "00659", "engine": "audiveris", "omr_ned": 0.4151, "omr_ed": 1661, "gt_symbols": 2065}
+{"id": "00660", "engine": "audiveris", "omr_ned": 0.4412, "omr_ed": 1737, "gt_symbols": 2005}
+{"id": "00661", "engine": "audiveris", "omr_ned": 0.4243, "omr_ed": 443, "gt_symbols": 504}
+{"id": "00662", "engine": "audiveris", "omr_ned": 0.2717, "omr_ed": 344, "gt_symbols": 600}
+{"id": "00663", "engine": "audiveris", "omr_ned": 0.4887, "omr_ed": 519, "gt_symbols": 541}
+{"id": "00664", "engine": "audiveris", "omr_ned": 0.5187, "omr_ed": 584, "gt_symbols": 560}
+{"id": "00665", "engine": "audiveris", "omr_ned": 0.4189, "omr_ed": 602, "gt_symbols": 699}
+{"id": "00666", "engine": "audiveris", "error": "no output"}
+{"id": "00667", "engine": "audiveris", "omr_ned": 0.5091, "omr_ed": 787, "gt_symbols": 889}
+{"id": "00668", "engine": "audiveris", "omr_ned": 0.7456, "omr_ed": 1846, "gt_symbols": 1287}
+{"id": "00669", "engine": "audiveris", "omr_ned": 0.2902, "omr_ed": 912, "gt_symbols": 1586}
+{"id": "00670", "engine": "audiveris", "omr_ned": 0.2613, "omr_ed": 808, "gt_symbols": 1543}
+{"id": "00671", "engine": "audiveris", "omr_ned": 0.3719, "omr_ed": 1176, "gt_symbols": 1540}
+{"id": "00672", "engine": "audiveris", "omr_ned": 0.6365, "omr_ed": 2420, "gt_symbols": 1961}
+{"id": "00673", "engine": "audiveris", "omr_ned": 0.2372, "omr_ed": 665, "gt_symbols": 1396}
+{"id": "00674", "engine": "audiveris", "omr_ned": 0.339, "omr_ed": 1134, "gt_symbols": 1632}
+{"id": "00675", "engine": "audiveris", "omr_ned": 0.3349, "omr_ed": 1136, "gt_symbols": 1682}
+{"id": "00676", "engine": "audiveris", "omr_ned": 0.9946, "omr_ed": 4016, "gt_symbols": 2266}
+{"id": "00677", "engine": "audiveris", "omr_ned": 0.327, "omr_ed": 974, "gt_symbols": 1511}
+{"id": "00678", "engine": "audiveris", "omr_ned": 0.2751, "omr_ed": 1088, "gt_symbols": 1992}
+{"id": "00679", "engine": "audiveris", "error": "no output"}
+{"id": "00680", "engine": "audiveris", "omr_ned": 0.4256, "omr_ed": 1167, "gt_symbols": 1461}
+{"id": "00681", "engine": "audiveris", "omr_ned": 0.4437, "omr_ed": 1185, "gt_symbols": 1376}
+{"id": "00682", "engine": "audiveris", "omr_ned": 0.9661, "omr_ed": 3103, "gt_symbols": 1579}
+{"id": "00683", "engine": "audiveris", "omr_ned": 0.5194, "omr_ed": 1620, "gt_symbols": 1628}
+{"id": "00684", "engine": "audiveris", "omr_ned": 0.5933, "omr_ed": 2095, "gt_symbols": 1887}
+{"id": "00685", "engine": "audiveris", "omr_ned": 0.6616, "omr_ed": 2655, "gt_symbols": 2187}

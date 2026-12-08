@@ -1,0 +1,8 @@
+{
+  "engine": "transcoda",
+  "tag": "interval-scale-v0",
+  "n": 2880,
+  "n_scored": 2880,
+  "n_errors": 0,
+  "mean_omr_ned": 0.2389
+}
