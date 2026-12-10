@@ -499,6 +499,8 @@ Remaining work, in rough priority:
 
 ## Appendix — Glossary
 
+*Added December 2026: a fuller glossary covering both rounds of work is in [`GLOSSARY.md`](../GLOSSARY.md) at the top of the repository. The June glossary below is left as written.*
+
 *Plain-language definitions of the terms and systems referenced above, for readers new to OMR.*
 
 **The task**

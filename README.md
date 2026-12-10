@@ -2,7 +2,7 @@
 
 Scott Thompson, December 2026
 
-Measurements of optical music recognition (OMR) systems, used as their authors released them, on printed Western notation. Two rounds of work, with different pages and different rulers:
+Measurements of optical music recognition (OMR) systems, used as their authors released them, on printed Western notation. Terms are explained in [`GLOSSARY.md`](GLOSSARY.md). Two rounds of work, with different pages and different rulers:
 
 | | When | Pages | Ruler | Readers |
 |---|---|---|---|---|

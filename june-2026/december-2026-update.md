@@ -6,6 +6,8 @@ The June 2026 report (`findings-report-2026-06.md`) measured Audiveris, LEGATO a
 
 None of these models were trained for this work. Every one is someone else's, run as its authors released it.
 
+Terms are explained in [`GLOSSARY.md`](../GLOSSARY.md).
+
 ## What was run
 
 | Reader | Version | How it was run |
