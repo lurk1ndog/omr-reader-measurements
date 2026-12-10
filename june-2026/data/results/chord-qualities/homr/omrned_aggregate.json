@@ -1,0 +1,8 @@
+{
+  "engine": "homr",
+  "tag": "chordquality-v0",
+  "n": 432,
+  "n_scored": 324,
+  "n_errors": 108,
+  "mean_omr_ned": 0.1245
+}

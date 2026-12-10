@@ -1,0 +1,15 @@
+{
+  "engine": "homr",
+  "n": 36,
+  "per_symbol_recall": {
+    "Fermata": {
+      "gt": 4,
+      "matched": 4,
+      "recall": 1.0,
+      "spurious": 0
+    }
+  },
+  "stream_recall": 0.0,
+  "stream_gt": 32,
+  "stream_matched": 0
+}

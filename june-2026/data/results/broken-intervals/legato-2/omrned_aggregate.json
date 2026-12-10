@@ -1,0 +1,8 @@
+{
+  "engine": "legato2",
+  "tag": "broken-interval-v0",
+  "n": 4032,
+  "n_scored": 3978,
+  "n_errors": 54,
+  "mean_omr_ned": 0.0874
+}

@@ -1,0 +1,432 @@
+{"id": "major_C_treble", "engine": "homr", "omr_ned": 0.0192, "omr_ed": 2, "gt_symbols": 53}
+{"id": "major_C_alto", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "major_C_tenor", "engine": "homr", "omr_ned": 0.1739, "omr_ed": 16, "gt_symbols": 53}
+{"id": "major_C_bass", "engine": "homr", "error": "no output"}
+{"id": "major_Db_treble", "engine": "homr", "omr_ned": 0.1186, "omr_ed": 14, "gt_symbols": 65}
+{"id": "major_Db_alto", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "major_Db_tenor", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "major_Db_bass", "engine": "homr", "error": "no output"}
+{"id": "major_D_treble", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "major_D_alto", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "major_D_tenor", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "major_D_bass", "engine": "homr", "error": "no output"}
+{"id": "major_Eb_treble", "engine": "homr", "omr_ned": 0.1207, "omr_ed": 14, "gt_symbols": 65}
+{"id": "major_Eb_alto", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "major_Eb_tenor", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "major_Eb_bass", "engine": "homr", "error": "no output"}
+{"id": "major_E_treble", "engine": "homr", "omr_ned": 0.0893, "omr_ed": 10, "gt_symbols": 61}
+{"id": "major_E_alto", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "major_E_tenor", "engine": "homr", "omr_ned": 0.1698, "omr_ed": 18, "gt_symbols": 61}
+{"id": "major_E_bass", "engine": "homr", "error": "no output"}
+{"id": "major_F_treble", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "major_F_alto", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "major_F_tenor", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "major_F_bass", "engine": "homr", "error": "no output"}
+{"id": "major_F#_treble", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "major_F#_alto", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "major_F#_tenor", "engine": "homr", "omr_ned": 0.1774, "omr_ed": 22, "gt_symbols": 73}
+{"id": "major_F#_bass", "engine": "homr", "error": "no output"}
+{"id": "major_G_treble", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "major_G_alto", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "major_G_tenor", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "major_G_bass", "engine": "homr", "error": "no output"}
+{"id": "major_Ab_treble", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "major_Ab_alto", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "major_Ab_tenor", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "major_Ab_bass", "engine": "homr", "error": "no output"}
+{"id": "major_A_treble", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "major_A_alto", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "major_A_tenor", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "major_A_bass", "engine": "homr", "error": "no output"}
+{"id": "major_Bb_treble", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "major_Bb_alto", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "major_Bb_tenor", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "major_Bb_bass", "engine": "homr", "error": "no output"}
+{"id": "major_B_treble", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "major_B_alto", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "major_B_tenor", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "major_B_bass", "engine": "homr", "error": "no output"}
+{"id": "minor_C_treble", "engine": "homr", "omr_ned": 0.0796, "omr_ed": 9, "gt_symbols": 61}
+{"id": "minor_C_alto", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "minor_C_tenor", "engine": "homr", "omr_ned": 0.1509, "omr_ed": 16, "gt_symbols": 61}
+{"id": "minor_C_bass", "engine": "homr", "error": "no output"}
+{"id": "minor_Db_treble", "engine": "homr", "omr_ned": 0.1746, "omr_ed": 22, "gt_symbols": 73}
+{"id": "minor_Db_alto", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "minor_Db_tenor", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "minor_Db_bass", "engine": "homr", "error": "no output"}
+{"id": "minor_D_treble", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "minor_D_alto", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "minor_D_tenor", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "minor_D_bass", "engine": "homr", "error": "no output"}
+{"id": "minor_Eb_treble", "engine": "homr", "omr_ned": 0.1774, "omr_ed": 22, "gt_symbols": 73}
+{"id": "minor_Eb_alto", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "minor_Eb_tenor", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "minor_Eb_bass", "engine": "homr", "error": "no output"}
+{"id": "minor_E_treble", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "minor_E_alto", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "minor_E_tenor", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "minor_E_bass", "engine": "homr", "error": "no output"}
+{"id": "minor_F_treble", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "minor_F_alto", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "minor_F_tenor", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "minor_F_bass", "engine": "homr", "error": "no output"}
+{"id": "minor_F#_treble", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "minor_F#_alto", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "minor_F#_tenor", "engine": "homr", "omr_ned": 0.1207, "omr_ed": 14, "gt_symbols": 65}
+{"id": "minor_F#_bass", "engine": "homr", "error": "no output"}
+{"id": "minor_G_treble", "engine": "homr", "omr_ned": 0.0893, "omr_ed": 10, "gt_symbols": 61}
+{"id": "minor_G_alto", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "minor_G_tenor", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "minor_G_bass", "engine": "homr", "error": "no output"}
+{"id": "minor_Ab_treble", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "minor_Ab_alto", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "minor_Ab_tenor", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "minor_Ab_bass", "engine": "homr", "error": "no output"}
+{"id": "minor_A_treble", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "minor_A_alto", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "minor_A_tenor", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "minor_A_bass", "engine": "homr", "error": "no output"}
+{"id": "minor_Bb_treble", "engine": "homr", "omr_ned": 0.157, "omr_ed": 19, "gt_symbols": 69}
+{"id": "minor_Bb_alto", "engine": "homr", "omr_ned": 0.157, "omr_ed": 19, "gt_symbols": 69}
+{"id": "minor_Bb_tenor", "engine": "homr", "omr_ned": 0.157, "omr_ed": 19, "gt_symbols": 69}
+{"id": "minor_Bb_bass", "engine": "homr", "error": "no output"}
+{"id": "minor_B_treble", "engine": "homr", "omr_ned": 0.0556, "omr_ed": 6, "gt_symbols": 57}
+{"id": "minor_B_alto", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "minor_B_tenor", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "minor_B_bass", "engine": "homr", "error": "no output"}
+{"id": "dim_C_treble", "engine": "homr", "omr_ned": 0.1111, "omr_ed": 13, "gt_symbols": 65}
+{"id": "dim_C_alto", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "dim_C_tenor", "engine": "homr", "omr_ned": 0.1892, "omr_ed": 21, "gt_symbols": 65}
+{"id": "dim_C_bass", "engine": "homr", "error": "no output"}
+{"id": "dim_Db_treble", "engine": "homr", "omr_ned": 0.1746, "omr_ed": 22, "gt_symbols": 73}
+{"id": "dim_Db_alto", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "dim_Db_tenor", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "dim_Db_bass", "engine": "homr", "error": "no output"}
+{"id": "dim_D_treble", "engine": "homr", "omr_ned": 0.0545, "omr_ed": 6, "gt_symbols": 57}
+{"id": "dim_D_alto", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "dim_D_tenor", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "dim_D_bass", "engine": "homr", "error": "no output"}
+{"id": "dim_Eb_treble", "engine": "homr", "omr_ned": 0.1774, "omr_ed": 22, "gt_symbols": 73}
+{"id": "dim_Eb_alto", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "dim_Eb_tenor", "engine": "homr", "omr_ned": 0.2126, "omr_ed": 27, "gt_symbols": 73}
+{"id": "dim_Eb_bass", "engine": "homr", "error": "no output"}
+{"id": "dim_E_treble", "engine": "homr", "omr_ned": 0.0556, "omr_ed": 6, "gt_symbols": 57}
+{"id": "dim_E_alto", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "dim_E_tenor", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "dim_E_bass", "engine": "homr", "error": "no output"}
+{"id": "dim_F_treble", "engine": "homr", "omr_ned": 0.1186, "omr_ed": 14, "gt_symbols": 65}
+{"id": "dim_F_alto", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "dim_F_tenor", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "dim_F_bass", "engine": "homr", "error": "no output"}
+{"id": "dim_F#_treble", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "dim_F#_alto", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "dim_F#_tenor", "engine": "homr", "omr_ned": 0.1698, "omr_ed": 18, "gt_symbols": 61}
+{"id": "dim_F#_bass", "engine": "homr", "error": "no output"}
+{"id": "dim_G_treble", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "dim_G_alto", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "dim_G_tenor", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "dim_G_bass", "engine": "homr", "error": "no output"}
+{"id": "dim_Ab_treble", "engine": "homr", "omr_ned": 0.1746, "omr_ed": 22, "gt_symbols": 73}
+{"id": "dim_Ab_alto", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "dim_Ab_tenor", "engine": "homr", "omr_ned": 0.2605, "omr_ed": 31, "gt_symbols": 73}
+{"id": "dim_Ab_bass", "engine": "homr", "error": "no output"}
+{"id": "dim_A_treble", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "dim_A_alto", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "dim_A_tenor", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "dim_A_bass", "engine": "homr", "error": "no output"}
+{"id": "dim_Bb_treble", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "dim_Bb_alto", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "dim_Bb_tenor", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "dim_Bb_bass", "engine": "homr", "error": "no output"}
+{"id": "dim_B_treble", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "dim_B_alto", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "dim_B_tenor", "engine": "homr", "omr_ned": 0.0286, "omr_ed": 3, "gt_symbols": 53}
+{"id": "dim_B_bass", "engine": "homr", "error": "no output"}
+{"id": "aug_C_treble", "engine": "homr", "omr_ned": 0.0459, "omr_ed": 5, "gt_symbols": 57}
+{"id": "aug_C_alto", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "aug_C_tenor", "engine": "homr", "omr_ned": 0.2391, "omr_ed": 22, "gt_symbols": 57}
+{"id": "aug_C_bass", "engine": "homr", "error": "no output"}
+{"id": "aug_Db_treble", "engine": "homr", "omr_ned": 0.0877, "omr_ed": 10, "gt_symbols": 61}
+{"id": "aug_Db_alto", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "aug_Db_tenor", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "aug_Db_bass", "engine": "homr", "error": "no output"}
+{"id": "aug_D_treble", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "aug_D_alto", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "aug_D_tenor", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "aug_D_bass", "engine": "homr", "error": "no output"}
+{"id": "aug_Eb_treble", "engine": "homr", "omr_ned": 0.0893, "omr_ed": 10, "gt_symbols": 61}
+{"id": "aug_Eb_alto", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "aug_Eb_tenor", "engine": "homr", "omr_ned": 0.0893, "omr_ed": 10, "gt_symbols": 61}
+{"id": "aug_Eb_bass", "engine": "homr", "error": "no output"}
+{"id": "aug_E_treble", "engine": "homr", "omr_ned": 0.1207, "omr_ed": 14, "gt_symbols": 65}
+{"id": "aug_E_alto", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "aug_E_tenor", "engine": "homr", "omr_ned": 0.1597, "omr_ed": 19, "gt_symbols": 65}
+{"id": "aug_E_bass", "engine": "homr", "error": "no output"}
+{"id": "aug_F_treble", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "aug_F_alto", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "aug_F_tenor", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "aug_F_bass", "engine": "homr", "error": "no output"}
+{"id": "aug_F#_treble", "engine": "homr", "omr_ned": 0.1774, "omr_ed": 22, "gt_symbols": 73}
+{"id": "aug_F#_alto", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "aug_F#_tenor", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "aug_F#_bass", "engine": "homr", "error": "no output"}
+{"id": "aug_G_treble", "engine": "homr", "omr_ned": 0.0556, "omr_ed": 6, "gt_symbols": 57}
+{"id": "aug_G_alto", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "aug_G_tenor", "engine": "homr", "omr_ned": 0.0642, "omr_ed": 7, "gt_symbols": 57}
+{"id": "aug_G_bass", "engine": "homr", "error": "no output"}
+{"id": "aug_Ab_treble", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "aug_Ab_alto", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "aug_Ab_tenor", "engine": "homr", "omr_ned": 0.0973, "omr_ed": 11, "gt_symbols": 61}
+{"id": "aug_Ab_bass", "engine": "homr", "error": "no output"}
+{"id": "aug_A_treble", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "aug_A_alto", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "aug_A_tenor", "engine": "homr", "omr_ned": 0.2072, "omr_ed": 23, "gt_symbols": 65}
+{"id": "aug_A_bass", "engine": "homr", "error": "no output"}
+{"id": "aug_Bb_treble", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "aug_Bb_alto", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "aug_Bb_tenor", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "aug_Bb_bass", "engine": "homr", "error": "no output"}
+{"id": "aug_B_treble", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "aug_B_alto", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "aug_B_tenor", "engine": "homr", "omr_ned": 0.1282, "omr_ed": 15, "gt_symbols": 65}
+{"id": "aug_B_bass", "engine": "homr", "error": "no output"}
+{"id": "dom7_C_treble", "engine": "homr", "omr_ned": 0.0429, "omr_ed": 6, "gt_symbols": 73}
+{"id": "dom7_C_alto", "engine": "homr", "omr_ned": 0.0496, "omr_ed": 7, "gt_symbols": 73}
+{"id": "dom7_C_tenor", "engine": "homr", "omr_ned": 0.184, "omr_ed": 23, "gt_symbols": 73}
+{"id": "dom7_C_bass", "engine": "homr", "error": "no output"}
+{"id": "dom7_Db_treble", "engine": "homr", "omr_ned": 0.2162, "omr_ed": 32, "gt_symbols": 89}
+{"id": "dom7_Db_alto", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "dom7_Db_tenor", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "dom7_Db_bass", "engine": "homr", "error": "no output"}
+{"id": "dom7_D_treble", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "dom7_D_alto", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "dom7_D_tenor", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "dom7_D_bass", "engine": "homr", "error": "no output"}
+{"id": "dom7_Eb_treble", "engine": "homr", "omr_ned": 0.1392, "omr_ed": 22, "gt_symbols": 89}
+{"id": "dom7_Eb_alto", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "dom7_Eb_tenor", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "dom7_Eb_bass", "engine": "homr", "error": "no output"}
+{"id": "dom7_E_treble", "engine": "homr", "omr_ned": 0.0694, "omr_ed": 10, "gt_symbols": 77}
+{"id": "dom7_E_alto", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "dom7_E_tenor", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "dom7_E_bass", "engine": "homr", "error": "no output"}
+{"id": "dom7_F_treble", "engine": "homr", "omr_ned": 0.0429, "omr_ed": 6, "gt_symbols": 73}
+{"id": "dom7_F_alto", "engine": "homr", "omr_ned": 0.0496, "omr_ed": 7, "gt_symbols": 73}
+{"id": "dom7_F_tenor", "engine": "homr", "omr_ned": 0.1278, "omr_ed": 17, "gt_symbols": 73}
+{"id": "dom7_F_bass", "engine": "homr", "error": "no output"}
+{"id": "dom7_F#_treble", "engine": "homr", "omr_ned": 0.1625, "omr_ed": 26, "gt_symbols": 93}
+{"id": "dom7_F#_alto", "engine": "homr", "omr_ned": 0.1677, "omr_ed": 27, "gt_symbols": 93}
+{"id": "dom7_F#_tenor", "engine": "homr", "omr_ned": 0.2368, "omr_ed": 36, "gt_symbols": 93}
+{"id": "dom7_F#_bass", "engine": "homr", "error": "no output"}
+{"id": "dom7_G_treble", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "dom7_G_alto", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "dom7_G_tenor", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "dom7_G_bass", "engine": "homr", "error": "no output"}
+{"id": "dom7_Ab_treble", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "dom7_Ab_alto", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "dom7_Ab_tenor", "engine": "homr", "omr_ned": 0.2857, "omr_ed": 40, "gt_symbols": 89}
+{"id": "dom7_Ab_bass", "engine": "homr", "error": "no output"}
+{"id": "dom7_A_treble", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "dom7_A_alto", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "dom7_A_tenor", "engine": "homr", "omr_ned": 0.1642, "omr_ed": 22, "gt_symbols": 77}
+{"id": "dom7_A_bass", "engine": "homr", "error": "no output"}
+{"id": "dom7_Bb_treble", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "dom7_Bb_alto", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "dom7_Bb_tenor", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "dom7_Bb_bass", "engine": "homr", "error": "no output"}
+{"id": "dom7_B_treble", "engine": "homr", "omr_ned": 0.1242, "omr_ed": 19, "gt_symbols": 85}
+{"id": "dom7_B_alto", "engine": "homr", "omr_ned": 0.1242, "omr_ed": 19, "gt_symbols": 85}
+{"id": "dom7_B_tenor", "engine": "homr", "omr_ned": 0.1184, "omr_ed": 18, "gt_symbols": 85}
+{"id": "dom7_B_bass", "engine": "homr", "error": "no output"}
+{"id": "maj7_C_treble", "engine": "homr", "omr_ned": 0.0147, "omr_ed": 2, "gt_symbols": 69}
+{"id": "maj7_C_alto", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "maj7_C_tenor", "engine": "homr", "omr_ned": 0.157, "omr_ed": 19, "gt_symbols": 69}
+{"id": "maj7_C_bass", "engine": "homr", "error": "no output"}
+{"id": "maj7_Db_treble", "engine": "homr", "omr_ned": 0.1169, "omr_ed": 18, "gt_symbols": 85}
+{"id": "maj7_Db_alto", "engine": "homr", "omr_ned": 0.1242, "omr_ed": 19, "gt_symbols": 85}
+{"id": "maj7_Db_tenor", "engine": "homr", "omr_ned": 0.1242, "omr_ed": 19, "gt_symbols": 85}
+{"id": "maj7_Db_bass", "engine": "homr", "error": "no output"}
+{"id": "maj7_D_treble", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "maj7_D_alto", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "maj7_D_tenor", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "maj7_D_bass", "engine": "homr", "error": "no output"}
+{"id": "maj7_Eb_treble", "engine": "homr", "omr_ned": 0.1242, "omr_ed": 19, "gt_symbols": 85}
+{"id": "maj7_Eb_alto", "engine": "homr", "omr_ned": 0.1242, "omr_ed": 19, "gt_symbols": 85}
+{"id": "maj7_Eb_tenor", "engine": "homr", "omr_ned": 0.1242, "omr_ed": 19, "gt_symbols": 85}
+{"id": "maj7_Eb_bass", "engine": "homr", "error": "no output"}
+{"id": "maj7_E_treble", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "maj7_E_alto", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "maj7_E_tenor", "engine": "homr", "omr_ned": 0.4516, "omr_ed": 56, "gt_symbols": 81}
+{"id": "maj7_E_bass", "engine": "homr", "error": "no output"}
+{"id": "maj7_F_treble", "engine": "homr", "omr_ned": 0.0147, "omr_ed": 2, "gt_symbols": 69}
+{"id": "maj7_F_alto", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "maj7_F_tenor", "engine": "homr", "omr_ned": 0.1008, "omr_ed": 13, "gt_symbols": 69}
+{"id": "maj7_F_bass", "engine": "homr", "error": "no output"}
+{"id": "maj7_F#_treble", "engine": "homr", "omr_ned": 0.1829, "omr_ed": 30, "gt_symbols": 97}
+{"id": "maj7_F#_alto", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "maj7_F#_tenor", "engine": "homr", "omr_ned": 0.2564, "omr_ed": 40, "gt_symbols": 97}
+{"id": "maj7_F#_bass", "engine": "homr", "error": "no output"}
+{"id": "maj7_G_treble", "engine": "homr", "omr_ned": 0.0496, "omr_ed": 7, "gt_symbols": 73}
+{"id": "maj7_G_alto", "engine": "homr", "omr_ned": 0.0496, "omr_ed": 7, "gt_symbols": 73}
+{"id": "maj7_G_tenor", "engine": "homr", "omr_ned": 0.0496, "omr_ed": 7, "gt_symbols": 73}
+{"id": "maj7_G_bass", "engine": "homr", "error": "no output"}
+{"id": "maj7_Ab_treble", "engine": "homr", "omr_ned": 0.1242, "omr_ed": 19, "gt_symbols": 85}
+{"id": "maj7_Ab_alto", "engine": "homr", "omr_ned": 0.1242, "omr_ed": 19, "gt_symbols": 85}
+{"id": "maj7_Ab_tenor", "engine": "homr", "omr_ned": 0.1944, "omr_ed": 28, "gt_symbols": 85}
+{"id": "maj7_Ab_bass", "engine": "homr", "error": "no output"}
+{"id": "maj7_A_treble", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "maj7_A_alto", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "maj7_A_tenor", "engine": "homr", "omr_ned": 0.1714, "omr_ed": 24, "gt_symbols": 81}
+{"id": "maj7_A_bass", "engine": "homr", "error": "no output"}
+{"id": "maj7_Bb_treble", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "maj7_Bb_alto", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "maj7_Bb_tenor", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "maj7_Bb_bass", "engine": "homr", "error": "no output"}
+{"id": "maj7_B_treble", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "maj7_B_alto", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "maj7_B_tenor", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "maj7_B_bass", "engine": "homr", "error": "no output"}
+{"id": "min7_C_treble", "engine": "homr", "omr_ned": 0.0872, "omr_ed": 13, "gt_symbols": 81}
+{"id": "min7_C_alto", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "min7_C_tenor", "engine": "homr", "omr_ned": 0.2331, "omr_ed": 31, "gt_symbols": 81}
+{"id": "min7_C_bass", "engine": "homr", "error": "no output"}
+{"id": "min7_Db_treble", "engine": "homr", "omr_ned": 0.1807, "omr_ed": 30, "gt_symbols": 97}
+{"id": "min7_Db_alto", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "min7_Db_tenor", "engine": "homr", "omr_ned": 0.3203, "omr_ed": 49, "gt_symbols": 97}
+{"id": "min7_Db_bass", "engine": "homr", "error": "no output"}
+{"id": "min7_D_treble", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "min7_D_alto", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "min7_D_tenor", "engine": "homr", "omr_ned": 0.0526, "omr_ed": 7, "gt_symbols": 69}
+{"id": "min7_D_bass", "engine": "homr", "error": "no output"}
+{"id": "min7_Eb_treble", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "min7_Eb_alto", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "min7_Eb_tenor", "engine": "homr", "omr_ned": 0.4815, "omr_ed": 65, "gt_symbols": 97}
+{"id": "min7_Eb_bass", "engine": "homr", "error": "no output"}
+{"id": "min7_E_treble", "engine": "homr", "omr_ned": 0.0147, "omr_ed": 2, "gt_symbols": 69}
+{"id": "min7_E_alto", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "min7_E_tenor", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "min7_E_bass", "engine": "homr", "error": "no output"}
+{"id": "min7_F_treble", "engine": "homr", "omr_ned": 0.4138, "omr_ed": 48, "gt_symbols": 81}
+{"id": "min7_F_alto", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "min7_F_tenor", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "min7_F_bass", "engine": "homr", "error": "no output"}
+{"id": "min7_F#_treble", "engine": "homr", "omr_ned": 0.1944, "omr_ed": 28, "gt_symbols": 85}
+{"id": "min7_F#_alto", "engine": "homr", "omr_ned": 0.1242, "omr_ed": 19, "gt_symbols": 85}
+{"id": "min7_F#_tenor", "engine": "homr", "omr_ned": 0.1242, "omr_ed": 19, "gt_symbols": 85}
+{"id": "min7_F#_bass", "engine": "homr", "error": "no output"}
+{"id": "min7_G_treble", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "min7_G_alto", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "min7_G_tenor", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "min7_G_bass", "engine": "homr", "error": "no output"}
+{"id": "min7_Ab_treble", "engine": "homr", "omr_ned": 0.1807, "omr_ed": 30, "gt_symbols": 97}
+{"id": "min7_Ab_alto", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "min7_Ab_tenor", "engine": "homr", "omr_ned": 0.2564, "omr_ed": 40, "gt_symbols": 97}
+{"id": "min7_Ab_bass", "engine": "homr", "error": "no output"}
+{"id": "min7_A_treble", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "min7_A_alto", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "min7_A_tenor", "engine": "homr", "omr_ned": 0.1111, "omr_ed": 14, "gt_symbols": 69}
+{"id": "min7_A_bass", "engine": "homr", "error": "no output"}
+{"id": "min7_Bb_treble", "engine": "homr", "omr_ned": 0.141, "omr_ed": 22, "gt_symbols": 89}
+{"id": "min7_Bb_alto", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "min7_Bb_tenor", "engine": "homr", "omr_ned": 0.141, "omr_ed": 22, "gt_symbols": 89}
+{"id": "min7_Bb_bass", "engine": "homr", "error": "no output"}
+{"id": "min7_B_treble", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "min7_B_alto", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "min7_B_tenor", "engine": "homr", "omr_ned": 0.1471, "omr_ed": 20, "gt_symbols": 77}
+{"id": "min7_B_bass", "engine": "homr", "error": "no output"}
+{"id": "halfdim7_C_treble", "engine": "homr", "omr_ned": 0.141, "omr_ed": 22, "gt_symbols": 89}
+{"id": "halfdim7_C_alto", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "halfdim7_C_tenor", "engine": "homr", "omr_ned": 0.2766, "omr_ed": 39, "gt_symbols": 89}
+{"id": "halfdim7_C_bass", "engine": "homr", "error": "no output"}
+{"id": "halfdim7_Db_treble", "engine": "homr", "omr_ned": 0.6176, "omr_ed": 84, "gt_symbols": 97}
+{"id": "halfdim7_Db_alto", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "halfdim7_Db_tenor", "engine": "homr", "omr_ned": 0.3108, "omr_ed": 46, "gt_symbols": 97}
+{"id": "halfdim7_Db_bass", "engine": "homr", "error": "no output"}
+{"id": "halfdim7_D_treble", "engine": "homr", "omr_ned": 0.0685, "omr_ed": 10, "gt_symbols": 77}
+{"id": "halfdim7_D_alto", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "halfdim7_D_tenor", "engine": "homr", "omr_ned": 0.0909, "omr_ed": 13, "gt_symbols": 77}
+{"id": "halfdim7_D_bass", "engine": "homr", "error": "no output"}
+{"id": "halfdim7_Eb_treble", "engine": "homr", "omr_ned": 0.1829, "omr_ed": 30, "gt_symbols": 97}
+{"id": "halfdim7_Eb_alto", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "halfdim7_Eb_tenor", "engine": "homr", "omr_ned": 0.2564, "omr_ed": 40, "gt_symbols": 97}
+{"id": "halfdim7_Eb_bass", "engine": "homr", "error": "no output"}
+{"id": "halfdim7_E_treble", "engine": "homr", "omr_ned": 0.0694, "omr_ed": 10, "gt_symbols": 77}
+{"id": "halfdim7_E_alto", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "halfdim7_E_tenor", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "halfdim7_E_bass", "engine": "homr", "error": "no output"}
+{"id": "halfdim7_F_treble", "engine": "homr", "omr_ned": 0.141, "omr_ed": 22, "gt_symbols": 89}
+{"id": "halfdim7_F_alto", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "halfdim7_F_tenor", "engine": "homr", "omr_ned": 0.1572, "omr_ed": 25, "gt_symbols": 89}
+{"id": "halfdim7_F_bass", "engine": "homr", "error": "no output"}
+{"id": "halfdim7_F#_treble", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "halfdim7_F#_alto", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "halfdim7_F#_tenor", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "halfdim7_F#_bass", "engine": "homr", "error": "no output"}
+{"id": "halfdim7_G_treble", "engine": "homr", "omr_ned": 0.1944, "omr_ed": 28, "gt_symbols": 85}
+{"id": "halfdim7_G_alto", "engine": "homr", "omr_ned": 0.1242, "omr_ed": 19, "gt_symbols": 85}
+{"id": "halfdim7_G_tenor", "engine": "homr", "omr_ned": 0.1242, "omr_ed": 19, "gt_symbols": 85}
+{"id": "halfdim7_G_bass", "engine": "homr", "error": "no output"}
+{"id": "halfdim7_Ab_treble", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "halfdim7_Ab_alto", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "halfdim7_Ab_tenor", "engine": "homr", "omr_ned": 0.2564, "omr_ed": 40, "gt_symbols": 97}
+{"id": "halfdim7_Ab_bass", "engine": "homr", "error": "no output"}
+{"id": "halfdim7_A_treble", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "halfdim7_A_alto", "engine": "homr", "omr_ned": 0.0759, "omr_ed": 11, "gt_symbols": 77}
+{"id": "halfdim7_A_tenor", "engine": "homr", "omr_ned": 0.1471, "omr_ed": 20, "gt_symbols": 77}
+{"id": "halfdim7_A_bass", "engine": "homr", "error": "no output"}
+{"id": "halfdim7_Bb_treble", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "halfdim7_Bb_alto", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "halfdim7_Bb_tenor", "engine": "homr", "omr_ned": 0.3067, "omr_ed": 46, "gt_symbols": 97}
+{"id": "halfdim7_Bb_bass", "engine": "homr", "error": "no output"}
+{"id": "halfdim7_B_treble", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "halfdim7_B_alto", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "halfdim7_B_tenor", "engine": "homr", "omr_ned": 0.0219, "omr_ed": 3, "gt_symbols": 69}
+{"id": "halfdim7_B_bass", "engine": "homr", "error": "no output"}
+{"id": "fullydim7_C_treble", "engine": "homr", "omr_ned": 0.141, "omr_ed": 22, "gt_symbols": 89}
+{"id": "fullydim7_C_alto", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "fullydim7_C_tenor", "engine": "homr", "omr_ned": 0.2766, "omr_ed": 39, "gt_symbols": 89}
+{"id": "fullydim7_C_bass", "engine": "homr", "error": "no output"}
+{"id": "fullydim7_Db_treble", "engine": "homr", "omr_ned": 0.1807, "omr_ed": 30, "gt_symbols": 97}
+{"id": "fullydim7_Db_alto", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "fullydim7_Db_tenor", "engine": "homr", "omr_ned": 0.298, "omr_ed": 45, "gt_symbols": 97}
+{"id": "fullydim7_Db_bass", "engine": "homr", "error": "no output"}
+{"id": "fullydim7_D_treble", "engine": "homr", "omr_ned": 0.0933, "omr_ed": 14, "gt_symbols": 81}
+{"id": "fullydim7_D_alto", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "fullydim7_D_tenor", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "fullydim7_D_bass", "engine": "homr", "error": "no output"}
+{"id": "fullydim7_Eb_treble", "engine": "homr", "omr_ned": 0.1829, "omr_ed": 30, "gt_symbols": 97}
+{"id": "fullydim7_Eb_alto", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "fullydim7_Eb_tenor", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "fullydim7_Eb_bass", "engine": "homr", "error": "no output"}
+{"id": "fullydim7_E_treble", "engine": "homr", "omr_ned": 0.0946, "omr_ed": 14, "gt_symbols": 81}
+{"id": "fullydim7_E_alto", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "fullydim7_E_tenor", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "fullydim7_E_bass", "engine": "homr", "error": "no output"}
+{"id": "fullydim7_F_treble", "engine": "homr", "omr_ned": 0.1338, "omr_ed": 21, "gt_symbols": 89}
+{"id": "fullydim7_F_alto", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "fullydim7_F_tenor", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "fullydim7_F_bass", "engine": "homr", "error": "no output"}
+{"id": "fullydim7_F#_treble", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "fullydim7_F#_alto", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "fullydim7_F#_tenor", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "fullydim7_F#_bass", "engine": "homr", "error": "no output"}
+{"id": "fullydim7_G_treble", "engine": "homr", "omr_ned": 0.141, "omr_ed": 22, "gt_symbols": 89}
+{"id": "fullydim7_G_alto", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "fullydim7_G_tenor", "engine": "homr", "omr_ned": 0.1465, "omr_ed": 23, "gt_symbols": 89}
+{"id": "fullydim7_G_bass", "engine": "homr", "error": "no output"}
+{"id": "fullydim7_Ab_treble", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "fullydim7_Ab_alto", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "fullydim7_Ab_tenor", "engine": "homr", "omr_ned": 0.2564, "omr_ed": 40, "gt_symbols": 97}
+{"id": "fullydim7_Ab_bass", "engine": "homr", "error": "no output"}
+{"id": "fullydim7_A_treble", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "fullydim7_A_alto", "engine": "homr", "omr_ned": 0.1007, "omr_ed": 15, "gt_symbols": 81}
+{"id": "fullydim7_A_tenor", "engine": "homr", "omr_ned": 0.1714, "omr_ed": 24, "gt_symbols": 81}
+{"id": "fullydim7_A_bass", "engine": "homr", "error": "no output"}
+{"id": "fullydim7_Bb_treble", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "fullydim7_Bb_alto", "engine": "homr", "omr_ned": 0.1879, "omr_ed": 31, "gt_symbols": 97}
+{"id": "fullydim7_Bb_tenor", "engine": "homr", "omr_ned": 0.2564, "omr_ed": 40, "gt_symbols": 97}
+{"id": "fullydim7_Bb_bass", "engine": "homr", "error": "no output"}
+{"id": "fullydim7_B_treble", "engine": "homr", "omr_ned": 0.0496, "omr_ed": 7, "gt_symbols": 73}
+{"id": "fullydim7_B_alto", "engine": "homr", "omr_ned": 0.0496, "omr_ed": 7, "gt_symbols": 73}
+{"id": "fullydim7_B_tenor", "engine": "homr", "omr_ned": 0.0496, "omr_ed": 7, "gt_symbols": 73}
+{"id": "fullydim7_B_bass", "engine": "homr", "error": "no output"}

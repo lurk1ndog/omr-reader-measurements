@@ -6,10 +6,10 @@ Measurements of optical music recognition (OMR) systems, used as their authors r
 
 | | When | Pages | Ruler | Readers |
 |---|---|---|---|---|
-| **Part 1** | June 2026 | Synthetic pages that vary one difficulty at a time, plus 685 real scanned pages from the Sheet Music Benchmark | Note accuracy, symbol recall, OMR-NED | Audiveris, LEGATO, Transcoda, partial Claude |
+| **Part 1** | June 2026 | Synthetic pages that vary one difficulty at a time, plus 685 real scanned pages from the Sheet Music Benchmark | Note accuracy, symbol recall, OMR-NED | Audiveris, LEGATO, Transcoda, partial Claude. Added in December: homr, copista, LEGATO 2 |
 | **Part 2** | October to December 2026 | Bach, rendered under eight image conditions, plus real scans of four editions | The exact list of corrections that turns a read into the answer key | homr, copista, LEGATO 2, Audiveris, Zeus, Transcoda, SMT++ |
 
-**The two parts cannot be compared with each other.** The pages differ, the rulers differ, and no reader added in Part 2 was run on Part 1's pages. None of the models here were trained for this work; every one is someone else's, run as published.
+**The two parts cannot be compared with each other.** The pages differ and the rulers differ. In December, homr, copista and LEGATO 2 were also run on Part 1's pages; those rows are in `june-2026/december-2026-update.md`. None of the models here were trained for this work; every one is someone else's, run as published.
 
 ## The question
 
@@ -129,7 +129,7 @@ The real-edition scans are not redistributed. They are on IMSLP as items 70851 (
 
 `june-2026/findings-report-2026-06.md` is the report as written in June 2026. Its question was narrower: which kinds of notation each reader fails on, found by building synthetic pages that vary one thing at a time (pitch range, rhythm, intervals, chords, polyphony, articulations, dynamics, ornaments, layout), then checking the picture against 685 real scanned pages.
 
-Its numbers are June's and have not been rerun. The corpora, the scripts and the score files behind them were added in December 2026 under `june-2026/data/`; start with the README there. The page images are attached to the GitHub release as zips, and the readers' raw outputs are not included.
+Its numbers are June's and have not been rerun. In December four more readers were scored on the same pages with the same scripts; those rows are in `june-2026/december-2026-update.md`. The corpora, the scripts and the score files behind them were added in December 2026 under `june-2026/data/`; start with the README there. The page images are attached to the GitHub release as zips, and the readers' raw outputs are not included.
 
 ## Licence
 

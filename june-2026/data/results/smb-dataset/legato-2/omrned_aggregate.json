@@ -1,0 +1,8 @@
+{
+  "engine": "legato2",
+  "tag": "smb",
+  "n": 685,
+  "n_scored": 660,
+  "n_errors": 25,
+  "mean_omr_ned": 0.4394
+}

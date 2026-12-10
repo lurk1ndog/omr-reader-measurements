@@ -2,7 +2,7 @@
 
 Scott Thompson. Added December 2026.
 
-This folder holds what stands behind the June 2026 report (`../findings-report-2026-06.md`): the synthetic pages it used, the scripts that made and scored them, and the score files the report's tables were read from. Nothing here has been rerun or changed since June, apart from removing local machine paths and working notes.
+This folder holds what stands behind the June 2026 report (`../findings-report-2026-06.md`): the synthetic pages it used, the scripts that made and scored them, and the score files the report's tables were read from. Nothing from June has been rerun or changed, apart from removing local machine paths and working notes. In December 2026 four more readers were scored on the same pages with the same scripts; their score files sit beside June's and the tables are in `../december-2026-update.md`.
 
 ## What is mine and what is not
 
@@ -53,7 +53,7 @@ Things to know before running it:
 
 ## The score files
 
-`results/<corpus>/<reader>/` holds June's score files. The raw reader outputs are not included.
+`results/<corpus>/<reader>/` holds June's score files, and the December ones in the folders `homr`, `copista-28m`, `copista-2m` and `legato-2`. The raw reader outputs are not included.
 
 - `results.jsonl` and `aggregate.json`: note accuracy, one line per pair and the summary.
 - `dyad_results.jsonl` and `dyad_aggregate.json`: the chord scorer (chord axes only).
@@ -65,7 +65,7 @@ How the folders map to the report's columns:
 - **Transcoda** in the report is the `transcoda_beam3` folder (beam 3, the setting its authors report). The `transcoda` folder is an earlier greedy run, kept for the record.
 - **Rhythm:** the report's Audiveris and LEGATO figures are the `audiveris-divfix` and `legato-dotpatch` folders. Both fix a fault in my own conversion step, not in the reader; the report explains each. The unpatched runs are in `audiveris` and `legato`.
 - **Claude** has score files only for pitch and rhythm, as the report says.
-- **`results/smb-dataset`** holds my OMR-NED scores for the three readers on the SMB-dataset pages. Pages show as errors when the reader returned nothing usable, and thirteen of the 685 pages have no usable answer key at all; the report gives the counts.
+- **`results/smb-dataset`** holds my OMR-NED scores for June's three readers and December's four on the SMB-dataset pages. Pages show as errors when the reader returned nothing usable, and thirteen of the 685 pages have no usable answer key at all; the report gives the counts.
 
 Where a reader returned nothing for a pair, the per-pair file records it. Some `aggregate.json` files count only the pairs that produced output, so their `n` can be smaller than the corpus; the report states which figures include failures and which do not.
 

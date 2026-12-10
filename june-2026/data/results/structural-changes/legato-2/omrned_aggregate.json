@@ -1,0 +1,8 @@
+{
+  "engine": "legato2",
+  "tag": "structchange-v0",
+  "n": 120,
+  "n_scored": 115,
+  "n_errors": 5,
+  "mean_omr_ned": 0.0324
+}

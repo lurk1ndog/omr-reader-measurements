@@ -1,0 +1,33 @@
+{
+  "engine": "homr",
+  "n": 28,
+  "per_symbol_recall": {
+    "Staccato": {
+      "gt": 56,
+      "matched": 56,
+      "recall": 1.0,
+      "spurious": 0
+    },
+    "Accent": {
+      "gt": 56,
+      "matched": 56,
+      "recall": 1.0,
+      "spurious": 0
+    },
+    "Tenuto": {
+      "gt": 56,
+      "matched": 56,
+      "recall": 1.0,
+      "spurious": 0
+    },
+    "StrongAccent": {
+      "gt": 56,
+      "matched": 0,
+      "recall": 0.0,
+      "spurious": 0
+    }
+  },
+  "stream_recall": null,
+  "stream_gt": 0,
+  "stream_matched": 0
+}

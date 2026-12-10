@@ -1,0 +1,8 @@
+{
+  "engine": "homr",
+  "tag": "interval-scale-v0",
+  "n": 2880,
+  "n_scored": 2760,
+  "n_errors": 120,
+  "mean_omr_ned": 0.1541
+}

@@ -1,0 +1,144 @@
+{"id": "layout_C_treble_mps1", "engine": "legato2", "omr_ned": 0.2982, "omr_ed": 17, "gt_symbols": 37}
+{"id": "layout_C_treble_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_C_treble_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_C_alto_mps1", "engine": "legato2", "omr_ned": 0.7647, "omr_ed": 65, "gt_symbols": 37}
+{"id": "layout_C_alto_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_C_alto_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_C_tenor_mps1", "engine": "legato2", "omr_ned": 0.8588, "omr_ed": 73, "gt_symbols": 37}
+{"id": "layout_C_tenor_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_C_tenor_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_C_bass_mps1", "engine": "legato2", "omr_ned": 0.5102, "omr_ed": 25, "gt_symbols": 37}
+{"id": "layout_C_bass_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_C_bass_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_Db_treble_mps1", "engine": "legato2", "omr_ned": 0.2812, "omr_ed": 18, "gt_symbols": 41}
+{"id": "layout_Db_treble_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 41}
+{"id": "layout_Db_treble_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 41}
+{"id": "layout_Db_alto_mps1", "engine": "legato2", "omr_ned": 0.8347, "omr_ed": 101, "gt_symbols": 41}
+{"id": "layout_Db_alto_mps2", "engine": "legato2", "omr_ned": 0.025, "omr_ed": 2, "gt_symbols": 41}
+{"id": "layout_Db_alto_mps4", "engine": "legato2", "omr_ned": 0.0123, "omr_ed": 1, "gt_symbols": 41}
+{"id": "layout_Db_tenor_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_Db_tenor_mps2", "engine": "legato2", "omr_ned": 0.025, "omr_ed": 2, "gt_symbols": 41}
+{"id": "layout_Db_tenor_mps4", "engine": "legato2", "omr_ned": 0.0123, "omr_ed": 1, "gt_symbols": 41}
+{"id": "layout_Db_bass_mps1", "engine": "legato2", "omr_ned": 0.6952, "omr_ed": 73, "gt_symbols": 41}
+{"id": "layout_Db_bass_mps2", "engine": "legato2", "omr_ned": 0.038, "omr_ed": 3, "gt_symbols": 41}
+{"id": "layout_Db_bass_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 41}
+{"id": "layout_D_treble_mps1", "engine": "legato2", "omr_ned": 0.2881, "omr_ed": 17, "gt_symbols": 38}
+{"id": "layout_D_treble_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_D_treble_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_D_alto_mps1", "engine": "legato2", "omr_ned": 0.8, "omr_ed": 72, "gt_symbols": 38}
+{"id": "layout_D_alto_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_D_alto_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_D_tenor_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_D_tenor_mps2", "engine": "legato2", "omr_ned": 0.0133, "omr_ed": 1, "gt_symbols": 38}
+{"id": "layout_D_tenor_mps4", "engine": "legato2", "error": "no output"}
+{"id": "layout_D_bass_mps1", "engine": "legato2", "omr_ned": 0.7111, "omr_ed": 64, "gt_symbols": 38}
+{"id": "layout_D_bass_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_D_bass_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_Eb_treble_mps1", "engine": "legato2", "omr_ned": 0.2787, "omr_ed": 17, "gt_symbols": 39}
+{"id": "layout_Eb_treble_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 39}
+{"id": "layout_Eb_treble_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 39}
+{"id": "layout_Eb_alto_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_Eb_alto_mps2", "engine": "legato2", "omr_ned": 0.013, "omr_ed": 1, "gt_symbols": 39}
+{"id": "layout_Eb_alto_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 39}
+{"id": "layout_Eb_tenor_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_Eb_tenor_mps2", "engine": "legato2", "omr_ned": 0.013, "omr_ed": 1, "gt_symbols": 39}
+{"id": "layout_Eb_tenor_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 39}
+{"id": "layout_Eb_bass_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_Eb_bass_mps2", "engine": "legato2", "omr_ned": 0.013, "omr_ed": 1, "gt_symbols": 39}
+{"id": "layout_Eb_bass_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 39}
+{"id": "layout_E_treble_mps1", "engine": "legato2", "omr_ned": 0.7582, "omr_ed": 69, "gt_symbols": 40}
+{"id": "layout_E_treble_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 40}
+{"id": "layout_E_treble_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 40}
+{"id": "layout_E_alto_mps1", "engine": "legato2", "omr_ned": 0.8435, "omr_ed": 97, "gt_symbols": 40}
+{"id": "layout_E_alto_mps2", "engine": "legato2", "omr_ned": 0.0244, "omr_ed": 2, "gt_symbols": 40}
+{"id": "layout_E_alto_mps4", "engine": "legato2", "omr_ned": 0.0256, "omr_ed": 2, "gt_symbols": 40}
+{"id": "layout_E_tenor_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_E_tenor_mps2", "engine": "legato2", "omr_ned": 0.0256, "omr_ed": 2, "gt_symbols": 40}
+{"id": "layout_E_tenor_mps4", "engine": "legato2", "error": "no output"}
+{"id": "layout_E_bass_mps1", "engine": "legato2", "omr_ned": 0.3115, "omr_ed": 19, "gt_symbols": 40}
+{"id": "layout_E_bass_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 40}
+{"id": "layout_E_bass_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 40}
+{"id": "layout_F_treble_mps1", "engine": "legato2", "omr_ned": 0.6712, "omr_ed": 49, "gt_symbols": 37}
+{"id": "layout_F_treble_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_F_treble_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_F_alto_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_F_alto_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_F_alto_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_F_tenor_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_F_tenor_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_F_tenor_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_F_bass_mps1", "engine": "legato2", "omr_ned": 0.7176, "omr_ed": 61, "gt_symbols": 37}
+{"id": "layout_F_bass_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_F_bass_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_F#_treble_mps1", "engine": "legato2", "omr_ned": 0.1507, "omr_ed": 11, "gt_symbols": 42}
+{"id": "layout_F#_treble_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 42}
+{"id": "layout_F#_treble_mps4", "engine": "legato2", "omr_ned": 0.037, "omr_ed": 3, "gt_symbols": 42}
+{"id": "layout_F#_alto_mps1", "engine": "legato2", "omr_ned": 0.8472, "omr_ed": 122, "gt_symbols": 42}
+{"id": "layout_F#_alto_mps2", "engine": "legato2", "omr_ned": 0.012, "omr_ed": 1, "gt_symbols": 42}
+{"id": "layout_F#_alto_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 42}
+{"id": "layout_F#_tenor_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_F#_tenor_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 42}
+{"id": "layout_F#_tenor_mps4", "engine": "legato2", "omr_ned": 0.037, "omr_ed": 3, "gt_symbols": 42}
+{"id": "layout_F#_bass_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_F#_bass_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 42}
+{"id": "layout_F#_bass_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 42}
+{"id": "layout_G_treble_mps1", "engine": "legato2", "omr_ned": 0.2982, "omr_ed": 17, "gt_symbols": 37}
+{"id": "layout_G_treble_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_G_treble_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_G_alto_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_G_alto_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_G_alto_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_G_tenor_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_G_tenor_mps2", "engine": "legato2", "omr_ned": 0.027, "omr_ed": 2, "gt_symbols": 37}
+{"id": "layout_G_tenor_mps4", "engine": "legato2", "omr_ned": 0.027, "omr_ed": 2, "gt_symbols": 37}
+{"id": "layout_G_bass_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_G_bass_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_G_bass_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "layout_Ab_treble_mps1", "engine": "legato2", "omr_ned": 0.6471, "omr_ed": 55, "gt_symbols": 40}
+{"id": "layout_Ab_treble_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 40}
+{"id": "layout_Ab_treble_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 40}
+{"id": "layout_Ab_alto_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_Ab_alto_mps2", "engine": "legato2", "omr_ned": 0.0256, "omr_ed": 2, "gt_symbols": 40}
+{"id": "layout_Ab_alto_mps4", "engine": "legato2", "omr_ned": 0.0256, "omr_ed": 2, "gt_symbols": 40}
+{"id": "layout_Ab_tenor_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_Ab_tenor_mps2", "engine": "legato2", "omr_ned": 0.0256, "omr_ed": 2, "gt_symbols": 40}
+{"id": "layout_Ab_tenor_mps4", "engine": "legato2", "omr_ned": 0.0256, "omr_ed": 2, "gt_symbols": 40}
+{"id": "layout_Ab_bass_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_Ab_bass_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 40}
+{"id": "layout_Ab_bass_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 40}
+{"id": "layout_A_treble_mps1", "engine": "legato2", "omr_ned": 0.6543, "omr_ed": 53, "gt_symbols": 39}
+{"id": "layout_A_treble_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 39}
+{"id": "layout_A_treble_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 39}
+{"id": "layout_A_alto_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_A_alto_mps2", "engine": "legato2", "omr_ned": 0.013, "omr_ed": 1, "gt_symbols": 39}
+{"id": "layout_A_alto_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 39}
+{"id": "layout_A_tenor_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_A_tenor_mps2", "engine": "legato2", "omr_ned": 0.013, "omr_ed": 1, "gt_symbols": 39}
+{"id": "layout_A_tenor_mps4", "engine": "legato2", "omr_ned": 0.013, "omr_ed": 1, "gt_symbols": 39}
+{"id": "layout_A_bass_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_A_bass_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 39}
+{"id": "layout_A_bass_mps4", "engine": "legato2", "error": "no output"}
+{"id": "layout_Bb_treble_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_Bb_treble_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_Bb_treble_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_Bb_alto_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_Bb_alto_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_Bb_alto_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_Bb_tenor_mps1", "engine": "legato2", "omr_ned": 0.6562, "omr_ed": 42, "gt_symbols": 38}
+{"id": "layout_Bb_tenor_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_Bb_tenor_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_Bb_bass_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_Bb_bass_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_Bb_bass_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 38}
+{"id": "layout_B_treble_mps1", "engine": "legato2", "omr_ned": 0.1622, "omr_ed": 12, "gt_symbols": 41}
+{"id": "layout_B_treble_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 41}
+{"id": "layout_B_treble_mps4", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 41}
+{"id": "layout_B_alto_mps1", "engine": "legato2", "omr_ned": 0.7355, "omr_ed": 89, "gt_symbols": 41}
+{"id": "layout_B_alto_mps2", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 41}
+{"id": "layout_B_alto_mps4", "engine": "legato2", "omr_ned": 0.025, "omr_ed": 2, "gt_symbols": 41}
+{"id": "layout_B_tenor_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_B_tenor_mps2", "engine": "legato2", "omr_ned": 0.038, "omr_ed": 3, "gt_symbols": 41}
+{"id": "layout_B_tenor_mps4", "engine": "legato2", "omr_ned": 0.0123, "omr_ed": 1, "gt_symbols": 41}
+{"id": "layout_B_bass_mps1", "engine": "legato2", "error": "no output"}
+{"id": "layout_B_bass_mps2", "engine": "legato2", "omr_ned": 0.038, "omr_ed": 3, "gt_symbols": 41}
+{"id": "layout_B_bass_mps4", "engine": "legato2", "error": "no output"}

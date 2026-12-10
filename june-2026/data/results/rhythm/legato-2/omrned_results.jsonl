@@ -1,0 +1,181 @@
+{"id": "whole_4_4_pure", "engine": "legato2", "error": "no output"}
+{"id": "whole_4_4_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "whole_4_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 16}
+{"id": "half_4_4_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 21}
+{"id": "half_4_4_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 21}
+{"id": "half_4_4_with-ties-within", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 25}
+{"id": "half_4_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 24}
+{"id": "half_4_4_with-triplets", "engine": "legato2", "omr_ned": 0.0784, "omr_ed": 8, "gt_symbols": 53}
+{"id": "half_2_4_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 13}
+{"id": "half_2_4_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 13}
+{"id": "half_2_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 16}
+{"id": "half_12_8_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 23}
+{"id": "half_12_8_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 23}
+{"id": "half_12_8_with-ties-within", "engine": "legato2", "omr_ned": 0.0526, "omr_ed": 3, "gt_symbols": 29}
+{"id": "half_12_8_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 25}
+{"id": "dotted-half_3_4_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 17}
+{"id": "dotted-half_3_4_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "dotted-half_3_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 20}
+{"id": "dotted-half_6_8_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 17}
+{"id": "dotted-half_6_8_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "dotted-half_6_8_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 20}
+{"id": "dotted-half_12_8_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 29}
+{"id": "dotted-half_12_8_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 29}
+{"id": "dotted-half_12_8_with-ties-within", "engine": "legato2", "omr_ned": 0.2727, "omr_ed": 18, "gt_symbols": 33}
+{"id": "dotted-half_12_8_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 32}
+{"id": "quarter_4_4_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 29}
+{"id": "quarter_4_4_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 29}
+{"id": "quarter_4_4_with-ties-within", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 35}
+{"id": "quarter_4_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 31}
+{"id": "quarter_4_4_with-triplets", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 77}
+{"id": "quarter_3_4_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 23}
+{"id": "quarter_3_4_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 23}
+{"id": "quarter_3_4_with-ties-within", "engine": "legato2", "omr_ned": 0.0175, "omr_ed": 1, "gt_symbols": 29}
+{"id": "quarter_3_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 25}
+{"id": "quarter_2_4_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 21}
+{"id": "quarter_2_4_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 21}
+{"id": "quarter_2_4_with-ties-within", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 25}
+{"id": "quarter_2_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 24}
+{"id": "quarter_2_4_with-triplets", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 53}
+{"id": "quarter_6_8_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 23}
+{"id": "quarter_6_8_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 23}
+{"id": "quarter_6_8_with-ties-within", "engine": "legato2", "omr_ned": 0.0175, "omr_ed": 1, "gt_symbols": 29}
+{"id": "quarter_6_8_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 25}
+{"id": "quarter_12_8_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 29}
+{"id": "quarter_12_8_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "quarter_12_8_with-ties-within", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 35}
+{"id": "quarter_12_8_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 30}
+{"id": "quarter_12_8_with-triplets", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 77}
+{"id": "quarter_5_4_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 35}
+{"id": "quarter_5_4_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 35}
+{"id": "quarter_5_4_with-ties-within", "engine": "legato2", "omr_ned": 0.0115, "omr_ed": 1, "gt_symbols": 44}
+{"id": "quarter_5_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 37}
+{"id": "dotted-quarter_3_4_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 29}
+{"id": "dotted-quarter_3_4_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 29}
+{"id": "dotted-quarter_3_4_with-ties-within", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 33}
+{"id": "dotted-quarter_3_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 32}
+{"id": "dotted-quarter_6_8_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 29}
+{"id": "dotted-quarter_6_8_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 29}
+{"id": "dotted-quarter_6_8_with-ties-within", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 33}
+{"id": "dotted-quarter_6_8_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 32}
+{"id": "dotted-quarter_9_8_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 32}
+{"id": "dotted-quarter_9_8_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 32}
+{"id": "dotted-quarter_9_8_with-ties-within", "engine": "legato2", "omr_ned": 0.0133, "omr_ed": 1, "gt_symbols": 38}
+{"id": "dotted-quarter_9_8_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 34}
+{"id": "dotted-quarter_12_8_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 41}
+{"id": "dotted-quarter_12_8_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "dotted-quarter_12_8_with-ties-within", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 47}
+{"id": "dotted-quarter_12_8_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 43}
+{"id": "eighth_4_4_pure", "engine": "legato2", "omr_ned": 0.1091, "omr_ed": 12, "gt_symbols": 53}
+{"id": "eighth_4_4_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 53}
+{"id": "eighth_4_4_with-ties-within", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 61}
+{"id": "eighth_4_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 54}
+{"id": "eighth_4_4_with-triplets", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 125}
+{"id": "eighth_3_4_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 41}
+{"id": "eighth_3_4_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 41}
+{"id": "eighth_3_4_with-ties-within", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 47}
+{"id": "eighth_3_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 42}
+{"id": "eighth_3_4_with-triplets", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 95}
+{"id": "eighth_2_4_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 41}
+{"id": "eighth_2_4_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 41}
+{"id": "eighth_2_4_with-ties-within", "engine": "legato2", "omr_ned": 0.1064, "omr_ed": 10, "gt_symbols": 47}
+{"id": "eighth_2_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 43}
+{"id": "eighth_2_4_with-triplets", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 95}
+{"id": "eighth_6_8_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 41}
+{"id": "eighth_6_8_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 41}
+{"id": "eighth_6_8_with-ties-within", "engine": "legato2", "omr_ned": 0.1277, "omr_ed": 12, "gt_symbols": 47}
+{"id": "eighth_6_8_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 42}
+{"id": "eighth_6_8_with-triplets", "engine": "legato2", "omr_ned": 0.1774, "omr_ed": 33, "gt_symbols": 95}
+{"id": "eighth_9_8_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 59}
+{"id": "eighth_9_8_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 59}
+{"id": "eighth_9_8_with-ties-within", "engine": "legato2", "omr_ned": 0.1241, "omr_ed": 17, "gt_symbols": 69}
+{"id": "eighth_9_8_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 60}
+{"id": "eighth_12_8_pure", "engine": "legato2", "error": "no output"}
+{"id": "eighth_12_8_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "eighth_12_8_with-ties-within", "engine": "legato2", "omr_ned": 0.1277, "omr_ed": 12, "gt_symbols": 47}
+{"id": "eighth_12_8_with-triplets", "engine": "legato2", "omr_ned": 0.0316, "omr_ed": 6, "gt_symbols": 95}
+{"id": "eighth_5_4_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 65}
+{"id": "eighth_5_4_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "eighth_5_4_with-ties-within", "engine": "legato2", "omr_ned": 0.1333, "omr_ed": 20, "gt_symbols": 75}
+{"id": "eighth_5_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0652, "omr_ed": 9, "gt_symbols": 66}
+{"id": "eighth_5_4_with-triplets", "engine": "legato2", "omr_ned": 0.4197, "omr_ed": 115, "gt_symbols": 155}
+{"id": "dotted-eighth_3_4_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 53}
+{"id": "dotted-eighth_3_4_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 53}
+{"id": "dotted-eighth_3_4_with-ties-within", "engine": "legato2", "omr_ned": 0.1017, "omr_ed": 12, "gt_symbols": 59}
+{"id": "dotted-eighth_3_4_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 55}
+{"id": "dotted-eighth_6_8_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 53}
+{"id": "dotted-eighth_6_8_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "dotted-eighth_6_8_with-ties-within", "engine": "legato2", "omr_ned": 0.1017, "omr_ed": 12, "gt_symbols": 59}
+{"id": "dotted-eighth_6_8_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 55}
+{"id": "dotted-eighth_9_8_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 53}
+{"id": "dotted-eighth_9_8_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 53}
+{"id": "dotted-eighth_9_8_with-ties-within", "engine": "legato2", "omr_ned": 0.1017, "omr_ed": 12, "gt_symbols": 59}
+{"id": "dotted-eighth_9_8_with-ties-across", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 54}
+{"id": "dotted-eighth_12_8_pure", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 69}
+{"id": "dotted-eighth_12_8_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "dotted-eighth_12_8_with-ties-within", "engine": "legato2", "omr_ned": 0.1039, "omr_ed": 16, "gt_symbols": 77}
+{"id": "dotted-eighth_12_8_with-ties-across", "engine": "legato2", "omr_ned": 0.0071, "omr_ed": 1, "gt_symbols": 70}
+{"id": "16th_4_4_pure", "engine": "legato2", "error": "no output"}
+{"id": "16th_4_4_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "16th_4_4_with-ties-within", "engine": "legato2", "omr_ned": 0.3333, "omr_ed": 46, "gt_symbols": 77}
+{"id": "16th_4_4_with-triplets", "engine": "legato2", "omr_ned": 0.0876, "omr_ed": 24, "gt_symbols": 149}
+{"id": "16th_3_4_pure", "engine": "legato2", "error": "no output"}
+{"id": "16th_3_4_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "16th_3_4_with-ties-within", "engine": "legato2", "omr_ned": 0.1509, "omr_ed": 16, "gt_symbols": 59}
+{"id": "16th_3_4_with-triplets", "engine": "legato2", "omr_ned": 0.1154, "omr_ed": 24, "gt_symbols": 113}
+{"id": "16th_2_4_pure", "engine": "legato2", "omr_ned": 0.1311, "omr_ed": 16, "gt_symbols": 69}
+{"id": "16th_2_4_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "16th_2_4_with-ties-within", "engine": "legato2", "omr_ned": 0.2319, "omr_ed": 32, "gt_symbols": 77}
+{"id": "16th_2_4_with-ties-across", "engine": "legato2", "omr_ned": 0.129, "omr_ed": 16, "gt_symbols": 70}
+{"id": "16th_2_4_with-triplets", "engine": "legato2", "omr_ned": 0.0876, "omr_ed": 24, "gt_symbols": 149}
+{"id": "16th_6_8_pure", "engine": "legato2", "error": "no output"}
+{"id": "16th_6_8_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "16th_6_8_with-ties-within", "engine": "legato2", "omr_ned": 0.3529, "omr_ed": 36, "gt_symbols": 59}
+{"id": "16th_6_8_with-triplets", "engine": "legato2", "omr_ned": 0.6461, "omr_ed": 115, "gt_symbols": 113}
+{"id": "16th_9_8_pure", "engine": "legato2", "error": "no output"}
+{"id": "16th_9_8_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "16th_9_8_with-ties-within", "engine": "legato2", "omr_ned": 0.3537, "omr_ed": 52, "gt_symbols": 86}
+{"id": "16th_9_8_with-triplets", "engine": "legato2", "omr_ned": 0.0879, "omr_ed": 27, "gt_symbols": 167}
+{"id": "16th_12_8_pure", "engine": "legato2", "omr_ned": 0.16, "omr_ed": 28, "gt_symbols": 101}
+{"id": "16th_12_8_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "16th_12_8_with-ties-within", "engine": "legato2", "omr_ned": 0.2376, "omr_ed": 48, "gt_symbols": 113}
+{"id": "16th_12_8_with-triplets", "engine": "legato2", "omr_ned": 0.1432, "omr_ed": 56, "gt_symbols": 221}
+{"id": "16th_5_4_pure", "engine": "legato2", "omr_ned": 0.1633, "omr_ed": 24, "gt_symbols": 85}
+{"id": "16th_5_4_with-rests", "engine": "legato2", "omr_ned": 0.0, "omr_ed": 0, "gt_symbols": 85}
+{"id": "16th_5_4_with-ties-within", "engine": "legato2", "omr_ned": 0.4049, "omr_ed": 66, "gt_symbols": 95}
+{"id": "16th_5_4_with-triplets", "engine": "legato2", "omr_ned": 0.0882, "omr_ed": 30, "gt_symbols": 185}
+{"id": "dotted-16th_3_4_pure", "engine": "legato2", "omr_ned": 0.8429, "omr_ed": 118, "gt_symbols": 85}
+{"id": "dotted-16th_3_4_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "dotted-16th_3_4_with-ties-within", "engine": "legato2", "omr_ned": 0.2308, "omr_ed": 36, "gt_symbols": 93}
+{"id": "dotted-16th_3_4_with-ties-across", "engine": "legato2", "omr_ned": 0.8451, "omr_ed": 120, "gt_symbols": 86}
+{"id": "dotted-16th_6_8_pure", "engine": "legato2", "omr_ned": 0.5753, "omr_ed": 84, "gt_symbols": 85}
+{"id": "dotted-16th_6_8_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "dotted-16th_6_8_with-ties-within", "engine": "legato2", "omr_ned": 0.1481, "omr_ed": 24, "gt_symbols": 93}
+{"id": "dotted-16th_6_8_with-ties-across", "engine": "legato2", "omr_ned": 0.5811, "omr_ed": 86, "gt_symbols": 86}
+{"id": "dotted-16th_9_8_pure", "engine": "legato2", "error": "no output"}
+{"id": "dotted-16th_9_8_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "dotted-16th_9_8_with-ties-within", "engine": "legato2", "omr_ned": 0.2, "omr_ed": 26, "gt_symbols": 71}
+{"id": "dotted-16th_12_8_pure", "engine": "legato2", "error": "no output"}
+{"id": "dotted-16th_12_8_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "dotted-16th_12_8_with-ties-within", "engine": "legato2", "omr_ned": 0.2342, "omr_ed": 37, "gt_symbols": 93}
+{"id": "32nd_4_4_pure", "engine": "legato2", "omr_ned": 0.3425, "omr_ed": 87, "gt_symbols": 165}
+{"id": "32nd_4_4_with-rests", "engine": "legato2", "omr_ned": 0.1081, "omr_ed": 40, "gt_symbols": 165}
+{"id": "32nd_4_4_with-ties-within", "engine": "legato2", "omr_ned": 0.4078, "omr_ed": 115, "gt_symbols": 181}
+{"id": "32nd_3_4_pure", "engine": "legato2", "omr_ned": 0.2376, "omr_ed": 48, "gt_symbols": 125}
+{"id": "32nd_3_4_with-rests", "engine": "legato2", "omr_ned": 0.7821, "omr_ed": 201, "gt_symbols": 125}
+{"id": "32nd_3_4_with-ties-within", "engine": "legato2", "omr_ned": 0.8924, "omr_ed": 199, "gt_symbols": 137}
+{"id": "32nd_2_4_pure", "engine": "legato2", "omr_ned": 0.2667, "omr_ed": 36, "gt_symbols": 85}
+{"id": "32nd_2_4_with-rests", "engine": "legato2", "error": "no output"}
+{"id": "32nd_2_4_with-ties-within", "engine": "legato2", "omr_ned": 0.3117, "omr_ed": 48, "gt_symbols": 93}
+{"id": "32nd_6_8_pure", "engine": "legato2", "error": "no output"}
+{"id": "32nd_6_8_with-rests", "engine": "legato2", "omr_ned": 0.8807, "omr_ed": 192, "gt_symbols": 125}
+{"id": "32nd_6_8_with-ties-within", "engine": "legato2", "omr_ned": 0.3906, "omr_ed": 91, "gt_symbols": 137}
+{"id": "32nd_9_8_pure", "engine": "legato2", "omr_ned": 0.2678, "omr_ed": 79, "gt_symbols": 185}
+{"id": "32nd_9_8_with-rests", "engine": "legato2", "omr_ned": 0.9944, "omr_ed": 8159, "gt_symbols": 185}
+{"id": "32nd_9_8_with-ties-within", "engine": "legato2", "omr_ned": 0.3486, "omr_ed": 114, "gt_symbols": 203}
+{"id": "32nd_12_8_pure", "engine": "legato2", "omr_ned": 0.2953, "omr_ed": 119, "gt_symbols": 245}
+{"id": "32nd_12_8_with-rests", "engine": "legato2", "omr_ned": 0.9988, "omr_ed": 6868, "gt_symbols": 245}
+{"id": "32nd_12_8_with-ties-within", "engine": "legato2", "omr_ned": 0.4472, "omr_ed": 182, "gt_symbols": 269}
+{"id": "32nd_5_4_pure", "engine": "legato2", "omr_ned": 0.2613, "omr_ed": 87, "gt_symbols": 205}
+{"id": "32nd_5_4_with-rests", "engine": "legato2", "omr_ned": 0.9406, "omr_ed": 6428, "gt_symbols": 205}
+{"id": "32nd_5_4_with-ties-within", "engine": "legato2", "omr_ned": 0.4441, "omr_ed": 155, "gt_symbols": 225}

@@ -1,0 +1,8 @@
+{
+  "engine": "legato2",
+  "tag": "scale-v1",
+  "n": 864,
+  "n_scored": 855,
+  "n_errors": 9,
+  "mean_omr_ned": 0.1176
+}

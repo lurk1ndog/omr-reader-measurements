@@ -1,0 +1,8 @@
+{
+  "engine": "legato2",
+  "tag": "chordquality-v0",
+  "n": 432,
+  "n_scored": 414,
+  "n_errors": 18,
+  "mean_omr_ned": 0.0941
+}

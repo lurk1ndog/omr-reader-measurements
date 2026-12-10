@@ -1,0 +1,8 @@
+{
+  "engine": "legato2",
+  "tag": "interval-scale-v0",
+  "n": 2880,
+  "n_scored": 2879,
+  "n_errors": 1,
+  "mean_omr_ned": 0.1174
+}
