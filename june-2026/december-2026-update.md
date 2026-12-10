@@ -21,7 +21,7 @@ All four ran on one Apple-silicon laptop with no paid service. Each reader was g
 
 **Pages with no usable read.** A page counts as a failure when the reader returned nothing, or returned output the scorer could not read.
 
-| Reader | 13 corpora (10,462 pages) | SMB pages with a key (672) |
+| Reader | 13 corpora (10,466 pages) | SMB pages with a key (672) |
 |---|---|---|
 | homr 0.7 | 276 | 1 |
 | copista-28m | 18 | 0 |

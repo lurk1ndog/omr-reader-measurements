@@ -2,27 +2,97 @@
 
 Scott Thompson, December 2026
 
-Measurements of optical music recognition (OMR) systems, used as their authors released them, on printed Western notation. Terms are explained in [`GLOSSARY.md`](GLOSSARY.md). Two rounds of work, with different pages and different rulers:
+Measurements of optical music recognition (OMR) systems, used as their authors released them, on printed Western notation. Terms are explained in [`GLOSSARY.md`](GLOSSARY.md).
 
-| | When | Pages | Ruler | Readers |
+## What is here
+
+**A synthetic corpus I built**, and three tests.
+
+| | Question | Pages | Readers | Score |
 |---|---|---|---|---|
-| **Part 1** | June 2026 | Synthetic pages that vary one difficulty at a time, plus 685 real scanned pages from the Sheet Music Benchmark | Note accuracy, symbol recall, OMR-NED | Audiveris, LEGATO, Transcoda, partial Claude. Added in December: homr, copista, LEGATO 2 |
-| **Part 2** | October to December 2026 | Bach, rendered under eight image conditions, plus real scans of four editions | The exact list of corrections that turns a read into the answer key | homr, copista, LEGATO 2, Audiveris, Zeus, Transcoda, SMT++ |
+| [**The corpus**](#the-synthetic-corpus) | | 10,466 pairs of a page image and its exact answer key, in 13 groups that each isolate one element of notation | | |
+| [**Test 1**](#test-1-which-elements-of-notation-does-each-reader-get-wrong) | Which elements of notation does each reader get wrong? | The corpus | Audiveris, LEGATO, Transcoda, homr, copista (two sizes), LEGATO 2 | Note accuracy, chord accuracy, symbol recall, OMR-NED |
+| [**Test 2**](#test-2-does-it-hold-on-real-scanned-pages) | Does it hold on real scanned pages? | 685 scanned pages from the Sheet Music Benchmark | The same seven | OMR-NED |
+| [**Test 3**](#test-3-how-many-corrections-does-a-page-need) | How many corrections does a page need? | Bach under eight image conditions, plus scans of printed editions | homr, copista (two sizes), LEGATO 2, Audiveris, Zeus, Transcoda, SMT++ | The exact list of corrections |
 
-**The two parts cannot be compared with each other.** The pages differ and the rulers differ. In December, homr, copista and LEGATO 2 were also run on Part 1's pages; those rows are in `june-2026/december-2026-update.md`. None of the models here were trained for this work; every one is someone else's, run as published.
+**Original to this repository:** the corpus and its generators, the scoring scripts, the edit-list ruler, and the measurements. **Third-party work:** every reader measured, the Sheet Music Benchmark pages, and the OMR-NED metric. No model was trained for this work; each reader was run as its authors released it.
 
-## The question
+**Test 3 cannot be compared with Tests 1 and 2.** The pages differ and the rulers differ.
+
+## The synthetic corpus
+
+10,466 pairs. Each pair is a page image (PNG) and its answer key (MusicXML). The keys were written with music21 and the images were rendered from the keys with MuseScore, so the key and the image agree by construction.
+
+The corpus is built to isolate the primitive elements of notation. Each group changes one thing and holds the rest still, so when a reader fails, the group says what it failed on. A score on a real page cannot do that.
+
+| | Group | Pairs | What it isolates |
+|---|---|---:|---|
+| **Single notes** | Pitch (scales) | 864 | Reading staff position across registers (scales) |
+| | Rhythm | 181 | Durations, rests, ties, triplets |
+| | Broken intervals | 4,032 | Melodic leaps of increasing size |
+| | Arpeggios | 1,440 | Broken-chord patterns across registers |
+| **Notes at the same time** | Double-stops | 2,880 | Two simultaneous notes |
+| | Scale-in-chords | 192 | Triads and seventh chords harmonising a scale |
+| | Chord-qualities | 432 | Chord types (major, minor, diminished, augmented, sevenths) |
+| | Polyphony | 96 | Two independent simultaneous voices |
+| **The page** | Layout | 144 | The same notes split across 1 to 4 systems |
+| | Structural changes | 120 | Clef and key-signature changes mid-piece |
+| **Symbols** | Articulations | 28 | Staccato, accent, tenuto, marcato |
+| | Dynamics | 36 | Dynamic marks, hairpins, sforzando, fermata |
+| | Ornaments | 21 | Trills, mordents, turns |
+
+Everything needed to use it on another reader is in [`june-2026/data/`](june-2026/data/README.md): the answer keys, a manifest for each group listing the settings behind every pair, the generators, and the scoring scripts. The page images (about 1.6 GB) are attached to the GitHub release as one zip per group. The corpus is under **CC BY 4.0**.
+
+## Test 1: which elements of notation does each reader get wrong?
+
+Seven readers on the corpus. Rows marked *(chord)* count a chord only if all its notes are read, in the right octave, at the same time, with a failed page counted as zero. The other rows are note-level accuracy over the pages each reader returned a scoreable read for: pitch accuracy everywhere except the rhythm row, which is rhythm accuracy. A dagger marks a cell where some pages are left out for that reason.
+
+| Group | Pairs | Audiveris | LEGATO | Transcoda | homr 0.7 | copista-28m | copista-2m | LEGATO 2 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| Pitch (scales) | 864 | **99.9%** | 68.0% | 59.6% | 76.8% | 92.9%† | 89.9%† | 83.6%† |
+| Rhythm | 181 | 83.5% | 74.0% | 91.1% | **98.5%** | 97.0% | 93.4% | 92.6%† |
+| Broken intervals | 4,032 | **99.9%** | 71.9% | 69.7% | 89.8% | 96.0% | 96.7% | 87.7%† |
+| Arpeggios | 1,440 | **100.0%**† | 70.5% | 61.6% | 90.6% | 98.2% | 97.3% | 92.1%† |
+| Layout | 144 | 91.6% | 80.3% | 60.6% | 96.6% | 97.2% | **97.4%** | 79.6%† |
+| Structural changes | 120 | 85.0% | 70.2% | 75.0% | **99.3%** | 96.6% | 83.7% | 93.7%† |
+| Double-stops *(chord)* | 2,880 | **98.7%** | 0.0% | 60.7% | 76.3% | 89.3% | 88.7% | 79.0% |
+| Scale-in-chords *(chord)* | 192 | **100.0%** | 0.0% | 69.1% | 69.0% | 91.7% | 90.5% | 76.1% |
+| Chord-qualities *(chord)* | 432 | 86.8% | 0.0% | 45.1% | 64.5% | **87.6%** | 84.1% | 65.1% |
+| Polyphony *(both voices)* | 96 | **100.0%** | 0.0% | 59.9% | 94.0% | 97.7% | 96.7% | 81.4% |
+
+- **Audiveris has the top score on six of the ten rows,** but returned no scoreable read on 288 of the 1,440 arpeggio pages.
+- **The original LEGATO read no chord correctly.** LEGATO 2 reads 65% to 81% of them.
+- **LEGATO 2 returned no scoreable read on 430 pages,** 286 of them arpeggios. homr did so on 276 pages, all in the three chord groups. copista did so on 18 pages (large detector) and 13 (small).
+- **These are short, clean, rendered snippets.** A reader built for full pages may read them worse than it reads real music.
+
+The pages left out of each daggered cell, the same rows with every page counted, the symbol groups, OMR-NED on all 13 groups, and what these numbers do not support are in [`june-2026/december-2026-update.md`](june-2026/december-2026-update.md). The first three readers were measured in June 2026 and are written up in [`june-2026/findings-report-2026-06.md`](june-2026/findings-report-2026-06.md); they have not been rerun.
+
+## Test 2: does it hold on real scanned pages?
+
+The same seven readers on the 685 scanned pages of the Sheet Music Benchmark (Martínez-Sevilla et al., 2025), scored with that benchmark's own metric, OMR-NED. It is an error rate: lower is better, 0 is a perfect read. 672 pages have a key that converts to MusicXML; those are the pages scored.
+
+| Reader | Counting a failure as a full miss (672 pages) | Only pages it read (pages) | Pages all 7 read (429 pages) |
+|---|---:|---:|---:|
+| copista-28m | 0.180 | 0.180 (672) | 0.170 |
+| copista-2m | 0.212 | 0.212 (672) | 0.197 |
+| homr 0.7 | 0.371 | 0.371 (671) | 0.378 |
+| LEGATO 2 | 0.449 | 0.439 (660) | 0.407 |
+| Audiveris | 0.561 | 0.424 (512) | 0.425 |
+| Transcoda | 0.837 | 0.804 (560) | 0.804 |
+| LEGATO | 0.911 | 0.911 (672) | 0.909 |
+
+**Training overlap is not ruled out.** I have not established what pages each reader was trained on. If a reader saw these pages in training, its figure here is not a fair comparison. Details are in [`june-2026/december-2026-update.md`](june-2026/december-2026-update.md). The pages and their keys are not in this repository; only my scores on them are.
+
+## Test 3: how many corrections does a page need?
 
 If a musician hands a page to one of these systems, how many corrections stand between what it returns and what is printed?
-
-## Part 2: the edit-list ruler
 
 ### Method
 
 - **Answer key.** Each piece is a public-domain encoding from the Mutopia Project, engraved with LilyPond. A small engraver (`edit-list-ruler/lib/truth-listener.ily`) writes every note and rest during the same run that draws the page, so the key and the image agree by construction.
 - **Image conditions.** The same engraving as a vector PDF, a 300 dpi and a 150 dpi raster, a JPEG at quality 60, a light blur, a simulated flatbed scan, and two simulated phone photographs. Then real scans of the same music in printed editions.
 - **Same pixels for every reader.** Each page goes through one preprocessing pass (render at 300 dpi, dewarp, screen for staves) and every reader is given the resulting image.
-- **The ruler.** An edit list is the exact, ordered list of changes that turns a reader's output into the answer key: insert a note, delete a note, change a pitch, an accidental, a duration, a tie, merge or split a bar, and so on. The vocabulary is in `edit-list-ruler/EDITS.md`; its kinds follow the category list of OMR-NED (Sheet Music Benchmark, 2025).
+- **The ruler.** An edit list is the exact, ordered list of changes that turns a reader's output into the answer key: insert a note, delete a note, change a pitch, an accidental, a duration, a tie, merge or split a bar, and so on. The vocabulary is in [`edit-list-ruler/EDITS.md`](edit-list-ruler/EDITS.md); its kinds follow the category list of OMR-NED (Sheet Music Benchmark, 2025).
 - **A list counts only when it is proven.** The list is applied to the read and the result is compared with the key again. If anything differs, the number is not reported.
 - A wrong duration that pushes ten later notes out of place is one edit, as a person correcting the page would count it.
 
@@ -125,24 +195,24 @@ To rerun a reader on the included pages, install it from its own repository and 
 
 The real-edition scans are not redistributed. They are on IMSLP as items 70851 (Becker, Peters), 36903 (Klengel), 878393 (Cellofun) and 12165 (Bach-Gesellschaft, 1879). The readers' raw outputs for the Klengel and Cellofun scans are left out as well, because those two are modern typesets; their edit lists are in `edit-list-ruler/results/`, and `rescore.py` covers every other row.
 
-## Part 1: the June 2026 benchmark
+## When each run was made
 
-`june-2026/findings-report-2026-06.md` is the report as written in June 2026. Its question was narrower: which kinds of notation each reader fails on, found by building synthetic pages that vary one thing at a time (pitch range, rhythm, intervals, chords, polyphony, articulations, dynamics, ornaments, layout), then checking the picture against 685 real scanned pages.
-
-Its numbers are June's and have not been rerun. In December four more readers were scored on the same pages with the same scripts; those rows are in `june-2026/december-2026-update.md`. The corpora, the scripts and the score files behind them were added in December 2026 under `june-2026/data/`; start with the README there. The page images are attached to the GitHub release as zips, and the readers' raw outputs are not included.
+- **June 2026:** the corpus was built, and Audiveris, LEGATO and Transcoda were run on it and on the Sheet Music Benchmark pages (Tests 1 and 2). Claude was run on part of the corpus; that is in the June report only.
+- **October to December 2026:** Test 3.
+- **December 2026:** homr, copista and LEGATO 2 were run for Tests 1 and 2, with June's pages, keys and scripts unchanged.
 
 ## Licence
 
+**CC BY 4.0** for the synthetic corpus (answer keys, manifests and page images). See `june-2026/data/LICENSE-DATA.md`.
+
 **MIT** for the code in `edit-list-ruler/` (the ruler, the reader wrappers, the tests and the two scripts) and in `june-2026/data/code/`. See `LICENSE`.
 
-**CC BY 4.0** for the June 2026 synthetic corpora (answer keys, manifests and page images). See `june-2026/data/LICENSE-DATA.md`.
-
-The MIT licence covers that code only. The Part 2 answer keys and page images come from public-domain Mutopia editions. The files under `edit-list-ruler/reads/` are the unedited outputs of other people's readers. Each reader keeps its own licence (table above), and none of their code or weights is in this repository.
+The MIT licence covers that code only. The Test 3 answer keys and page images come from public-domain Mutopia editions. The files under `edit-list-ruler/reads/` are the unedited outputs of other people's readers. Each reader keeps its own licence (table above), and none of their code or weights is in this repository.
 
 ## Sources
 
 - Mutopia Project editions used as answer keys are public domain; each piece's source edition is listed in `edit-list-ruler/results/pieces.md`.
-- Sheet Music Benchmark (Martínez-Sevilla et al., 2025), CC BY-NC 4.0: cited and scored in Part 1, not redistributed.
+- Sheet Music Benchmark (Martínez-Sevilla et al., 2025), CC BY-NC 4.0: cited and scored in Test 2, not redistributed.
 - LEGATO 2: Yang, Zheng, Ebert, Smith, NeurIPS 2026, arXiv 2607.05769.
 - LEGATO: Yang et al., 2025, arXiv 2506.19065.
 - Transcoda: Dratschuk and Swoboda, 2026, arXiv 2605.10835.

@@ -16,11 +16,11 @@ Definitions of the terms used in this repository, for readers who know music or 
 - **Synthetic page.** A page made by software from a music file, as opposed to a scan or photograph of printed paper. The answer key is exact because the page was drawn from it.
 - **Isolation corpus, or axis.** A synthetic corpus in which one thing varies and everything else is held still, so a low score can be traced to one cause. The 13 used here are listed in the next section.
 - **Real scanned page.** A scan of a printed edition. Its answer key was made by people and can contain its own mistakes or choices.
-- **SMB (Sheet Music Benchmark).** A public benchmark by Martínez-Sevilla and colleagues (2025, arXiv 2506.10488). It has three parts: a dataset, a scoring method (OMR-NED, below) and a test procedure with a baseline model. It is not mine.
+- **SMB (Sheet Music Benchmark).** A public benchmark by Martínez-Sevilla and colleagues (2025, arXiv 2506.10488). It has three parts: a dataset, a scoring method (OMR-NED, below) and a test procedure with a baseline model. It is third-party work.
 - **SMB-dataset.** The pages from that benchmark: 685 scans of printed pages with answer keys, covering solo lines, piano music and string quartets. 672 of the keys convert to the format the scorer needs, so results here are over 672 pages. The pages are licensed for non-commercial use and are not copied into this repository.
-- **Image condition.** In Part 2, the same engraved page delivered eight ways: `vector` (a PDF with no pixels), `r300` and `r150` (images at 300 and 150 dots per inch), `jpeg60` (a compressed image), `blur`, `scan` (a simulated flatbed scan) and `cam1` and `cam2` (simulated phone photographs). Rows named `real-...` are scans of printed editions.
-- **Mutopia Project.** A library of public-domain music files, the source of the Bach answer keys in Part 2.
-- **IMSLP.** A public library of scanned scores, the source of the printed editions in Part 2.
+- **Image condition.** In Test 3, the same engraved page delivered eight ways: `vector` (a PDF with no pixels), `r300` and `r150` (images at 300 and 150 dots per inch), `jpeg60` (a compressed image), `blur`, `scan` (a simulated flatbed scan) and `cam1` and `cam2` (simulated phone photographs). Rows named `real-...` are scans of printed editions.
+- **Mutopia Project.** A library of public-domain music files, the source of the Bach answer keys in Test 3.
+- **IMSLP.** A public library of scanned scores, the source of the printed editions in Test 3.
 - **PDMX.** A large public collection of music files. Several readers were trained on pages rendered from it.
 
 ## The 13 isolation corpora
@@ -51,12 +51,12 @@ Definitions of the terms used in this repository, for readers who know music or 
 - **Counting failures (the June report says "failure-inclusive").** A failed page is scored as entirely wrong and stays in the average. This is the stricter view.
 - **Only pages read (the June report says "transcribed-only").** Failed pages are left out of the average. This flatters a reader that stays silent on hard pages.
 - **Pages all readers read (the June report says "common-denominator").** The average over only those pages for which every reader returned something, for a like-for-like comparison.
-- **Edit list.** In Part 2, the exact ordered list of corrections that turns a read into the answer key: insert a note, delete a note, change a pitch, and so on. The vocabulary is in `edit-list-ruler/EDITS.md`.
-- **Edit-list ruler.** The Part 2 scoring method: the score for a page is the number of edits in its list. A list counts only if applying it to the read reproduces the key exactly.
+- **Edit list.** In Test 3, the exact ordered list of corrections that turns a read into the answer key: insert a note, delete a note, change a pitch, and so on. The vocabulary is in [`edit-list-ruler/EDITS.md`](edit-list-ruler/EDITS.md).
+- **Edit-list ruler.** The Test 3 scoring method: the score for a page is the number of edits in its list. A list counts only if applying it to the read reproduces the key exactly.
 
 ## OMR-NED in detail
 
-OMR-NED was introduced with the Sheet Music Benchmark (Martínez-Sevilla and colleagues, 2025) and is also used in the LEGATO papers. It is not mine. Here it is computed with the open-source tool musicdiff, version 5.2.
+OMR-NED was introduced with the Sheet Music Benchmark (Martínez-Sevilla and colleagues, 2025) and is also used in the LEGATO papers. It is third-party work. Here it is computed with the open-source tool musicdiff, version 5.2.
 
 **What it counts.** Both the read and the answer key are broken into the symbols a person would see on the page: noteheads, accidentals, beams, rests, clefs, key and time signatures, barlines, dynamics and so on. The score is the number of symbols that must be inserted or deleted to turn the read into the key, divided by the number of symbols in both:
 
@@ -92,7 +92,7 @@ OMR-NED was introduced with the Sheet Music Benchmark (Martínez-Sevilla and col
 - **Transcoda.** A learned model by Dratschuk and Swoboda (2026, arXiv 2605.10835), trained only on synthetic pages, that writes `**kern` text. It was built for full pages.
 - **homr.** An open-source reader built on vision transformers, installed from the Python package index.
 - **copista.** A reader from KobiMusic (the code repository is called copisteria). It comes in two sizes named after the size of the part that finds symbols on the page: **copista-28m** and **copista-2m**.
-- **Zeus.** Another open OMR system, measured in Part 2 from a snapshot dated 3 August 2026.
+- **Zeus.** Another open OMR system, measured in Test 3 from a snapshot dated 3 August 2026.
 - **SMT++.** The full-page version of the Sheet Music Transformer, built for piano music. A different model from LEGATO and from a different group.
 - **Claude.** A general-purpose AI model that accepts images. It was tried on two corpora in June with no special training for music; those results are partial.
 
@@ -114,4 +114,4 @@ OMR-NED was introduced with the Sheet Music Benchmark (Martínez-Sevilla and col
 - **`**kern` (Humdrum).** A compact text format common in music research. The SMB answer keys and Transcoda's output use it.
 - **music21.** A Python library for working with music files. It wrote the synthetic answer keys and is used by the scoring scripts.
 - **MuseScore.** A free notation program. It drew the synthetic page images from the answer keys.
-- **LilyPond.** A free music engraving program. It drew the Bach pages in Part 2.
+- **LilyPond.** A free music engraving program. It drew the Bach pages in Test 3.

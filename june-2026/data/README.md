@@ -4,11 +4,11 @@ Scott Thompson. Added December 2026.
 
 This folder holds what stands behind the June 2026 report (`../findings-report-2026-06.md`): the synthetic pages it used, the scripts that made and scored them, and the score files the report's tables were read from. Nothing from June has been rerun or changed, apart from removing local machine paths and working notes. In December 2026 four more readers were scored on the same pages with the same scripts; their score files sit beside June's and the tables are in `../december-2026-update.md`.
 
-## What is mine and what is not
+## Original work and third-party work
 
-- **Mine:** the 13 synthetic corpora and the retired first scale set (page images and answer keys), the generators that made them, and the scoring scripts.
-- **Not mine:** every reader measured. Audiveris, LEGATO, Transcoda and Claude are other people's systems, run as published. I did not train any of them.
-- **Not mine:** the SMB-dataset pages (Sheet Music Benchmark, Martínez-Sevilla et al., 2025) and the OMR-NED metric that came with that benchmark. The pages and their answer keys are not in this repository; get them from the benchmark's authors. Only my scores on them are here.
+- **Original to this repository:** the 13 synthetic corpora and the retired first scale set (page images and answer keys), the generators that made them, and the scoring scripts.
+- **Third-party:** every reader measured. Audiveris, LEGATO, Transcoda and Claude are other people's systems, run as published. I did not train any of them.
+- **Third-party:** the SMB-dataset pages (Sheet Music Benchmark, Martínez-Sevilla et al., 2025) and the OMR-NED metric that came with that benchmark. The pages and their answer keys are not in this repository; get them from the benchmark's authors. Only my scores on them are here.
 
 ## The corpora
 
